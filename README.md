@@ -103,8 +103,8 @@ font size and line height:
 ```
 
 Without `data-typography-scale`, font size and line height interpolate continuously
-between Mobile tokens at 402px, Tablet tokens at 768px and Desktop tokens at
-1728px. Below 402px they shrink proportionally; above 1728px they stay capped.
+between Mobile tokens at 402px, Tablet tokens at 768px, Laptop tokens at
+1280px and Desktop tokens at 1728px. Below 402px they shrink proportionally; above 1728px they stay capped.
 Identical token values stay constant between their design widths. Dimensions
 come from the existing token sources, including aliases. Automatic typography
 ignores the application's `--rvw`, so layout breakpoint changes cannot interrupt
@@ -116,8 +116,7 @@ also resets margin to zero.
 
 An explicit `data-typography-scale="mobile"`, `"tablet"` or `"desktop"` locks
 the selected token set and design width and keeps capped proportional scaling.
-The existing `laptop` mode keeps its static dimensions because this responsive
-model defines no Laptop design width. Remove the attribute for fluid typography.
+The explicit `laptop` mode keeps its static dimensions. Remove the attribute for fluid typography.
 
 Applications can override `--rpx` (default `1px`) for the dimension cap. Explicit
 scales also accept `--rvw` as a responsive pixel override.

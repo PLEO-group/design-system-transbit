@@ -77,7 +77,7 @@ test('automatic dimensions are continuous and match DS values at design widths',
   const tokens = fs.readFileSync('dist/css/tokens.css', 'utf8');
   const numbers = Object.fromEntries([...tokens.matchAll(/(--(?:font-size|line-height)-[\w-]+-n): (\d+(?:\.\d+)?);/g)]
     .map(([, name, value]) => [name, Number(value)]));
-  const scales = ['mobile', 'tablet', 'desktop'].map((scale) =>
+  const scales = ['mobile', 'tablet', 'laptop', 'desktop'].map((scale) =>
     fs.readFileSync(`dist/css/ds.typografia.${scale}.css`, 'utf8'));
   const rules = [...css.matchAll(/:where\(:root:not\(\[data-typography-scale\]\)\) \.ds-text\.ds-text--([\w-]+) \{([^}]+)\}/g)];
   const roles = [...css.matchAll(/^  \.ds-text--([\w-]+) \{/gm)].map(([, role]) => role);
@@ -98,7 +98,7 @@ test('automatic dimensions are continuous and match DS values at design widths',
           clamp: (lower, value, upper) => Math.max(lower, Math.min(value, upper)),
         });
       };
-      for (const [index, width] of [402, 768, 1728].entries()) {
+      for (const [index, width] of [402, 768, 1280, 1728].entries()) {
         const alias = scales[index].match(new RegExp(`--typo-${role}-${dimension}-n: var\\(([^)]+)\\)`));
         assert.ok(alias, `${role} ${dimension}`);
         assert.equal(measure(width), numbers[alias[1]], `${role} ${property} at ${width}`);

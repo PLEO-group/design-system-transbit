@@ -192,15 +192,21 @@ function build() {
     { name: 'tablet', base: 768, breakpoint: '36rem' },
     { name: 'desktop', base: 1728, breakpoint: '64rem' },
   ];
+  const dimensionScales = [
+    ...scales.slice(0, 2),
+    { name: 'laptop', base: 1280 },
+    scales[2],
+  ];
   const scaleDimensions = {};
-  const responsiveTokens = scales.map(({ name, base, breakpoint }) => {
+  const responsiveTokens = dimensionScales.map(({ name, base, breakpoint }) => {
     const source = fs.readFileSync(path.join(OUTPUT_DIR, `ds.typografia.${name}.css`), 'utf8');
     const declarations = source.slice(source.indexOf('{') + 1, source.lastIndexOf('}')).trim();
     scaleDimensions[name] = Object.fromEntries(
       [...declarations.matchAll(/(--typo-[\w-]+-(?:size|line-height)-n): ([^;]+);/g)]
         .map(([, name, value]) => [name, value])
     );
-    // Automatic scales apply only to elements opting into responsive typography.
+    // Keep existing automatic role properties at their current breakpoints.
+    if (name === 'laptop') return '';
     const rule = `:root:not([data-typography-scale]) {\n  --ds-text-auto-rvw: calc(100vw / ${base});\n${declarations}\n}`;
     return breakpoint ? `@media (width >= ${breakpoint}) {\n${rule}\n}` : rule;
   });
@@ -210,25 +216,24 @@ function build() {
     `    --ds-text-line-height-n: var(--typo-${role}-line-height-n);\n` +
     `    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));\n` +
     `    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));\n  }`);
-  const [mobileWidth, tabletWidth, desktopWidth] = scales.map(({ base }) => base);
   const fluid = [...typographyRoles].sort().map((role) => {
     const declarations = ['size', 'line-height'].map((dimension) => {
-      const values = scales.map(({ name }) => scaleDimensions[name][`--typo-${role}-${dimension}-n`]);
+      const values = dimensionScales.map(({ name }) => scaleDimensions[name][`--typo-${role}-${dimension}-n`]);
       if (values.some((value) => value === undefined)) {
         throw new Error(`Missing responsive ${dimension} token for ${role}`);
       }
-      const [mobile, tablet, desktop] = values;
       const property = dimension === 'size' ? 'font-size' : dimension;
-      return `    ${property}: calc(\n` +
-        `      ${mobile} * min(calc(100vw / ${mobileWidth}), var(--ds-text-rpx)) +\n` +
-        `      (${tablet} - ${mobile}) * clamp(0px, calc((100vw - ${mobileWidth} * var(--ds-text-rpx)) / ${tabletWidth - mobileWidth}), var(--ds-text-rpx)) +\n` +
-        `      (${desktop} - ${tablet}) * clamp(0px, calc((100vw - ${tabletWidth} * var(--ds-text-rpx)) / ${desktopWidth - tabletWidth}), var(--ds-text-rpx))\n` +
-        `    );`;
+      const terms = [`${values[0]} * min(calc(100vw / ${dimensionScales[0].base}), var(--ds-text-rpx))`];
+      dimensionScales.slice(1).forEach(({ base }, index) => {
+        const previous = dimensionScales[index].base;
+        terms.push(`(${values[index + 1]} - ${values[index]}) * clamp(0px, calc((100vw - ${previous} * var(--ds-text-rpx)) / ${base - previous}), var(--ds-text-rpx))`);
+      });
+      return `    ${property}: calc(\n      ${terms.join(' +\n      ')}\n    );`;
     });
     return `  :where(:root:not([data-typography-scale])) .ds-text.ds-text--${role} {\n${declarations.join('\n')}\n  }`;
   });
   // Keep automatic token values off :root so existing static classes stay unchanged.
-  const automatic = responsiveTokens.join('\n').replaceAll(':root:not([data-typography-scale])', ':root:not([data-typography-scale]) .ds-text');
+  const automatic = responsiveTokens.filter(Boolean).join('\n').replaceAll(':root:not([data-typography-scale])', ':root:not([data-typography-scale]) .ds-text');
   const explicit = scales.map(({ name, base }) =>
     `:root[data-typography-scale="${name}"] {\n  --ds-text-auto-rvw: calc(100vw / ${base});\n}`).join('\n');
   fs.writeFileSync(path.join(OUTPUT_DIR, 'typography.css'),
