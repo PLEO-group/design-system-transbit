@@ -364,19 +364,19 @@
     },
     "19": {
       "$type": "fontSizes",
-      "$value": 60
+      "$value": 55
     },
     "20": {
       "$type": "fontSizes",
-      "$value": 76
+      "$value": 60
     },
     "21": {
       "$type": "fontSizes",
-      "$value": 80
+      "$value": 76
     },
     "22": {
       "$type": "fontSizes",
-      "$value": 103
+      "$value": 80
     }
   },
   "letterSpacing": {
@@ -551,7 +551,7 @@
           "fontFamily": "{fontFamilies.geist-mono}",
           "fontWeight": "{fontWeights.geist-mono-0}",
           "lineHeight": "{lineHeights.9}",
-          "fontSize": "{fontSize.22}",
+          "fontSize": "{fontSize.23}",
           "letterSpacing": "{letterSpacing.0}",
           "paragraphSpacing": "{paragraphSpacing.0}",
           "paragraphIndent": "{paragraphIndent.0}",
@@ -565,7 +565,7 @@
           "fontFamily": "{fontFamilies.geist-mono}",
           "fontWeight": "{fontWeights.geist-mono-1}",
           "lineHeight": "{lineHeights.9}",
-          "fontSize": "{fontSize.20}",
+          "fontSize": "{fontSize.21}",
           "letterSpacing": "{letterSpacing.0}",
           "paragraphSpacing": "{paragraphSpacing.0}",
           "paragraphIndent": "{paragraphIndent.0}",
@@ -579,7 +579,7 @@
           "fontFamily": "{fontFamilies.geist-mono}",
           "fontWeight": "{fontWeights.geist-mono-4}",
           "lineHeight": "{lineHeights.11}",
-          "fontSize": "{fontSize.19}",
+          "fontSize": "{fontSize.20}",
           "letterSpacing": "{letterSpacing.0}",
           "paragraphSpacing": "{paragraphSpacing.0}",
           "paragraphIndent": "{paragraphIndent.0}",
@@ -784,7 +784,7 @@
         "fontFamily": "{fontFamilies.geist-mono}",
         "fontWeight": "{fontWeights.geist-mono-0}",
         "lineHeight": "{typo.stat.line-height}",
-        "fontSize": "{fontSize.22}",
+        "fontSize": "{fontSize.23}",
         "letterSpacing": "{letterSpacing.1}",
         "paragraphSpacing": "{paragraphSpacing.0}",
         "paragraphIndent": "{paragraphIndent.0}",
@@ -798,7 +798,7 @@
         "fontFamily": "{fontFamilies.geist-mono}",
         "fontWeight": "{fontWeights.geist-mono-0}",
         "lineHeight": "{typo.display.line-height}",
-        "fontSize": "{fontSize.21}",
+        "fontSize": "{fontSize.22}",
         "letterSpacing": "{letterSpacing.1}",
         "paragraphSpacing": "{paragraphSpacing.0}",
         "paragraphIndent": "{paragraphIndent.0}",
@@ -812,7 +812,7 @@
         "fontFamily": "{fontFamilies.geist-mono}",
         "fontWeight": "{fontWeights.geist-mono-4}",
         "lineHeight": "{lineHeights.11}",
-        "fontSize": "{fontSize.19}",
+        "fontSize": "{fontSize.20}",
         "letterSpacing": "{letterSpacing.1}",
         "paragraphSpacing": "{paragraphSpacing.0}",
         "paragraphIndent": "{paragraphIndent.0}",
@@ -1038,7 +1038,7 @@
         "fontFamily": "{fontFamilies.geist-mono}",
         "fontWeight": "{fontWeights.geist-mono-1}",
         "lineHeight": "{typo.display-sm.line-height}",
-        "fontSize": "{fontSize.20}",
+        "fontSize": "{fontSize.21}",
         "letterSpacing": "{letterSpacing.1}",
         "paragraphSpacing": "{paragraphSpacing.0}",
         "paragraphIndent": "{paragraphIndent.0}",
@@ -1128,7 +1128,7 @@
         "fontFamily": "{fontFamilies.geist-mono}",
         "fontWeight": "{fontWeights.geist-mono-1}",
         "lineHeight": "{typo.display-sm.line-height}",
-        "fontSize": "{fontSize.20}",
+        "fontSize": "{fontSize.21}",
         "letterSpacing": "{letterSpacing.1}",
         "paragraphSpacing": "{paragraphSpacing.0}",
         "paragraphIndent": "{paragraphIndent.0}",
@@ -1576,7 +1576,7 @@
         "fontFamily": "{fontFamilies.geist-mono}",
         "fontWeight": "{fontWeights.geist-mono-0}",
         "lineHeight": "{line-height.84}",
-        "fontSize": "{fontSize.19}",
+        "fontSize": "{fontSize.20}",
         "letterSpacing": "{letterSpacing.3}",
         "paragraphSpacing": "{paragraphSpacing.0}",
         "paragraphIndent": "{paragraphIndent.0}",
@@ -1590,7 +1590,7 @@
         "fontFamily": "{fontFamilies.geist-mono}",
         "fontWeight": "{fontWeights.geist-mono-0}",
         "lineHeight": "{line-height.84}",
-        "fontSize": "{fontSize.21}",
+        "fontSize": "{fontSize.22}",
         "letterSpacing": "{letterSpacing.1}",
         "paragraphSpacing": "{paragraphSpacing.0}",
         "paragraphIndent": "{paragraphIndent.0}",
@@ -1716,7 +1716,7 @@
         "fontFamily": "{fontFamilies.geist-mono}",
         "fontWeight": "{fontWeights.geist-mono-9}",
         "lineHeight": "{typo.display.line-height}",
-        "fontSize": "{fontSize.21}",
+        "fontSize": "{fontSize.22}",
         "letterSpacing": "{letterSpacing.3}",
         "paragraphSpacing": "{paragraphSpacing.0}",
         "paragraphIndent": "{paragraphIndent.0}",
@@ -1730,7 +1730,7 @@
         "fontFamily": "{fontFamilies.geist-mono}",
         "fontWeight": "{fontWeights.geist-mono-0}",
         "lineHeight": "{typo.display.line-height}",
-        "fontSize": "{fontSize.21}",
+        "fontSize": "{fontSize.22}",
         "letterSpacing": "{letterSpacing.3}",
         "paragraphSpacing": "{paragraphSpacing.0}",
         "paragraphIndent": "{paragraphIndent.0}",
@@ -1758,7 +1758,7 @@
         "fontFamily": "{fontFamilies.geist-mono}",
         "fontWeight": "{fontWeights.geist-mono-0}",
         "lineHeight": "{line-height.84}",
-        "fontSize": "{fontSize.21}",
+        "fontSize": "{fontSize.22}",
         "letterSpacing": "{letterSpacing.3}",
         "paragraphSpacing": "{paragraphSpacing.0}",
         "paragraphIndent": "{paragraphIndent.0}",
@@ -1912,7 +1912,7 @@
         "fontFamily": "{fontFamilies.geist-mono}",
         "fontWeight": "{fontWeights.geist-mono-0}",
         "lineHeight": "{line-height.84}",
-        "fontSize": "{fontSize.21}",
+        "fontSize": "{fontSize.22}",
         "letterSpacing": "{letterSpacing.1}",
         "paragraphSpacing": "{paragraphSpacing.0}",
         "paragraphIndent": "{paragraphIndent.0}",
@@ -1995,6 +1995,81 @@
         "textDecoration": "{textDecoration.none}"
       },
       "$description": "Menu tablet i telefon (DEC-53 B)"
+    },
+    "h1 · interlinia 63": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-4}",
+        "lineHeight": "{typo.h1-luzny.line-height}",
+        "fontSize": "{fontSize.20}",
+        "letterSpacing": "{letterSpacing.1}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      },
+      "$description": "Tytuł wpisu aktualności i komunikatu (zwykle w kilku wierszach). Wymiary h1, interlinia 105%: 63 / 57 / 50 / 41."
+    },
+    "kontakt-wartosc": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-0}",
+        "lineHeight": "{lineHeights.1}",
+        "fontSize": "{fontSize.9}",
+        "letterSpacing": "{letterSpacing.1}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      },
+      "$description": "Wartość kanału kontaktu: numer telefonu, e-mail, adres, GPS. Rola typo/kontakt-wartosc."
+    },
+    "kontakt-opis": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist}",
+        "fontWeight": "{fontWeights.geist-mono-1}",
+        "lineHeight": "{lineHeights.4}",
+        "fontSize": "{fontSize.5}",
+        "letterSpacing": "{letterSpacing.1}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      },
+      "$description": "Opis kanału i działu oraz dane rejestrowe w liście kanałów kontaktu. Rola typo/kontakt-opis."
+    },
+    "cytat": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-1}",
+        "lineHeight": "{lineHeights.2}",
+        "fontSize": "{fontSize.7}",
+        "letterSpacing": "{letterSpacing.1}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      },
+      "$description": "Cytat członka zarządu w module Zarząd | Karuzela osób"
+    },
+    "body · interlinia 24": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist}",
+        "fontWeight": "{fontWeights.geist-7}",
+        "lineHeight": "{lineHeights.3}",
+        "fontSize": "{fontSize.7}",
+        "letterSpacing": "{letterSpacing.1}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      },
+      "$description": "Wstęp na podstronie Certyfikaty (body Light 16 z interlinią 24 z projektu desktopu)."
     }
   },
   "textCase": {
