@@ -7,7 +7,7 @@ const { test } = require('node:test');
 test('every source icon has an exported, resizable currentColor component and unchanged raw copy', () => {
   const index = fs.readFileSync('dist/assets/react/icons/index.ts', 'utf8');
   for (const file of fs.readdirSync('assets/icons').filter((name) => name.endsWith('.svg'))) {
-    const name = path.basename(file, '.svg').split('_')
+    const name = path.basename(file, '.svg').split(/[_-]/)
       .map((part) => part[0].toUpperCase() + part.slice(1)).join('');
     const component = fs.readFileSync(`dist/assets/react/icons/${name}.tsx`, 'utf8');
     assert.ok(index.includes(`export { default as ${name} } from "./${name}";`));
@@ -29,6 +29,7 @@ test('npm package includes icons and supports public imports', () => {
     path.resolve('dist/assets/react/icons/IconUiSearch.tsx'));
   const [pack] = JSON.parse(execFileSync('npm', ['pack', '--dry-run', '--json', '--ignore-scripts'], {
     encoding: 'utf8',
+    shell: process.platform === 'win32',
   }));
   const files = new Set(pack.files.map((file) => file.path));
   for (const directory of ['dist/assets/react/icons', 'dist/assets/angular/svg-raw/icons']) {

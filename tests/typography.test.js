@@ -1,5 +1,6 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
+const path = require('node:path');
 const { execFileSync } = require('node:child_process');
 const { test } = require('node:test');
 
@@ -61,8 +62,8 @@ test('token build is repeatable and preserves existing package entry points', ()
   assert.deepEqual(after, before);
   const name = require('../package.json').name;
   assert.equal(require.resolve(name), require.resolve(`${name}/css/tokens.css`));
-  assert.ok(require.resolve(`${name}/css/typography.css`).endsWith('/dist/css/typography.css'));
-  assert.ok(require.resolve(`${name}/css/ds.typografia.desktop.css`).endsWith('/dist/css/ds.typografia.desktop.css'));
+  assert.equal(require.resolve(`${name}/css/typography.css`), path.resolve('dist/css/typography.css'));
+  assert.equal(require.resolve(`${name}/css/ds.typografia.desktop.css`), path.resolve('dist/css/ds.typografia.desktop.css'));
 });
 
 
