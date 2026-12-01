@@ -57,10 +57,10 @@ function variableName(parts) {
   return `--${parts.map(kebab).filter(Boolean).join('-')}`;
 }
 
-function formatValue(token) {
+function formatValue(token, nameForPath) {
   const reference = token.original && token.original.reference;
   if (typeof reference === 'string') {
-    return `var(${variableName(reference.split('.'))})`;
+    return `var(${nameForPath(reference.split('.'))})`;
   }
 
   const value = token.value;
@@ -130,7 +130,14 @@ function build() {
   StyleDictionary.registerFormat({
     name: 'transbit/css-variables',
     formatter: ({ dictionary, options }) => {
-      const names = new Set(dictionary.allProperties.map((token) => variableName(token.path)));
+      const isFacts = options.relativeSource === 'Transbit/Facts-interaction/Value.json';
+      function nameForPath(parts) {
+        return isFacts && ['fontSize', 'letterSpacing'].includes(parts[0])
+          ? variableName(['facts', ...parts])
+          : variableName(parts);
+      }
+
+      const names = new Set(dictionary.allProperties.map((token) => nameForPath(token.path)));
       dictionary.allProperties
         .filter((token) => token.path[0] === 'typo' && token.path.length === 3)
         .forEach((token) => {
@@ -144,15 +151,15 @@ function build() {
         // self-referential. Omitting it correctly inherits the base token.
         .filter((token) => {
           const reference = token.original && token.original.reference;
-          return !reference || variableName(token.path) !== variableName(reference.split('.'));
+          return !reference || nameForPath(token.path) !== nameForPath(reference.split('.'));
         })
         .flatMap((token) => {
-          const name = variableName(token.path);
-          const declarations = [`  ${name}: ${formatValue(token)};`];
+          const name = nameForPath(token.path);
+          const declarations = [`  ${name}: ${formatValue(token, nameForPath)};`];
           if (['font-size', 'line-height'].includes(token.path[0]) ||
               (token.path[0] === 'typo' && ['size', 'line-height'].includes(token.path.at(-1)))) {
             const reference = token.original && token.original.reference;
-            declarations.push(`  ${name}-n: ${reference ? `var(${variableName(reference.split('.'))}-n)` : token.value};`);
+            declarations.push(`  ${name}-n: ${reference ? `var(${nameForPath(reference.split('.'))}-n)` : token.value};`);
           }
           return declarations;
         });

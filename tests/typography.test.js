@@ -18,6 +18,18 @@ test('component sets omit composite typography and retain other tokens', () => {
   assert.match(css, /--primitive-white: #ffffff;/);
 });
 
+test('Facts typography does not override base typography in the bundle', () => {
+  const css = fs.readFileSync('dist/css/tokens.css', 'utf8');
+  for (const [name, base, facts] of [
+    ['font-size-16', '16px', '34'],
+    ['font-size-22', '22px', '80'],
+    ['letter-spacing-0', '0px', '0%'],
+  ]) {
+    assert.deepEqual([...css.matchAll(new RegExp(`^  --${name}: ([^;]+);`, 'gm'))].map((match) => match[1]), [base]);
+    assert.ok(css.includes(`--facts-${name}: ${facts};`));
+  }
+});
+
 test('every complete typography role uses exactly five existing variables', () => {
   const roles = new Set();
   for (const file of fs.readdirSync('tokens/DS/Typografia')) {
