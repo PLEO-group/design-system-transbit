@@ -2,7 +2,16 @@
 
 ## Unreleased
 
+### Fixed
+
+- Exclude Figma prototype state sets from generated CSS so prototype values
+  cannot override public typography primitives.
+
 ### Added
+
+- Optional inherited `--ds-text-scale` (fallback `1`) scales the final font size
+  and line height of all typography variants, including fluid and explicit modes,
+  without changing layout units or letter spacing.
 
 - Opt-in responsive size and line height for `.ds-text.ds-text--<role>`,
   with generated unitless tokens, capped viewport scaling for Mobile (402px),

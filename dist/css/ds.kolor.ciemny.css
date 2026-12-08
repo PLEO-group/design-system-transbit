@@ -1,10 +1,12 @@
 /* Generated from tokens/DS/Kolor/Ciemny.json. Do not edit directly. */
 :root[data-color-mode="dark"] {
+  --marka-znak: var(--szary-100);
   --powierzchnia-strona: var(--szary-25);
   --powierzchnia-sekcja: var(--szary-29);
   --powierzchnia-karta: var(--szary-29);
   --powierzchnia-karta-najechanie: var(--szary-34);
   --powierzchnia-ciemna: var(--szary-18);
+  --powierzchnia-pas-tabeli: var(--szary-34);
   --tekst-mocny: var(--szary-84);
   --tekst-glowny: var(--szary-84);
   --tekst-drugorzedny: var(--szary-70);
@@ -17,9 +19,16 @@
   --tekst-odnosnik: var(--szary-84);
   --tekst-wyrozniony: var(--szary-100);
   --tekst-wyciszony-staly: var(--szary-61);
+  --tekst-menu-mocny: var(--szary-100);
+  --tekst-menu-wyciszony: var(--szary-100);
+  --tekst-menu-numer: var(--szary-100);
   --linia-podzial: var(--szary-34);
   --linia-obrys: var(--szary-34);
   --linia-na-ciemnym: var(--szary-34);
+  --linia-pionowa-jasna: var(--szary-34);
+  --linia-pionowa-ciemna: var(--szary-34);
+  --linia-pionowa-szara: var(--szary-34);
+  --linia-pionowa-tlo: var(--szary-34);
   --akcent-sygnal: var(--czerwien-sygnal);
   --akcent-ciemny: var(--czerwien-ciemna);
   --akcent-blady: var(--czerwien-blada);

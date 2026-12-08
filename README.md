@@ -123,3 +123,24 @@ scales also accept `--rvw` as a responsive pixel override.
 Static size and line-height declarations remain outside the `@supports`
 block; browsers without `min()` use these values. All typography rules stay
 in `components`, so Tailwind utilities can override them.
+
+### Text scale
+
+Set the optional, inherited `--ds-text-scale` to a positive unitless number
+(default via fallback: `1`). It multiplies the final font size and line height
+of every `.ds-text--<role>`, including static, responsive and explicit scales.
+For example, `1.4` gives 140% of both dimensions at the same viewport width;
+`0.6` gives 60%. Caps, interpolation and breakpoints remain unchanged.
+
+```css
+.public-content {
+  --ds-text-scale: var(--accessibility-font-scale, 1);
+}
+.accessibility-widget {
+  --ds-text-scale: 1;
+}
+```
+
+Nested variants each apply the multiplier once to their own token dimensions.
+The variable does not change `--rpx`, `--rvw`, letter spacing or non-text
+dimensions. Larger text can still wrap and increase content-driven heights.

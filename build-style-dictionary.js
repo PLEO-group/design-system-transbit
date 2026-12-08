@@ -7,6 +7,11 @@ const TOKENS_DIR = path.join(ROOT, 'tokens');
 const TEMP_DIR = path.join(ROOT, '.style-dictionary-tmp');
 const OUTPUT_DIR = path.join(ROOT, 'dist', 'css');
 
+// Multiply the completed length, keeping caps and interpolation independent of text scale.
+function scaleText(value) {
+  return `calc((${value}) * var(--ds-text-scale, 1))`;
+}
+
 function walkJsonFiles(directory) {
   return fs.readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
     const fullPath = path.join(directory, entry.name);
@@ -103,7 +108,11 @@ function sourceKey(relativeSource) {
 }
 
 function build() {
-  const sources = walkJsonFiles(TOKENS_DIR).sort();
+  // Interaction state belongs to Figma prototypes, not the public CSS bundle.
+  const sources = walkJsonFiles(TOKENS_DIR).filter((file) => {
+    const source = path.relative(TOKENS_DIR, file).replace(/\\/g, '/');
+    return !source.startsWith('Prototyp/') && !source.startsWith('Transbit/Prototyp-stan/');
+  }).sort();
   fs.rmSync(TEMP_DIR, { recursive: true, force: true });
   fs.rmSync(OUTPUT_DIR, { recursive: true, force: true });
   fs.mkdirSync(TEMP_DIR, { recursive: true });
@@ -191,7 +200,10 @@ function build() {
   fs.writeFileSync(path.join(OUTPUT_DIR, 'tokens.css'), `${bundle}\n`);
   const typography = [...typographyRoles].sort().map((role) => {
     const declarations = Object.entries(typographyProperties)
-      .map(([property, token]) => `    ${property}: var(--typo-${role}-${token});`);
+      .map(([property, token]) => {
+        const value = `var(--typo-${role}-${token})`;
+        return `    ${property}: ${['font-size', 'line-height'].includes(property) ? scaleText(value) : value};`;
+      });
     return `  .ds-text--${role} {\n${declarations.join('\n')}\n  }`;
   });
   const scales = [
@@ -221,8 +233,8 @@ function build() {
     `  .ds-text.ds-text--${role} {\n` +
     `    --ds-text-size-n: var(--typo-${role}-size-n);\n` +
     `    --ds-text-line-height-n: var(--typo-${role}-line-height-n);\n` +
-    `    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));\n` +
-    `    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));\n  }`);
+    `    font-size: ${scaleText('min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))')};\n` +
+    `    line-height: ${scaleText('min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))')};\n  }`);
   const fluid = [...typographyRoles].sort().map((role) => {
     const declarations = ['size', 'line-height'].map((dimension) => {
       const values = dimensionScales.map(({ name }) => scaleDimensions[name][`--typo-${role}-${dimension}-n`]);
@@ -235,7 +247,7 @@ function build() {
         const previous = dimensionScales[index].base;
         terms.push(`(${values[index + 1]} - ${values[index]}) * clamp(0px, calc((100vw - ${previous} * var(--ds-text-rpx)) / ${base - previous}), var(--ds-text-rpx))`);
       });
-      return `    ${property}: calc(\n      ${terms.join(' +\n      ')}\n    );`;
+      return `    ${property}: ${scaleText(`calc(\n      ${terms.join(' +\n      ')}\n    )`)};`;
     });
     return `  :where(:root:not([data-typography-scale])) .ds-text.ds-text--${role} {\n${declarations.join('\n')}\n  }`;
   });

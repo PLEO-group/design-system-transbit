@@ -32,10 +32,10 @@
   --typo-h2-letter-spacing: var(--letter-spacing-0);
   --typo-h3-weight: var(--font-weight-500);
   --typo-h3-family: var(--font-family-geist-mono);
-  --typo-h3-size: var(--font-size-27);
-  --typo-h3-size-n: var(--font-size-27-n);
-  --typo-h3-line-height: var(--line-height-32);
-  --typo-h3-line-height-n: var(--line-height-32-n);
+  --typo-h3-size: var(--font-size-22);
+  --typo-h3-size-n: var(--font-size-22-n);
+  --typo-h3-line-height: var(--line-height-28);
+  --typo-h3-line-height-n: var(--line-height-28-n);
   --typo-h3-letter-spacing: var(--letter-spacing-0);
   --typo-h4-weight: var(--font-weight-500);
   --typo-h4-family: var(--font-family-geist-mono);
@@ -235,6 +235,45 @@
   --typo-haslo-opis-letter-spacing: var(--letter-spacing-0);
   --typo-lead-luzny-line-height: var(--line-height-24);
   --typo-lead-luzny-line-height-n: var(--line-height-24-n);
+  --typo-display-luzny-line-height: var(--line-height-42);
+  --typo-display-luzny-line-height-n: var(--line-height-42-n);
+  --typo-karta-tytul-family: var(--font-family-geist-mono);
+  --typo-karta-tytul-size: var(--font-size-26);
+  --typo-karta-tytul-size-n: var(--font-size-26-n);
+  --typo-karta-tytul-line-height: var(--line-height-32);
+  --typo-karta-tytul-line-height-n: var(--line-height-32-n);
+  --typo-karta-tytul-weight: var(--font-weight-400);
+  --typo-karta-tytul-letter-spacing: var(--letter-spacing-0);
+  --typo-karta-opis-family: var(--font-family-geist);
+  --typo-karta-opis-size: var(--font-size-14);
+  --typo-karta-opis-size-n: var(--font-size-14-n);
+  --typo-karta-opis-line-height: var(--line-height-20);
+  --typo-karta-opis-line-height-n: var(--line-height-20-n);
+  --typo-karta-opis-weight: var(--font-weight-400);
+  --typo-karta-opis-letter-spacing: var(--letter-spacing-0);
+  --typo-kontakt-wartosc-family: var(--font-family-geist-mono);
+  --typo-kontakt-wartosc-size: var(--font-size-15);
+  --typo-kontakt-wartosc-size-n: var(--font-size-15-n);
+  --typo-kontakt-wartosc-line-height: var(--line-height-24);
+  --typo-kontakt-wartosc-line-height-n: var(--line-height-24-n);
+  --typo-kontakt-wartosc-weight: var(--font-weight-500);
+  --typo-kontakt-wartosc-letter-spacing: var(--letter-spacing-0);
+  --typo-kontakt-opis-family: var(--typo-body-sm-family);
+  --typo-kontakt-opis-size: var(--font-size-13);
+  --typo-kontakt-opis-size-n: var(--font-size-13-n);
+  --typo-kontakt-opis-line-height: var(--line-height-18);
+  --typo-kontakt-opis-line-height-n: var(--line-height-18-n);
+  --typo-kontakt-opis-weight: var(--typo-body-sm-weight);
+  --typo-kontakt-opis-letter-spacing: var(--typo-body-sm-letter-spacing);
+  --typo-cytat-family: var(--font-family-geist-mono);
+  --typo-cytat-size: var(--font-size-15);
+  --typo-cytat-size-n: var(--font-size-15-n);
+  --typo-cytat-weight: var(--font-weight-400);
+  --typo-cytat-letter-spacing: var(--letter-spacing-0);
+  --typo-cytat-line-height: var(--line-height-22);
+  --typo-cytat-line-height-n: var(--line-height-22-n);
+  --typo-h1-luzny-line-height: var(--line-height-41);
+  --typo-h1-luzny-line-height-n: var(--line-height-41-n);
 }
 @media (width >= 36rem) {
 :root:not([data-typography-scale]) .ds-text {
@@ -269,10 +308,10 @@
   --typo-h2-letter-spacing: var(--letter-spacing-0);
   --typo-h3-weight: var(--font-weight-500);
   --typo-h3-family: var(--font-family-geist-mono);
-  --typo-h3-size: var(--font-size-28);
-  --typo-h3-size-n: var(--font-size-28-n);
-  --typo-h3-line-height: var(--line-height-34);
-  --typo-h3-line-height-n: var(--line-height-34-n);
+  --typo-h3-size: var(--font-size-24);
+  --typo-h3-size-n: var(--font-size-24-n);
+  --typo-h3-line-height: var(--line-height-30);
+  --typo-h3-line-height-n: var(--line-height-30-n);
   --typo-h3-letter-spacing: var(--letter-spacing-0);
   --typo-h4-weight: var(--font-weight-500);
   --typo-h4-family: var(--font-family-geist-mono);
@@ -472,6 +511,45 @@
   --typo-haslo-opis-letter-spacing: var(--letter-spacing-0);
   --typo-lead-luzny-line-height: var(--line-height-26);
   --typo-lead-luzny-line-height-n: var(--line-height-26-n);
+  --typo-display-luzny-line-height: var(--line-height-59);
+  --typo-display-luzny-line-height-n: var(--line-height-59-n);
+  --typo-karta-tytul-family: var(--font-family-geist-mono);
+  --typo-karta-tytul-size: var(--font-size-26);
+  --typo-karta-tytul-size-n: var(--font-size-26-n);
+  --typo-karta-tytul-line-height: var(--line-height-32);
+  --typo-karta-tytul-line-height-n: var(--line-height-32-n);
+  --typo-karta-tytul-weight: var(--font-weight-400);
+  --typo-karta-tytul-letter-spacing: var(--letter-spacing-0);
+  --typo-karta-opis-family: var(--font-family-geist);
+  --typo-karta-opis-size: var(--font-size-14);
+  --typo-karta-opis-size-n: var(--font-size-14-n);
+  --typo-karta-opis-line-height: var(--line-height-20);
+  --typo-karta-opis-line-height-n: var(--line-height-20-n);
+  --typo-karta-opis-weight: var(--font-weight-400);
+  --typo-karta-opis-letter-spacing: var(--letter-spacing-0);
+  --typo-kontakt-wartosc-family: var(--font-family-geist-mono);
+  --typo-kontakt-wartosc-size: var(--font-size-16);
+  --typo-kontakt-wartosc-size-n: var(--font-size-16-n);
+  --typo-kontakt-wartosc-line-height: var(--line-height-28);
+  --typo-kontakt-wartosc-line-height-n: var(--line-height-28-n);
+  --typo-kontakt-wartosc-weight: var(--font-weight-500);
+  --typo-kontakt-wartosc-letter-spacing: var(--letter-spacing-0);
+  --typo-kontakt-opis-family: var(--typo-body-sm-family);
+  --typo-kontakt-opis-size: var(--font-size-13);
+  --typo-kontakt-opis-size-n: var(--font-size-13-n);
+  --typo-kontakt-opis-line-height: var(--line-height-18);
+  --typo-kontakt-opis-line-height-n: var(--line-height-18-n);
+  --typo-kontakt-opis-weight: var(--typo-body-sm-weight);
+  --typo-kontakt-opis-letter-spacing: var(--typo-body-sm-letter-spacing);
+  --typo-cytat-family: var(--font-family-geist-mono);
+  --typo-cytat-size: var(--font-size-16);
+  --typo-cytat-size-n: var(--font-size-16-n);
+  --typo-cytat-weight: var(--font-weight-400);
+  --typo-cytat-letter-spacing: var(--letter-spacing-0);
+  --typo-cytat-line-height: var(--line-height-24);
+  --typo-cytat-line-height-n: var(--line-height-24-n);
+  --typo-h1-luzny-line-height: var(--line-height-50);
+  --typo-h1-luzny-line-height-n: var(--line-height-50-n);
 }
 }
 @media (width >= 64rem) {
@@ -710,6 +788,45 @@
   --typo-haslo-opis-letter-spacing: var(--letter-spacing-2-6);
   --typo-lead-luzny-line-height: var(--line-height-28);
   --typo-lead-luzny-line-height-n: var(--line-height-28-n);
+  --typo-display-luzny-line-height: var(--line-height-84);
+  --typo-display-luzny-line-height-n: var(--line-height-84-n);
+  --typo-karta-tytul-family: var(--font-family-geist-mono);
+  --typo-karta-tytul-size: var(--font-size-55);
+  --typo-karta-tytul-size-n: var(--font-size-55-n);
+  --typo-karta-tytul-line-height: var(--line-height-54);
+  --typo-karta-tytul-line-height-n: var(--line-height-54-n);
+  --typo-karta-tytul-weight: var(--font-weight-400);
+  --typo-karta-tytul-letter-spacing: var(--letter-spacing-0);
+  --typo-karta-opis-family: var(--font-family-geist);
+  --typo-karta-opis-size: var(--font-size-14);
+  --typo-karta-opis-size-n: var(--font-size-14-n);
+  --typo-karta-opis-line-height: var(--line-height-18);
+  --typo-karta-opis-line-height-n: var(--line-height-18-n);
+  --typo-karta-opis-weight: var(--font-weight-300);
+  --typo-karta-opis-letter-spacing: var(--letter-spacing-0);
+  --typo-kontakt-wartosc-family: var(--font-family-geist-mono);
+  --typo-kontakt-wartosc-size: var(--font-size-18);
+  --typo-kontakt-wartosc-size-n: var(--font-size-18-n);
+  --typo-kontakt-wartosc-line-height: var(--line-height-36);
+  --typo-kontakt-wartosc-line-height-n: var(--line-height-36-n);
+  --typo-kontakt-wartosc-weight: var(--font-weight-500);
+  --typo-kontakt-wartosc-letter-spacing: var(--letter-spacing-0);
+  --typo-kontakt-opis-family: var(--typo-body-sm-family);
+  --typo-kontakt-opis-size: var(--font-size-14);
+  --typo-kontakt-opis-size-n: var(--font-size-14-n);
+  --typo-kontakt-opis-line-height: var(--line-height-20);
+  --typo-kontakt-opis-line-height-n: var(--line-height-20-n);
+  --typo-kontakt-opis-weight: var(--typo-body-sm-weight);
+  --typo-kontakt-opis-letter-spacing: var(--typo-body-sm-letter-spacing);
+  --typo-cytat-family: var(--font-family-geist-mono);
+  --typo-cytat-size: var(--font-size-16);
+  --typo-cytat-size-n: var(--font-size-16-n);
+  --typo-cytat-weight: var(--font-weight-400);
+  --typo-cytat-letter-spacing: var(--letter-spacing-0);
+  --typo-cytat-line-height: var(--line-height-26);
+  --typo-cytat-line-height-n: var(--line-height-26-n);
+  --typo-h1-luzny-line-height: var(--line-height-63);
+  --typo-h1-luzny-line-height-n: var(--line-height-63-n);
 }
 }
 :root[data-typography-scale="mobile"] {
@@ -728,925 +845,1141 @@
   }
   .ds-text--body {
     font-family: var(--typo-body-family);
-    font-size: var(--typo-body-size);
+    font-size: calc((var(--typo-body-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-body-weight);
-    line-height: var(--typo-body-line-height);
+    line-height: calc((var(--typo-body-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-body-letter-spacing);
   }
 
   .ds-text--body-lg {
     font-family: var(--typo-body-lg-family);
-    font-size: var(--typo-body-lg-size);
+    font-size: calc((var(--typo-body-lg-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-body-lg-weight);
-    line-height: var(--typo-body-lg-line-height);
+    line-height: calc((var(--typo-body-lg-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-body-lg-letter-spacing);
   }
 
   .ds-text--body-md {
     font-family: var(--typo-body-md-family);
-    font-size: var(--typo-body-md-size);
+    font-size: calc((var(--typo-body-md-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-body-md-weight);
-    line-height: var(--typo-body-md-line-height);
+    line-height: calc((var(--typo-body-md-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-body-md-letter-spacing);
   }
 
   .ds-text--body-sm {
     font-family: var(--typo-body-sm-family);
-    font-size: var(--typo-body-sm-size);
+    font-size: calc((var(--typo-body-sm-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-body-sm-weight);
-    line-height: var(--typo-body-sm-line-height);
+    line-height: calc((var(--typo-body-sm-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-body-sm-letter-spacing);
   }
 
   .ds-text--body-xs {
     font-family: var(--typo-body-xs-family);
-    font-size: var(--typo-body-xs-size);
+    font-size: calc((var(--typo-body-xs-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-body-xs-weight);
-    line-height: var(--typo-body-xs-line-height);
+    line-height: calc((var(--typo-body-xs-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-body-xs-letter-spacing);
   }
 
   .ds-text--caption {
     font-family: var(--typo-caption-family);
-    font-size: var(--typo-caption-size);
+    font-size: calc((var(--typo-caption-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-caption-weight);
-    line-height: var(--typo-caption-line-height);
+    line-height: calc((var(--typo-caption-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-caption-letter-spacing);
   }
 
   .ds-text--caption-sm {
     font-family: var(--typo-caption-sm-family);
-    font-size: var(--typo-caption-sm-size);
+    font-size: calc((var(--typo-caption-sm-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-caption-sm-weight);
-    line-height: var(--typo-caption-sm-line-height);
+    line-height: calc((var(--typo-caption-sm-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-caption-sm-letter-spacing);
   }
 
   .ds-text--caption-xs {
     font-family: var(--typo-caption-xs-family);
-    font-size: var(--typo-caption-xs-size);
+    font-size: calc((var(--typo-caption-xs-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-caption-xs-weight);
-    line-height: var(--typo-caption-xs-line-height);
+    line-height: calc((var(--typo-caption-xs-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-caption-xs-letter-spacing);
+  }
+
+  .ds-text--cytat {
+    font-family: var(--typo-cytat-family);
+    font-size: calc((var(--typo-cytat-size)) * var(--ds-text-scale, 1));
+    font-weight: var(--typo-cytat-weight);
+    line-height: calc((var(--typo-cytat-line-height)) * var(--ds-text-scale, 1));
+    letter-spacing: var(--typo-cytat-letter-spacing);
   }
 
   .ds-text--display {
     font-family: var(--typo-display-family);
-    font-size: var(--typo-display-size);
+    font-size: calc((var(--typo-display-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-display-weight);
-    line-height: var(--typo-display-line-height);
+    line-height: calc((var(--typo-display-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-display-letter-spacing);
   }
 
   .ds-text--display-sm {
     font-family: var(--typo-display-sm-family);
-    font-size: var(--typo-display-sm-size);
+    font-size: calc((var(--typo-display-sm-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-display-sm-weight);
-    line-height: var(--typo-display-sm-line-height);
+    line-height: calc((var(--typo-display-sm-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-display-sm-letter-spacing);
   }
 
   .ds-text--h1 {
     font-family: var(--typo-h1-family);
-    font-size: var(--typo-h1-size);
+    font-size: calc((var(--typo-h1-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-h1-weight);
-    line-height: var(--typo-h1-line-height);
+    line-height: calc((var(--typo-h1-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-h1-letter-spacing);
   }
 
   .ds-text--h2 {
     font-family: var(--typo-h2-family);
-    font-size: var(--typo-h2-size);
+    font-size: calc((var(--typo-h2-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-h2-weight);
-    line-height: var(--typo-h2-line-height);
+    line-height: calc((var(--typo-h2-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-h2-letter-spacing);
   }
 
   .ds-text--h2-geist {
     font-family: var(--typo-h2-geist-family);
-    font-size: var(--typo-h2-geist-size);
+    font-size: calc((var(--typo-h2-geist-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-h2-geist-weight);
-    line-height: var(--typo-h2-geist-line-height);
+    line-height: calc((var(--typo-h2-geist-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-h2-geist-letter-spacing);
   }
 
   .ds-text--h3 {
     font-family: var(--typo-h3-family);
-    font-size: var(--typo-h3-size);
+    font-size: calc((var(--typo-h3-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-h3-weight);
-    line-height: var(--typo-h3-line-height);
+    line-height: calc((var(--typo-h3-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-h3-letter-spacing);
   }
 
   .ds-text--h3-geist {
     font-family: var(--typo-h3-geist-family);
-    font-size: var(--typo-h3-geist-size);
+    font-size: calc((var(--typo-h3-geist-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-h3-geist-weight);
-    line-height: var(--typo-h3-geist-line-height);
+    line-height: calc((var(--typo-h3-geist-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-h3-geist-letter-spacing);
   }
 
   .ds-text--h3-sm {
     font-family: var(--typo-h3-sm-family);
-    font-size: var(--typo-h3-sm-size);
+    font-size: calc((var(--typo-h3-sm-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-h3-sm-weight);
-    line-height: var(--typo-h3-sm-line-height);
+    line-height: calc((var(--typo-h3-sm-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-h3-sm-letter-spacing);
   }
 
   .ds-text--h4 {
     font-family: var(--typo-h4-family);
-    font-size: var(--typo-h4-size);
+    font-size: calc((var(--typo-h4-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-h4-weight);
-    line-height: var(--typo-h4-line-height);
+    line-height: calc((var(--typo-h4-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-h4-letter-spacing);
   }
 
   .ds-text--haslo {
     font-family: var(--typo-haslo-family);
-    font-size: var(--typo-haslo-size);
+    font-size: calc((var(--typo-haslo-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-haslo-weight);
-    line-height: var(--typo-haslo-line-height);
+    line-height: calc((var(--typo-haslo-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-haslo-letter-spacing);
   }
 
   .ds-text--haslo-opis {
     font-family: var(--typo-haslo-opis-family);
-    font-size: var(--typo-haslo-opis-size);
+    font-size: calc((var(--typo-haslo-opis-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-haslo-opis-weight);
-    line-height: var(--typo-haslo-opis-line-height);
+    line-height: calc((var(--typo-haslo-opis-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-haslo-opis-letter-spacing);
   }
 
   .ds-text--ikona {
     font-family: var(--typo-ikona-family);
-    font-size: var(--typo-ikona-size);
+    font-size: calc((var(--typo-ikona-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-ikona-weight);
-    line-height: var(--typo-ikona-line-height);
+    line-height: calc((var(--typo-ikona-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-ikona-letter-spacing);
+  }
+
+  .ds-text--karta-opis {
+    font-family: var(--typo-karta-opis-family);
+    font-size: calc((var(--typo-karta-opis-size)) * var(--ds-text-scale, 1));
+    font-weight: var(--typo-karta-opis-weight);
+    line-height: calc((var(--typo-karta-opis-line-height)) * var(--ds-text-scale, 1));
+    letter-spacing: var(--typo-karta-opis-letter-spacing);
+  }
+
+  .ds-text--karta-tytul {
+    font-family: var(--typo-karta-tytul-family);
+    font-size: calc((var(--typo-karta-tytul-size)) * var(--ds-text-scale, 1));
+    font-weight: var(--typo-karta-tytul-weight);
+    line-height: calc((var(--typo-karta-tytul-line-height)) * var(--ds-text-scale, 1));
+    letter-spacing: var(--typo-karta-tytul-letter-spacing);
+  }
+
+  .ds-text--kontakt-opis {
+    font-family: var(--typo-kontakt-opis-family);
+    font-size: calc((var(--typo-kontakt-opis-size)) * var(--ds-text-scale, 1));
+    font-weight: var(--typo-kontakt-opis-weight);
+    line-height: calc((var(--typo-kontakt-opis-line-height)) * var(--ds-text-scale, 1));
+    letter-spacing: var(--typo-kontakt-opis-letter-spacing);
+  }
+
+  .ds-text--kontakt-wartosc {
+    font-family: var(--typo-kontakt-wartosc-family);
+    font-size: calc((var(--typo-kontakt-wartosc-size)) * var(--ds-text-scale, 1));
+    font-weight: var(--typo-kontakt-wartosc-weight);
+    line-height: calc((var(--typo-kontakt-wartosc-line-height)) * var(--ds-text-scale, 1));
+    letter-spacing: var(--typo-kontakt-wartosc-letter-spacing);
   }
 
   .ds-text--lead {
     font-family: var(--typo-lead-family);
-    font-size: var(--typo-lead-size);
+    font-size: calc((var(--typo-lead-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-lead-weight);
-    line-height: var(--typo-lead-line-height);
+    line-height: calc((var(--typo-lead-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-lead-letter-spacing);
   }
 
   .ds-text--lead-lg {
     font-family: var(--typo-lead-lg-family);
-    font-size: var(--typo-lead-lg-size);
+    font-size: calc((var(--typo-lead-lg-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-lead-lg-weight);
-    line-height: var(--typo-lead-lg-line-height);
+    line-height: calc((var(--typo-lead-lg-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-lead-lg-letter-spacing);
   }
 
   .ds-text--mono-11 {
     font-family: var(--typo-mono-11-family);
-    font-size: var(--typo-mono-11-size);
+    font-size: calc((var(--typo-mono-11-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-mono-11-weight);
-    line-height: var(--typo-mono-11-line-height);
+    line-height: calc((var(--typo-mono-11-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-mono-11-letter-spacing);
   }
 
   .ds-text--mono-13 {
     font-family: var(--typo-mono-13-family);
-    font-size: var(--typo-mono-13-size);
+    font-size: calc((var(--typo-mono-13-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-mono-13-weight);
-    line-height: var(--typo-mono-13-line-height);
+    line-height: calc((var(--typo-mono-13-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-mono-13-letter-spacing);
   }
 
   .ds-text--mono-2xs {
     font-family: var(--typo-mono-2xs-family);
-    font-size: var(--typo-mono-2xs-size);
+    font-size: calc((var(--typo-mono-2xs-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-mono-2xs-weight);
-    line-height: var(--typo-mono-2xs-line-height);
+    line-height: calc((var(--typo-mono-2xs-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-mono-2xs-letter-spacing);
   }
 
   .ds-text--mono-lg {
     font-family: var(--typo-mono-lg-family);
-    font-size: var(--typo-mono-lg-size);
+    font-size: calc((var(--typo-mono-lg-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-mono-lg-weight);
-    line-height: var(--typo-mono-lg-line-height);
+    line-height: calc((var(--typo-mono-lg-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-mono-lg-letter-spacing);
   }
 
   .ds-text--mono-md {
     font-family: var(--typo-mono-md-family);
-    font-size: var(--typo-mono-md-size);
+    font-size: calc((var(--typo-mono-md-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-mono-md-weight);
-    line-height: var(--typo-mono-md-line-height);
+    line-height: calc((var(--typo-mono-md-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-mono-md-letter-spacing);
   }
 
   .ds-text--mono-sm {
     font-family: var(--typo-mono-sm-family);
-    font-size: var(--typo-mono-sm-size);
+    font-size: calc((var(--typo-mono-sm-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-mono-sm-weight);
-    line-height: var(--typo-mono-sm-line-height);
+    line-height: calc((var(--typo-mono-sm-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-mono-sm-letter-spacing);
   }
 
   .ds-text--mono-xl {
     font-family: var(--typo-mono-xl-family);
-    font-size: var(--typo-mono-xl-size);
+    font-size: calc((var(--typo-mono-xl-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-mono-xl-weight);
-    line-height: var(--typo-mono-xl-line-height);
+    line-height: calc((var(--typo-mono-xl-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-mono-xl-letter-spacing);
   }
 
   .ds-text--mono-xs {
     font-family: var(--typo-mono-xs-family);
-    font-size: var(--typo-mono-xs-size);
+    font-size: calc((var(--typo-mono-xs-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-mono-xs-weight);
-    line-height: var(--typo-mono-xs-line-height);
+    line-height: calc((var(--typo-mono-xs-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-mono-xs-letter-spacing);
   }
 
   .ds-text--nav {
     font-family: var(--typo-nav-family);
-    font-size: var(--typo-nav-size);
+    font-size: calc((var(--typo-nav-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-nav-weight);
-    line-height: var(--typo-nav-line-height);
+    line-height: calc((var(--typo-nav-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-nav-letter-spacing);
   }
 
   .ds-text--overline {
     font-family: var(--typo-overline-family);
-    font-size: var(--typo-overline-size);
+    font-size: calc((var(--typo-overline-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-overline-weight);
-    line-height: var(--typo-overline-line-height);
+    line-height: calc((var(--typo-overline-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-overline-letter-spacing);
   }
 
   .ds-text--stat {
     font-family: var(--typo-stat-family);
-    font-size: var(--typo-stat-size);
+    font-size: calc((var(--typo-stat-size)) * var(--ds-text-scale, 1));
     font-weight: var(--typo-stat-weight);
-    line-height: var(--typo-stat-line-height);
+    line-height: calc((var(--typo-stat-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-stat-letter-spacing);
   }
 @supports (font-size: min(1px, 2px)) {
   .ds-text.ds-text--body {
     --ds-text-size-n: var(--typo-body-size-n);
     --ds-text-line-height-n: var(--typo-body-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--body-lg {
     --ds-text-size-n: var(--typo-body-lg-size-n);
     --ds-text-line-height-n: var(--typo-body-lg-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--body-md {
     --ds-text-size-n: var(--typo-body-md-size-n);
     --ds-text-line-height-n: var(--typo-body-md-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--body-sm {
     --ds-text-size-n: var(--typo-body-sm-size-n);
     --ds-text-line-height-n: var(--typo-body-sm-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--body-xs {
     --ds-text-size-n: var(--typo-body-xs-size-n);
     --ds-text-line-height-n: var(--typo-body-xs-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--caption {
     --ds-text-size-n: var(--typo-caption-size-n);
     --ds-text-line-height-n: var(--typo-caption-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--caption-sm {
     --ds-text-size-n: var(--typo-caption-sm-size-n);
     --ds-text-line-height-n: var(--typo-caption-sm-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--caption-xs {
     --ds-text-size-n: var(--typo-caption-xs-size-n);
     --ds-text-line-height-n: var(--typo-caption-xs-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+  }
+
+  .ds-text.ds-text--cytat {
+    --ds-text-size-n: var(--typo-cytat-size-n);
+    --ds-text-line-height-n: var(--typo-cytat-line-height-n);
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--display {
     --ds-text-size-n: var(--typo-display-size-n);
     --ds-text-line-height-n: var(--typo-display-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--display-sm {
     --ds-text-size-n: var(--typo-display-sm-size-n);
     --ds-text-line-height-n: var(--typo-display-sm-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--h1 {
     --ds-text-size-n: var(--typo-h1-size-n);
     --ds-text-line-height-n: var(--typo-h1-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--h2 {
     --ds-text-size-n: var(--typo-h2-size-n);
     --ds-text-line-height-n: var(--typo-h2-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--h2-geist {
     --ds-text-size-n: var(--typo-h2-geist-size-n);
     --ds-text-line-height-n: var(--typo-h2-geist-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--h3 {
     --ds-text-size-n: var(--typo-h3-size-n);
     --ds-text-line-height-n: var(--typo-h3-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--h3-geist {
     --ds-text-size-n: var(--typo-h3-geist-size-n);
     --ds-text-line-height-n: var(--typo-h3-geist-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--h3-sm {
     --ds-text-size-n: var(--typo-h3-sm-size-n);
     --ds-text-line-height-n: var(--typo-h3-sm-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--h4 {
     --ds-text-size-n: var(--typo-h4-size-n);
     --ds-text-line-height-n: var(--typo-h4-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--haslo {
     --ds-text-size-n: var(--typo-haslo-size-n);
     --ds-text-line-height-n: var(--typo-haslo-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--haslo-opis {
     --ds-text-size-n: var(--typo-haslo-opis-size-n);
     --ds-text-line-height-n: var(--typo-haslo-opis-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--ikona {
     --ds-text-size-n: var(--typo-ikona-size-n);
     --ds-text-line-height-n: var(--typo-ikona-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+  }
+
+  .ds-text.ds-text--karta-opis {
+    --ds-text-size-n: var(--typo-karta-opis-size-n);
+    --ds-text-line-height-n: var(--typo-karta-opis-line-height-n);
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+  }
+
+  .ds-text.ds-text--karta-tytul {
+    --ds-text-size-n: var(--typo-karta-tytul-size-n);
+    --ds-text-line-height-n: var(--typo-karta-tytul-line-height-n);
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+  }
+
+  .ds-text.ds-text--kontakt-opis {
+    --ds-text-size-n: var(--typo-kontakt-opis-size-n);
+    --ds-text-line-height-n: var(--typo-kontakt-opis-line-height-n);
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+  }
+
+  .ds-text.ds-text--kontakt-wartosc {
+    --ds-text-size-n: var(--typo-kontakt-wartosc-size-n);
+    --ds-text-line-height-n: var(--typo-kontakt-wartosc-line-height-n);
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--lead {
     --ds-text-size-n: var(--typo-lead-size-n);
     --ds-text-line-height-n: var(--typo-lead-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--lead-lg {
     --ds-text-size-n: var(--typo-lead-lg-size-n);
     --ds-text-line-height-n: var(--typo-lead-lg-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--mono-11 {
     --ds-text-size-n: var(--typo-mono-11-size-n);
     --ds-text-line-height-n: var(--typo-mono-11-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--mono-13 {
     --ds-text-size-n: var(--typo-mono-13-size-n);
     --ds-text-line-height-n: var(--typo-mono-13-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--mono-2xs {
     --ds-text-size-n: var(--typo-mono-2xs-size-n);
     --ds-text-line-height-n: var(--typo-mono-2xs-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--mono-lg {
     --ds-text-size-n: var(--typo-mono-lg-size-n);
     --ds-text-line-height-n: var(--typo-mono-lg-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--mono-md {
     --ds-text-size-n: var(--typo-mono-md-size-n);
     --ds-text-line-height-n: var(--typo-mono-md-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--mono-sm {
     --ds-text-size-n: var(--typo-mono-sm-size-n);
     --ds-text-line-height-n: var(--typo-mono-sm-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--mono-xl {
     --ds-text-size-n: var(--typo-mono-xl-size-n);
     --ds-text-line-height-n: var(--typo-mono-xl-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--mono-xs {
     --ds-text-size-n: var(--typo-mono-xs-size-n);
     --ds-text-line-height-n: var(--typo-mono-xs-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--nav {
     --ds-text-size-n: var(--typo-nav-size-n);
     --ds-text-line-height-n: var(--typo-nav-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--overline {
     --ds-text-size-n: var(--typo-overline-size-n);
     --ds-text-line-height-n: var(--typo-overline-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
   .ds-text.ds-text--stat {
     --ds-text-size-n: var(--typo-stat-size-n);
     --ds-text-line-height-n: var(--typo-stat-line-height-n);
-    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));
-    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--body {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-16-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-16-n) - var(--font-size-16-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-16-n) - var(--font-size-16-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-16-n) - var(--font-size-16-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-16-n) - var(--font-size-16-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-22-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-22-n) - var(--line-height-22-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-22-n) - var(--line-height-22-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-22-n) - var(--line-height-22-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-22-n) - var(--line-height-22-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--body-lg {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-17-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-17-n) - var(--font-size-17-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-17-n) - var(--font-size-17-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-17-n) - var(--font-size-17-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-17-n) - var(--font-size-17-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-22-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-22-n) - var(--line-height-22-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-22-n) - var(--line-height-22-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-22-n) - var(--line-height-22-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-22-n) - var(--line-height-22-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--body-md {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-15-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-15-n) - var(--font-size-15-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-15-n) - var(--font-size-15-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-15-n) - var(--font-size-15-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-15-n) - var(--font-size-15-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-20-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-20-n) - var(--line-height-20-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-20-n) - var(--line-height-20-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-20-n) - var(--line-height-20-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-20-n) - var(--line-height-20-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--body-sm {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-14-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-14-n) - var(--font-size-14-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-14-n) - var(--font-size-14-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-14-n) - var(--font-size-14-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-14-n) - var(--font-size-14-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-20-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-20-n) - var(--line-height-20-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-20-n) - var(--line-height-20-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-20-n) - var(--line-height-20-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-20-n) - var(--line-height-20-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--body-xs {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-13-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-13-n) - var(--font-size-13-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-13-n) - var(--font-size-13-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-13-n) - var(--font-size-13-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-13-n) - var(--font-size-13-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-17-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-17-n) - var(--line-height-17-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-17-n) - var(--line-height-17-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-17-n) - var(--line-height-17-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-17-n) - var(--line-height-17-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--caption {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-12-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-12-n) - var(--font-size-12-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-12-n) - var(--font-size-12-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-12-n) - var(--font-size-12-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-12-n) - var(--font-size-12-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-16-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-16-n) - var(--line-height-16-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-16-n) - var(--line-height-16-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-16-n) - var(--line-height-16-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-16-n) - var(--line-height-16-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--caption-sm {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-11-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-11-n) - var(--font-size-11-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-11-n) - var(--font-size-11-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-11-n) - var(--font-size-11-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-11-n) - var(--font-size-11-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-15-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-15-n) - var(--line-height-15-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-15-n) - var(--line-height-15-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-15-n) - var(--line-height-15-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-15-n) - var(--line-height-15-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--caption-xs {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-9-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-9-n) - var(--font-size-9-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-9-n) - var(--font-size-9-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-9-n) - var(--font-size-9-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-9-n) - var(--font-size-9-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-12-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-12-n) - var(--line-height-12-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-12-n) - var(--line-height-12-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-12-n) - var(--line-height-12-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-12-n) - var(--line-height-12-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+  }
+
+  :where(:root:not([data-typography-scale])) .ds-text.ds-text--cytat {
+    font-size: calc((calc(
+      var(--font-size-15-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--font-size-16-n) - var(--font-size-15-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--font-size-14-n) - var(--font-size-16-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-16-n) - var(--font-size-14-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
+      var(--line-height-22-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--line-height-24-n) - var(--line-height-22-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--line-height-22-n) - var(--line-height-24-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-26-n) - var(--line-height-22-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--display {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-40-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-56-n) - var(--font-size-40-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-80-n) - var(--font-size-56-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-68-n) - var(--font-size-56-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-80-n) - var(--font-size-68-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-36-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-50-n) - var(--line-height-36-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-72-n) - var(--line-height-50-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-61-n) - var(--line-height-50-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-72-n) - var(--line-height-61-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--display-sm {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-40-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-55-n) - var(--font-size-40-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-76-n) - var(--font-size-55-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-65-n) - var(--font-size-55-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-76-n) - var(--font-size-65-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-37-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-50-n) - var(--line-height-37-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-69-n) - var(--line-height-50-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-59-n) - var(--line-height-50-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-69-n) - var(--line-height-59-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--h1 {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-39-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-48-n) - var(--font-size-39-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-60-n) - var(--font-size-48-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-54-n) - var(--font-size-48-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-60-n) - var(--font-size-54-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-32-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-39-n) - var(--line-height-32-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-49-n) - var(--line-height-39-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-44-n) - var(--line-height-39-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-49-n) - var(--line-height-44-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--h2 {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-26-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-30-n) - var(--font-size-26-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-40-n) - var(--font-size-30-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-38-n) - var(--font-size-30-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-40-n) - var(--font-size-38-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-30-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-34-n) - var(--line-height-30-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-52-n) - var(--line-height-34-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-49-n) - var(--line-height-34-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-52-n) - var(--line-height-49-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--h2-geist {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-24-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-30-n) - var(--font-size-24-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-40-n) - var(--font-size-30-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-38-n) - var(--font-size-30-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-40-n) - var(--font-size-38-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-32-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-40-n) - var(--line-height-32-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-54-n) - var(--line-height-40-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-51-n) - var(--line-height-40-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-54-n) - var(--line-height-51-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--h3 {
-    font-size: calc(
-      var(--font-size-27-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
-      (var(--font-size-28-n) - var(--font-size-27-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-30-n) - var(--font-size-28-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
-      var(--line-height-32-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
-      (var(--line-height-34-n) - var(--line-height-32-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-36-n) - var(--line-height-34-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+    font-size: calc((calc(
+      var(--font-size-22-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--font-size-24-n) - var(--font-size-22-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--font-size-26-n) - var(--font-size-24-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-30-n) - var(--font-size-26-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
+      var(--line-height-28-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--line-height-30-n) - var(--line-height-28-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--line-height-32-n) - var(--line-height-30-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-36-n) - var(--line-height-32-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--h3-geist {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-23-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-23-n) - var(--font-size-23-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-24-n) - var(--font-size-23-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-24-n) - var(--font-size-23-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-24-n) - var(--font-size-24-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-29-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-30-n) - var(--line-height-29-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-31-n) - var(--line-height-30-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-30-n) - var(--line-height-30-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-31-n) - var(--line-height-30-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--h3-sm {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-26-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-27-n) - var(--font-size-26-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-29-n) - var(--font-size-27-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-28-n) - var(--font-size-27-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-29-n) - var(--font-size-28-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-31-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-32-n) - var(--line-height-31-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-34-n) - var(--line-height-32-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-33-n) - var(--line-height-32-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-34-n) - var(--line-height-33-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--h4 {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-19-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-20-n) - var(--font-size-19-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-20-n) - var(--font-size-20-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-20-n) - var(--font-size-20-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-20-n) - var(--font-size-20-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-23-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-24-n) - var(--line-height-23-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-24-n) - var(--line-height-24-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-24-n) - var(--line-height-24-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-24-n) - var(--line-height-24-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--haslo {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-34-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-54-n) - var(--font-size-34-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-80-n) - var(--font-size-54-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-68-n) - var(--font-size-54-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-80-n) - var(--font-size-68-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-40-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-62-n) - var(--line-height-40-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-84-n) - var(--line-height-62-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-71-n) - var(--line-height-62-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-84-n) - var(--line-height-71-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--haslo-opis {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-14-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-18-n) - var(--font-size-14-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-20-n) - var(--font-size-18-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-20-n) - var(--font-size-18-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-20-n) - var(--font-size-20-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-20-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-28-n) - var(--line-height-20-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-28-n) - var(--line-height-28-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-28-n) - var(--line-height-28-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-28-n) - var(--line-height-28-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--ikona {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-21-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-21-n) - var(--font-size-21-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-22-n) - var(--font-size-21-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-22-n) - var(--font-size-21-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-22-n) - var(--font-size-22-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-11-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-12-n) - var(--line-height-11-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-12-n) - var(--line-height-12-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-12-n) - var(--line-height-12-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-12-n) - var(--line-height-12-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+  }
+
+  :where(:root:not([data-typography-scale])) .ds-text.ds-text--karta-opis {
+    font-size: calc((calc(
+      var(--font-size-14-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--font-size-14-n) - var(--font-size-14-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--font-size-14-n) - var(--font-size-14-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-14-n) - var(--font-size-14-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
+      var(--line-height-20-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--line-height-20-n) - var(--line-height-20-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--line-height-18-n) - var(--line-height-20-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-18-n) - var(--line-height-18-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+  }
+
+  :where(:root:not([data-typography-scale])) .ds-text.ds-text--karta-tytul {
+    font-size: calc((calc(
+      var(--font-size-26-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--font-size-26-n) - var(--font-size-26-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--font-size-45-n) - var(--font-size-26-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-55-n) - var(--font-size-45-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
+      var(--line-height-32-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--line-height-32-n) - var(--line-height-32-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--line-height-44-n) - var(--line-height-32-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-54-n) - var(--line-height-44-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+  }
+
+  :where(:root:not([data-typography-scale])) .ds-text.ds-text--kontakt-opis {
+    font-size: calc((calc(
+      var(--font-size-13-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--font-size-13-n) - var(--font-size-13-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--font-size-14-n) - var(--font-size-13-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-14-n) - var(--font-size-14-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
+      var(--line-height-18-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--line-height-18-n) - var(--line-height-18-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--line-height-20-n) - var(--line-height-18-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-20-n) - var(--line-height-20-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+  }
+
+  :where(:root:not([data-typography-scale])) .ds-text.ds-text--kontakt-wartosc {
+    font-size: calc((calc(
+      var(--font-size-15-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--font-size-16-n) - var(--font-size-15-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--font-size-18-n) - var(--font-size-16-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-18-n) - var(--font-size-18-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
+      var(--line-height-24-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--line-height-28-n) - var(--line-height-24-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--line-height-32-n) - var(--line-height-28-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-36-n) - var(--line-height-32-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--lead {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-16-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-16-n) - var(--font-size-16-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-18-n) - var(--font-size-16-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-16-n) - var(--font-size-16-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-18-n) - var(--font-size-16-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-22-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-22-n) - var(--line-height-22-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-22-n) - var(--line-height-22-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-22-n) - var(--line-height-22-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-22-n) - var(--line-height-22-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--lead-lg {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-19-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-20-n) - var(--font-size-19-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-20-n) - var(--font-size-20-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-20-n) - var(--font-size-20-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-20-n) - var(--font-size-20-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-72-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-73-n) - var(--line-height-72-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-74-n) - var(--line-height-73-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-73-n) - var(--line-height-73-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-74-n) - var(--line-height-73-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--mono-11 {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-11-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-11-n) - var(--font-size-11-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-11-n) - var(--font-size-11-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-11-n) - var(--font-size-11-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-11-n) - var(--font-size-11-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-14-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-14-n) - var(--line-height-14-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-14-n) - var(--line-height-14-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-14-n) - var(--line-height-14-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-14-n) - var(--line-height-14-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--mono-13 {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-13-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-13-n) - var(--font-size-13-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-13-n) - var(--font-size-13-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-13-n) - var(--font-size-13-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-13-n) - var(--font-size-13-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-17-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-17-n) - var(--line-height-17-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-17-n) - var(--line-height-17-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-17-n) - var(--line-height-17-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-17-n) - var(--line-height-17-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--mono-2xs {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-9-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-9-n) - var(--font-size-9-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-9-n) - var(--font-size-9-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-9-n) - var(--font-size-9-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-9-n) - var(--font-size-9-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-12-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-12-n) - var(--line-height-12-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-12-n) - var(--line-height-12-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-12-n) - var(--line-height-12-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-12-n) - var(--line-height-12-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--mono-lg {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-17-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-17-n) - var(--font-size-17-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-17-n) - var(--font-size-17-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-17-n) - var(--font-size-17-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-17-n) - var(--font-size-17-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-22-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-22-n) - var(--line-height-22-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-22-n) - var(--line-height-22-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-22-n) - var(--line-height-22-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-22-n) - var(--line-height-22-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--mono-md {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-14-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-14-n) - var(--font-size-14-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-14-n) - var(--font-size-14-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-14-n) - var(--font-size-14-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-14-n) - var(--font-size-14-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-18-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-18-n) - var(--line-height-18-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-18-n) - var(--line-height-18-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-18-n) - var(--line-height-18-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-18-n) - var(--line-height-18-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--mono-sm {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-12-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-12-n) - var(--font-size-12-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-12-n) - var(--font-size-12-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-12-n) - var(--font-size-12-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-12-n) - var(--font-size-12-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-16-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-16-n) - var(--line-height-16-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-16-n) - var(--line-height-16-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-16-n) - var(--line-height-16-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-16-n) - var(--line-height-16-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--mono-xl {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-23-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-24-n) - var(--font-size-23-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-25-n) - var(--font-size-24-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-24-n) - var(--font-size-24-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-25-n) - var(--font-size-24-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-31-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-32-n) - var(--line-height-31-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-33-n) - var(--line-height-32-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-32-n) - var(--line-height-32-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-33-n) - var(--line-height-32-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--mono-xs {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-10-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-10-n) - var(--font-size-10-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-10-n) - var(--font-size-10-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-9-n) - var(--font-size-10-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-10-n) - var(--font-size-9-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-13-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-13-n) - var(--line-height-13-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-13-n) - var(--line-height-13-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-13-n) - var(--line-height-13-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-13-n) - var(--line-height-13-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--nav {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-15-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-15-n) - var(--font-size-15-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-15-n) - var(--font-size-15-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-15-n) - var(--font-size-15-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-15-n) - var(--font-size-15-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-20-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-20-n) - var(--line-height-20-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-20-n) - var(--line-height-20-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-20-n) - var(--line-height-20-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-20-n) - var(--line-height-20-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--overline {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-11-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-11-n) - var(--font-size-11-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-11-n) - var(--font-size-11-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-11-n) - var(--font-size-11-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-11-n) - var(--font-size-11-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-14-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-14-n) - var(--line-height-14-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-14-n) - var(--line-height-14-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-14-n) - var(--line-height-14-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-14-n) - var(--line-height-14-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--stat {
-    font-size: calc(
+    font-size: calc((calc(
       var(--font-size-52-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--font-size-72-n) - var(--font-size-52-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--font-size-103-n) - var(--font-size-72-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
-    line-height: calc(
+      (var(--font-size-88-n) - var(--font-size-72-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-103-n) - var(--font-size-88-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
       var(--line-height-67-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
       (var(--line-height-94-n) - var(--line-height-67-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
-      (var(--line-height-134-n) - var(--line-height-94-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 960), var(--ds-text-rpx))
-    );
+      (var(--line-height-114-n) - var(--line-height-94-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-134-n) - var(--line-height-114-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
   }
 }
 }
