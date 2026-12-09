@@ -13,10 +13,10 @@
     "DS/Typografia/Laptop",
     "DS/Typografia/Tablet",
     "DS/Typografia/Mobile",
-    "Transbit/Metka-prasowa/Value",
+    "Prototype/Metka-prasowa/Value",
     "DS/Odstepy/Value",
-    "Transbit/Prototyp-stan/Value",
-    "Prototyp/Centrum-prasowe-filtry/Value",
-    "Prototyp/Certyfikaty-podglad/Mode 1"
+    "Prototype/Stan/Value",
+    "Prototype/Centrum-prasowe-filtry/Value",
+    "Prototype/Certyfikaty-podglad/Value"
   ]
 }

@@ -221,5 +221,155 @@
       "$value": "01",
       "$description": "O nas: rok widoczny w historii (01-13). Ustawiają go kafle banera; warianty Widoczny przepisują go po zakończeniu przejścia."
     }
+  },
+  "dostepnosc": {
+    "panel-otwarty": {
+      "$type": "boolean",
+      "$value": "false"
+    },
+    "linki": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "Wyłączona"
+    },
+    "naglowki": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "Wyłączona"
+    },
+    "czytnik": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "Wyłączona"
+    },
+    "filtr-odwroc": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "Wyłączona"
+    },
+    "filtr-mono": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "Wyłączona"
+    },
+    "filtr-ciemny-kontrast": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "Wyłączona"
+    },
+    "filtr-jasny-kontrast": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "Wyłączona"
+    },
+    "filtr-niska-saturacja": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "Wyłączona"
+    },
+    "filtr-wysoka-saturacja": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "Wyłączona"
+    },
+    "skala": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "100%"
+    },
+    "font": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "100%"
+    },
+    "skala-minus": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "Domyślny"
+    },
+    "skala-plus": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "Domyślny"
+    },
+    "font-minus": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "Domyślny"
+    },
+    "font-plus": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "Domyślny"
+    },
+    "reset": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "Nieaktywny"
+    }
   }
 }
