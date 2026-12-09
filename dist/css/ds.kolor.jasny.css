@@ -1,10 +1,12 @@
 /* Generated from tokens/DS/Kolor/Jasny.json. Do not edit directly. */
 :root, :root[data-color-mode="light"] {
+  --marka-znak: var(--marka-czern);
   --powierzchnia-strona: var(--szary-92);
   --powierzchnia-sekcja: var(--szary-100);
   --powierzchnia-karta: var(--szary-100);
   --powierzchnia-karta-najechanie: var(--szary-96);
   --powierzchnia-ciemna: var(--szary-18);
+  --powierzchnia-pas-tabeli: var(--szary-96);
   --tekst-mocny: var(--szary-18);
   --tekst-glowny: var(--szary-25);
   --tekst-drugorzedny: var(--szary-42);
@@ -17,9 +19,16 @@
   --tekst-odnosnik: var(--marka-czerwien);
   --tekst-wyrozniony: var(--szary-25);
   --tekst-wyciszony-staly: var(--szary-61);
+  --tekst-menu-mocny: var(--szary-18);
+  --tekst-menu-wyciszony: var(--szary-61);
+  --tekst-menu-numer: var(--szary-80);
   --linia-podzial: var(--szary-84);
   --linia-obrys: var(--szary-80);
   --linia-na-ciemnym: var(--szary-34);
+  --linia-pionowa-jasna: var(--szary-100);
+  --linia-pionowa-ciemna: var(--szary-42);
+  --linia-pionowa-szara: var(--szary-70);
+  --linia-pionowa-tlo: var(--szary-92);
   --akcent-sygnal: var(--czerwien-sygnal);
   --akcent-ciemny: var(--czerwien-ciemna);
   --akcent-blady: var(--czerwien-blada);

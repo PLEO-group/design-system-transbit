@@ -21,6 +21,8 @@ test('component sets omit composite typography and retain other tokens', () => {
 
 test('Facts typography does not override base typography in the bundle', () => {
   const css = fs.readFileSync('dist/css/tokens.css', 'utf8');
+  assert.doesNotMatch(css, /Generated from tokens\/(?:Prototyp\/|Transbit\/Prototyp-stan\/)/);
+  assert.deepEqual([...css.matchAll(/^  --font-size-23: ([^;]+);/gm)].map((match) => match[1]), ['23px']);
   for (const [name, base, facts] of [
     ['font-size-16', '16px', '34'],
     ['font-size-22', '22px', '80'],
@@ -48,7 +50,10 @@ test('every complete typography role uses exactly five existing variables', () =
   const variables = fs.readFileSync('dist/css/tokens.css', 'utf8');
   for (const [, role, body] of rules) {
     assert.equal(body.trim(), Object.entries(properties)
-      .map(([property, token]) => `${property}: var(--typo-${role}-${token});`).join('\n    '));
+      .map(([property, token]) => {
+        const value = `var(--typo-${role}-${token})`;
+        return `${property}: ${['font-size', 'line-height'].includes(property) ? `calc((${value}) * var(--ds-text-scale, 1))` : value};`;
+      }).join('\n    '));
     for (const token of Object.values(properties)) {
       assert.ok(variables.includes(`--typo-${role}-${token}:`));
     }
@@ -99,8 +104,9 @@ test('automatic dimensions are continuous and match DS values at design widths',
     assert.doesNotMatch(body, /var\(--rvw/);
     for (const [property, dimension] of [['font-size', 'size'], ['line-height', 'line-height']]) {
       const expression = body.match(new RegExp(`${property}: calc\\(([\\s\\S]*?)\\);`))[1];
-      const measure = (width) => {
+      const measure = (width, scale = 1) => {
         const arithmetic = expression
+          .replace(/var\(--ds-text-scale, 1\)/g, String(scale))
           .replace(/var\((--[\w-]+)\)/g, (_, name) => {
             assert.ok(name === '--ds-text-rpx' || Object.hasOwn(numbers, name), name);
             return name === '--ds-text-rpx' ? '1' : String(numbers[name]);
@@ -118,6 +124,12 @@ test('automatic dimensions are continuous and match DS values at design widths',
       }
       assert.equal(measure(201), measure(402) / 2);
       assert.equal(measure(2560), measure(1728));
+      for (const width of [402, 600, 820, 1000, 1280, 1500, 1728]) {
+        for (const scale of [0.6, 1, 1.4]) {
+          assert.ok(Math.abs(measure(width, scale) - measure(width) * scale) < 1e-9,
+            `${role} ${property} scale ${scale} at ${width}`);
+        }
+      }
       for (const width of [402, 576, 768, 1024, 1280, 1728, 1920]) {
         assert.ok(Math.abs(measure(width + 1) - measure(width - 1)) < 0.6,
           `${role} ${property} jumps at ${width}`);

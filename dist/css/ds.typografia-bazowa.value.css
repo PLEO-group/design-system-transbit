@@ -66,6 +66,8 @@
   --font-size-39-n: 39;
   --font-size-40: 40px;
   --font-size-40-n: 40;
+  --font-size-45: 45px;
+  --font-size-45-n: 45;
   --font-size-48: 48px;
   --font-size-48-n: 48;
   --font-size-52: 52px;
@@ -142,6 +144,8 @@
   --line-height-39-n: 39;
   --line-height-40: 40px;
   --line-height-40-n: 40;
+  --line-height-41: 41px;
+  --line-height-41-n: 41;
   --line-height-42: 42px;
   --line-height-42-n: 42;
   --line-height-44: 44px;
@@ -160,12 +164,16 @@
   --line-height-52-n: 52;
   --line-height-54: 54px;
   --line-height-54-n: 54;
+  --line-height-57: 57px;
+  --line-height-57-n: 57;
   --line-height-59: 59px;
   --line-height-59-n: 59;
   --line-height-61: 61px;
   --line-height-61-n: 61;
   --line-height-62: 62px;
   --line-height-62-n: 62;
+  --line-height-63: 63px;
+  --line-height-63-n: 63;
   --line-height-67: 67px;
   --line-height-67-n: 67;
   --line-height-69: 69px;

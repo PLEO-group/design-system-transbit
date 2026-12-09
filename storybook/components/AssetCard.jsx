@@ -20,7 +20,8 @@ export const AssetCard = ({ asset }) => {
   return (
     <div style={cardStyle} className={asset.type === 'icon' ? 'asset-card' : ''}>
       <div style={{ width: size, height: asset.type === 'icon' ? size : 'auto' }}>
-        {asset.Component && <asset.Component aria-hidden="true" style={{ maxWidth: '100%', height: 'auto' }} />}
+        {asset.Component && <asset.Component aria-hidden="true"
+                                             style={{ maxWidth: '100%', height: 'auto' }} />}
       </div>
       <p style={{ margin: '12px 0 0', fontSize: 13, wordBreak: 'break-word' }}>{asset.name}</p>
     </div>
