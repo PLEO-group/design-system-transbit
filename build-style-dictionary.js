@@ -111,7 +111,7 @@ function build() {
   // Interaction state belongs to Figma prototypes, not the public CSS bundle.
   const sources = walkJsonFiles(TOKENS_DIR).filter((file) => {
     const source = path.relative(TOKENS_DIR, file).replace(/\\/g, '/');
-    return !source.startsWith('Prototyp/') && !source.startsWith('Transbit/Prototyp-stan/');
+    return !/^(?:Prototype|Prototyp|Transbit\/Prototyp-stan)\//.test(source);
   }).sort();
   fs.rmSync(TEMP_DIR, { recursive: true, force: true });
   fs.rmSync(OUTPUT_DIR, { recursive: true, force: true });

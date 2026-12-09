@@ -21,7 +21,7 @@ test('component sets omit composite typography and retain other tokens', () => {
 
 test('Facts typography does not override base typography in the bundle', () => {
   const css = fs.readFileSync('dist/css/tokens.css', 'utf8');
-  assert.doesNotMatch(css, /Generated from tokens\/(?:Prototyp\/|Transbit\/Prototyp-stan\/)/);
+  assert.doesNotMatch(css, /Generated from tokens\/(?:Prototype|Prototyp|Transbit\/Prototyp-stan)\//);
   assert.deepEqual([...css.matchAll(/^  --font-size-23: ([^;]+);/gm)].map((match) => match[1]), ['23px']);
   for (const [name, base, facts] of [
     ['font-size-16', '16px', '34'],
