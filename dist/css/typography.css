@@ -274,6 +274,94 @@
   --typo-cytat-line-height-n: var(--line-height-22-n);
   --typo-h1-luzny-line-height: var(--line-height-41);
   --typo-h1-luzny-line-height-n: var(--line-height-41-n);
+  --typo-cyfra-duza-family: var(--font-family-geist-mono);
+  --typo-cyfra-duza-size: var(--font-size-40);
+  --typo-cyfra-duza-size-n: var(--font-size-40-n);
+  --typo-cyfra-duza-line-height: var(--line-height-44);
+  --typo-cyfra-duza-line-height-n: var(--line-height-44-n);
+  --typo-cyfra-duza-letter-spacing: var(--letter-spacing-3);
+  --typo-cyfra-duza-weight: var(--font-weight-200);
+  --typo-lead-sekcji-family: var(--font-family-geist);
+  --typo-lead-sekcji-size: var(--font-size-16);
+  --typo-lead-sekcji-size-n: var(--font-size-16-n);
+  --typo-lead-sekcji-line-height: var(--line-height-22);
+  --typo-lead-sekcji-line-height-n: var(--line-height-22-n);
+  --typo-lead-sekcji-letter-spacing: var(--letter-spacing-0);
+  --typo-lead-sekcji-weight: var(--font-weight-300);
+  --typo-liczba-xl-family: var(--font-family-geist-mono);
+  --typo-liczba-xl-size: var(--font-size-64);
+  --typo-liczba-xl-size-n: var(--font-size-64-n);
+  --typo-liczba-xl-line-height: var(--line-height-64);
+  --typo-liczba-xl-line-height-n: var(--line-height-64-n);
+  --typo-liczba-xl-letter-spacing: var(--letter-spacing-4);
+  --typo-liczba-xl-weight: var(--font-weight-200);
+  --typo-tytul-slajdu-family: var(--font-family-geist-mono);
+  --typo-tytul-slajdu-size: var(--font-size-17);
+  --typo-tytul-slajdu-size-n: var(--font-size-17-n);
+  --typo-tytul-slajdu-line-height: var(--line-height-22);
+  --typo-tytul-slajdu-line-height-n: var(--line-height-22-n);
+  --typo-tytul-slajdu-letter-spacing: var(--letter-spacing-0);
+  --typo-tytul-slajdu-weight: var(--font-weight-400);
+  --typo-tekst-slajdu-family: var(--font-family-geist);
+  --typo-tekst-slajdu-size: var(--font-size-14);
+  --typo-tekst-slajdu-size-n: var(--font-size-14-n);
+  --typo-tekst-slajdu-line-height: var(--line-height-20);
+  --typo-tekst-slajdu-line-height-n: var(--line-height-20-n);
+  --typo-tekst-slajdu-letter-spacing: var(--letter-spacing-0);
+  --typo-tekst-slajdu-weight: var(--font-weight-300);
+  --typo-nadtytul-family: var(--font-family-geist-mono);
+  --typo-nadtytul-size: var(--font-size-10);
+  --typo-nadtytul-size-n: var(--font-size-10-n);
+  --typo-nadtytul-line-height: var(--line-height-14);
+  --typo-nadtytul-line-height-n: var(--line-height-14-n);
+  --typo-nadtytul-letter-spacing: var(--letter-spacing-1-3);
+  --typo-nadtytul-weight: var(--font-weight-400);
+  --typo-strzalka-family: var(--font-family-geist-mono);
+  --typo-strzalka-size: var(--font-size-20);
+  --typo-strzalka-size-n: var(--font-size-20-n);
+  --typo-strzalka-line-height: var(--line-height-20);
+  --typo-strzalka-line-height-n: var(--line-height-20-n);
+  --typo-strzalka-letter-spacing: var(--letter-spacing-0);
+  --typo-strzalka-weight: var(--font-weight-300);
+  --typo-tytul-sekcji-lg-family: var(--font-family-geist-mono);
+  --typo-tytul-sekcji-lg-size: var(--font-size-26);
+  --typo-tytul-sekcji-lg-size-n: var(--font-size-26-n);
+  --typo-tytul-sekcji-lg-line-height: var(--line-height-30);
+  --typo-tytul-sekcji-lg-line-height-n: var(--line-height-30-n);
+  --typo-tytul-sekcji-lg-letter-spacing: var(--letter-spacing-0);
+  --typo-tytul-sekcji-lg-weight: var(--font-weight-400);
+  --typo-tytul-podstrony-size: 44px;
+  --typo-tytul-podstrony-size-n: 44;
+  --typo-tytul-podstrony-line-height: 46px;
+  --typo-tytul-podstrony-line-height-n: 46;
+  --typo-lead-podstrony-size: 16px;
+  --typo-lead-podstrony-size-n: 16;
+  --typo-lead-podstrony-line-height: 23px;
+  --typo-lead-podstrony-line-height-n: 23;
+  --typo-tytul-sekcji-size: 28px;
+  --typo-tytul-sekcji-size-n: 28;
+  --typo-tytul-sekcji-line-height: 35px;
+  --typo-tytul-sekcji-line-height-n: 35;
+  --typo-licznik-size: 56px;
+  --typo-licznik-size-n: 56;
+  --typo-licznik-line-height: 48px;
+  --typo-licznik-line-height-n: 48;
+  --typo-kafel-nazwa-size: 20px;
+  --typo-kafel-nazwa-size-n: 20;
+  --typo-kafel-nazwa-line-height: 22px;
+  --typo-kafel-nazwa-line-height-n: 22;
+  --typo-scena-nazwa-size: 22px;
+  --typo-scena-nazwa-size-n: 22;
+  --typo-scena-nazwa-line-height: 26px;
+  --typo-scena-nazwa-line-height-n: 26;
+  --typo-zaslepka-nazwa-size: 22px;
+  --typo-zaslepka-nazwa-size-n: 22;
+  --typo-zaslepka-nazwa-line-height: 22px;
+  --typo-zaslepka-nazwa-line-height-n: 22;
+  --typo-napis-tla-size: 69px;
+  --typo-napis-tla-size-n: 69;
+  --typo-napis-tla-line-height: 55px;
+  --typo-napis-tla-line-height-n: 55;
 }
 @media (width >= 36rem) {
 :root:not([data-typography-scale]) .ds-text {
@@ -550,6 +638,94 @@
   --typo-cytat-line-height-n: var(--line-height-24-n);
   --typo-h1-luzny-line-height: var(--line-height-50);
   --typo-h1-luzny-line-height-n: var(--line-height-50-n);
+  --typo-cyfra-duza-family: var(--font-family-geist-mono);
+  --typo-cyfra-duza-size: var(--font-size-56);
+  --typo-cyfra-duza-size-n: var(--font-size-56-n);
+  --typo-cyfra-duza-line-height: var(--line-height-56);
+  --typo-cyfra-duza-line-height-n: var(--line-height-56-n);
+  --typo-cyfra-duza-letter-spacing: var(--letter-spacing-3);
+  --typo-cyfra-duza-weight: var(--font-weight-200);
+  --typo-lead-sekcji-family: var(--font-family-geist);
+  --typo-lead-sekcji-size: var(--font-size-16);
+  --typo-lead-sekcji-size-n: var(--font-size-16-n);
+  --typo-lead-sekcji-line-height: var(--line-height-22);
+  --typo-lead-sekcji-line-height-n: var(--line-height-22-n);
+  --typo-lead-sekcji-letter-spacing: var(--letter-spacing-0);
+  --typo-lead-sekcji-weight: var(--font-weight-300);
+  --typo-liczba-xl-family: var(--font-family-geist-mono);
+  --typo-liczba-xl-size: var(--font-size-72);
+  --typo-liczba-xl-size-n: var(--font-size-72-n);
+  --typo-liczba-xl-line-height: var(--line-height-72);
+  --typo-liczba-xl-line-height-n: var(--line-height-72-n);
+  --typo-liczba-xl-letter-spacing: var(--letter-spacing-4);
+  --typo-liczba-xl-weight: var(--font-weight-200);
+  --typo-tytul-slajdu-family: var(--font-family-geist-mono);
+  --typo-tytul-slajdu-size: var(--font-size-17);
+  --typo-tytul-slajdu-size-n: var(--font-size-17-n);
+  --typo-tytul-slajdu-line-height: var(--line-height-22);
+  --typo-tytul-slajdu-line-height-n: var(--line-height-22-n);
+  --typo-tytul-slajdu-letter-spacing: var(--letter-spacing-0);
+  --typo-tytul-slajdu-weight: var(--font-weight-400);
+  --typo-tekst-slajdu-family: var(--font-family-geist);
+  --typo-tekst-slajdu-size: var(--font-size-14);
+  --typo-tekst-slajdu-size-n: var(--font-size-14-n);
+  --typo-tekst-slajdu-line-height: var(--line-height-20);
+  --typo-tekst-slajdu-line-height-n: var(--line-height-20-n);
+  --typo-tekst-slajdu-letter-spacing: var(--letter-spacing-0);
+  --typo-tekst-slajdu-weight: var(--font-weight-300);
+  --typo-nadtytul-family: var(--font-family-geist-mono);
+  --typo-nadtytul-size: var(--font-size-10);
+  --typo-nadtytul-size-n: var(--font-size-10-n);
+  --typo-nadtytul-line-height: var(--line-height-14);
+  --typo-nadtytul-line-height-n: var(--line-height-14-n);
+  --typo-nadtytul-letter-spacing: var(--letter-spacing-1-3);
+  --typo-nadtytul-weight: var(--font-weight-400);
+  --typo-strzalka-family: var(--font-family-geist-mono);
+  --typo-strzalka-size: var(--font-size-20);
+  --typo-strzalka-size-n: var(--font-size-20-n);
+  --typo-strzalka-line-height: var(--line-height-20);
+  --typo-strzalka-line-height-n: var(--line-height-20-n);
+  --typo-strzalka-letter-spacing: var(--letter-spacing-0);
+  --typo-strzalka-weight: var(--font-weight-300);
+  --typo-tytul-sekcji-lg-family: var(--font-family-geist-mono);
+  --typo-tytul-sekcji-lg-size: var(--font-size-30);
+  --typo-tytul-sekcji-lg-size-n: var(--font-size-30-n);
+  --typo-tytul-sekcji-lg-line-height: var(--line-height-34);
+  --typo-tytul-sekcji-lg-line-height-n: var(--line-height-34-n);
+  --typo-tytul-sekcji-lg-letter-spacing: var(--letter-spacing-0);
+  --typo-tytul-sekcji-lg-weight: var(--font-weight-400);
+  --typo-tytul-podstrony-size: 44px;
+  --typo-tytul-podstrony-size-n: 44;
+  --typo-tytul-podstrony-line-height: 46px;
+  --typo-tytul-podstrony-line-height-n: 46;
+  --typo-lead-podstrony-size: 16px;
+  --typo-lead-podstrony-size-n: 16;
+  --typo-lead-podstrony-line-height: 23px;
+  --typo-lead-podstrony-line-height-n: 23;
+  --typo-tytul-sekcji-size: 28px;
+  --typo-tytul-sekcji-size-n: 28;
+  --typo-tytul-sekcji-line-height: 35px;
+  --typo-tytul-sekcji-line-height-n: 35;
+  --typo-licznik-size: 56px;
+  --typo-licznik-size-n: 56;
+  --typo-licznik-line-height: 48px;
+  --typo-licznik-line-height-n: 48;
+  --typo-kafel-nazwa-size: 20px;
+  --typo-kafel-nazwa-size-n: 20;
+  --typo-kafel-nazwa-line-height: 22px;
+  --typo-kafel-nazwa-line-height-n: 22;
+  --typo-scena-nazwa-size: 22px;
+  --typo-scena-nazwa-size-n: 22;
+  --typo-scena-nazwa-line-height: 26px;
+  --typo-scena-nazwa-line-height-n: 26;
+  --typo-zaslepka-nazwa-size: 22px;
+  --typo-zaslepka-nazwa-size-n: 22;
+  --typo-zaslepka-nazwa-line-height: 22px;
+  --typo-zaslepka-nazwa-line-height-n: 22;
+  --typo-napis-tla-size: 141px;
+  --typo-napis-tla-size-n: 141;
+  --typo-napis-tla-line-height: 113px;
+  --typo-napis-tla-line-height-n: 113;
 }
 }
 @media (width >= 64rem) {
@@ -827,6 +1003,94 @@
   --typo-cytat-line-height-n: var(--line-height-26-n);
   --typo-h1-luzny-line-height: var(--line-height-63);
   --typo-h1-luzny-line-height-n: var(--line-height-63-n);
+  --typo-cyfra-duza-family: var(--font-family-geist-mono);
+  --typo-cyfra-duza-size: var(--font-size-96);
+  --typo-cyfra-duza-size-n: var(--font-size-96-n);
+  --typo-cyfra-duza-line-height: var(--line-height-96);
+  --typo-cyfra-duza-line-height-n: var(--line-height-96-n);
+  --typo-cyfra-duza-letter-spacing: var(--letter-spacing-3);
+  --typo-cyfra-duza-weight: var(--font-weight-200);
+  --typo-lead-sekcji-family: var(--font-family-geist);
+  --typo-lead-sekcji-size: var(--font-size-16);
+  --typo-lead-sekcji-size-n: var(--font-size-16-n);
+  --typo-lead-sekcji-line-height: var(--line-height-24);
+  --typo-lead-sekcji-line-height-n: var(--line-height-24-n);
+  --typo-lead-sekcji-letter-spacing: var(--letter-spacing-0);
+  --typo-lead-sekcji-weight: var(--font-weight-300);
+  --typo-liczba-xl-family: var(--font-family-geist-mono);
+  --typo-liczba-xl-size: var(--font-size-128);
+  --typo-liczba-xl-size-n: var(--font-size-128-n);
+  --typo-liczba-xl-line-height: var(--line-height-120);
+  --typo-liczba-xl-line-height-n: var(--line-height-120-n);
+  --typo-liczba-xl-letter-spacing: var(--letter-spacing-4);
+  --typo-liczba-xl-weight: var(--font-weight-200);
+  --typo-tytul-slajdu-family: var(--font-family-geist-mono);
+  --typo-tytul-slajdu-size: var(--font-size-30);
+  --typo-tytul-slajdu-size-n: var(--font-size-30-n);
+  --typo-tytul-slajdu-line-height: var(--line-height-38);
+  --typo-tytul-slajdu-line-height-n: var(--line-height-38-n);
+  --typo-tytul-slajdu-letter-spacing: var(--letter-spacing-0);
+  --typo-tytul-slajdu-weight: var(--font-weight-400);
+  --typo-tekst-slajdu-family: var(--font-family-geist);
+  --typo-tekst-slajdu-size: var(--font-size-18);
+  --typo-tekst-slajdu-size-n: var(--font-size-18-n);
+  --typo-tekst-slajdu-line-height: var(--line-height-28);
+  --typo-tekst-slajdu-line-height-n: var(--line-height-28-n);
+  --typo-tekst-slajdu-letter-spacing: var(--letter-spacing-0);
+  --typo-tekst-slajdu-weight: var(--font-weight-300);
+  --typo-nadtytul-family: var(--font-family-geist-mono);
+  --typo-nadtytul-size: var(--font-size-10);
+  --typo-nadtytul-size-n: var(--font-size-10-n);
+  --typo-nadtytul-line-height: var(--line-height-14);
+  --typo-nadtytul-line-height-n: var(--line-height-14-n);
+  --typo-nadtytul-letter-spacing: var(--letter-spacing-1-3);
+  --typo-nadtytul-weight: var(--font-weight-400);
+  --typo-strzalka-family: var(--font-family-geist-mono);
+  --typo-strzalka-size: var(--font-size-20);
+  --typo-strzalka-size-n: var(--font-size-20-n);
+  --typo-strzalka-line-height: var(--line-height-20);
+  --typo-strzalka-line-height-n: var(--line-height-20-n);
+  --typo-strzalka-letter-spacing: var(--letter-spacing-0);
+  --typo-strzalka-weight: var(--font-weight-300);
+  --typo-tytul-sekcji-lg-family: var(--font-family-geist-mono);
+  --typo-tytul-sekcji-lg-size: var(--font-size-48);
+  --typo-tytul-sekcji-lg-size-n: var(--font-size-48-n);
+  --typo-tytul-sekcji-lg-line-height: var(--line-height-56);
+  --typo-tytul-sekcji-lg-line-height-n: var(--line-height-56-n);
+  --typo-tytul-sekcji-lg-letter-spacing: var(--letter-spacing-0-4);
+  --typo-tytul-sekcji-lg-weight: var(--font-weight-400);
+  --typo-tytul-podstrony-size: 84px;
+  --typo-tytul-podstrony-size-n: 84;
+  --typo-tytul-podstrony-line-height: 87px;
+  --typo-tytul-podstrony-line-height-n: 87;
+  --typo-lead-podstrony-size: 18px;
+  --typo-lead-podstrony-size-n: 18;
+  --typo-lead-podstrony-line-height: 26px;
+  --typo-lead-podstrony-line-height-n: 26;
+  --typo-tytul-sekcji-size: 40px;
+  --typo-tytul-sekcji-size-n: 40;
+  --typo-tytul-sekcji-line-height: 50px;
+  --typo-tytul-sekcji-line-height-n: 50;
+  --typo-licznik-size: 88px;
+  --typo-licznik-size-n: 88;
+  --typo-licznik-line-height: 75px;
+  --typo-licznik-line-height-n: 75;
+  --typo-kafel-nazwa-size: 26px;
+  --typo-kafel-nazwa-size-n: 26;
+  --typo-kafel-nazwa-line-height: 29px;
+  --typo-kafel-nazwa-line-height-n: 29;
+  --typo-scena-nazwa-size: 28px;
+  --typo-scena-nazwa-size-n: 28;
+  --typo-scena-nazwa-line-height: 34px;
+  --typo-scena-nazwa-line-height-n: 34;
+  --typo-zaslepka-nazwa-size: 34px;
+  --typo-zaslepka-nazwa-size-n: 34;
+  --typo-zaslepka-nazwa-line-height: 34px;
+  --typo-zaslepka-nazwa-line-height-n: 34;
+  --typo-napis-tla-size: 295px;
+  --typo-napis-tla-size-n: 295;
+  --typo-napis-tla-line-height: 236px;
+  --typo-napis-tla-line-height-n: 236;
 }
 }
 :root[data-typography-scale="mobile"] {
@@ -905,6 +1169,14 @@
     font-weight: var(--typo-caption-xs-weight);
     line-height: calc((var(--typo-caption-xs-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-caption-xs-letter-spacing);
+  }
+
+  .ds-text--cyfra-duza {
+    font-family: var(--typo-cyfra-duza-family);
+    font-size: calc((var(--typo-cyfra-duza-size)) * var(--ds-text-scale, 1));
+    font-weight: var(--typo-cyfra-duza-weight);
+    line-height: calc((var(--typo-cyfra-duza-line-height)) * var(--ds-text-scale, 1));
+    letter-spacing: var(--typo-cyfra-duza-letter-spacing);
   }
 
   .ds-text--cytat {
@@ -1059,6 +1331,22 @@
     letter-spacing: var(--typo-lead-lg-letter-spacing);
   }
 
+  .ds-text--lead-sekcji {
+    font-family: var(--typo-lead-sekcji-family);
+    font-size: calc((var(--typo-lead-sekcji-size)) * var(--ds-text-scale, 1));
+    font-weight: var(--typo-lead-sekcji-weight);
+    line-height: calc((var(--typo-lead-sekcji-line-height)) * var(--ds-text-scale, 1));
+    letter-spacing: var(--typo-lead-sekcji-letter-spacing);
+  }
+
+  .ds-text--liczba-xl {
+    font-family: var(--typo-liczba-xl-family);
+    font-size: calc((var(--typo-liczba-xl-size)) * var(--ds-text-scale, 1));
+    font-weight: var(--typo-liczba-xl-weight);
+    line-height: calc((var(--typo-liczba-xl-line-height)) * var(--ds-text-scale, 1));
+    letter-spacing: var(--typo-liczba-xl-letter-spacing);
+  }
+
   .ds-text--mono-11 {
     font-family: var(--typo-mono-11-family);
     font-size: calc((var(--typo-mono-11-size)) * var(--ds-text-scale, 1));
@@ -1123,6 +1411,14 @@
     letter-spacing: var(--typo-mono-xs-letter-spacing);
   }
 
+  .ds-text--nadtytul {
+    font-family: var(--typo-nadtytul-family);
+    font-size: calc((var(--typo-nadtytul-size)) * var(--ds-text-scale, 1));
+    font-weight: var(--typo-nadtytul-weight);
+    line-height: calc((var(--typo-nadtytul-line-height)) * var(--ds-text-scale, 1));
+    letter-spacing: var(--typo-nadtytul-letter-spacing);
+  }
+
   .ds-text--nav {
     font-family: var(--typo-nav-family);
     font-size: calc((var(--typo-nav-size)) * var(--ds-text-scale, 1));
@@ -1145,6 +1441,38 @@
     font-weight: var(--typo-stat-weight);
     line-height: calc((var(--typo-stat-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-stat-letter-spacing);
+  }
+
+  .ds-text--strzalka {
+    font-family: var(--typo-strzalka-family);
+    font-size: calc((var(--typo-strzalka-size)) * var(--ds-text-scale, 1));
+    font-weight: var(--typo-strzalka-weight);
+    line-height: calc((var(--typo-strzalka-line-height)) * var(--ds-text-scale, 1));
+    letter-spacing: var(--typo-strzalka-letter-spacing);
+  }
+
+  .ds-text--tekst-slajdu {
+    font-family: var(--typo-tekst-slajdu-family);
+    font-size: calc((var(--typo-tekst-slajdu-size)) * var(--ds-text-scale, 1));
+    font-weight: var(--typo-tekst-slajdu-weight);
+    line-height: calc((var(--typo-tekst-slajdu-line-height)) * var(--ds-text-scale, 1));
+    letter-spacing: var(--typo-tekst-slajdu-letter-spacing);
+  }
+
+  .ds-text--tytul-sekcji-lg {
+    font-family: var(--typo-tytul-sekcji-lg-family);
+    font-size: calc((var(--typo-tytul-sekcji-lg-size)) * var(--ds-text-scale, 1));
+    font-weight: var(--typo-tytul-sekcji-lg-weight);
+    line-height: calc((var(--typo-tytul-sekcji-lg-line-height)) * var(--ds-text-scale, 1));
+    letter-spacing: var(--typo-tytul-sekcji-lg-letter-spacing);
+  }
+
+  .ds-text--tytul-slajdu {
+    font-family: var(--typo-tytul-slajdu-family);
+    font-size: calc((var(--typo-tytul-slajdu-size)) * var(--ds-text-scale, 1));
+    font-weight: var(--typo-tytul-slajdu-weight);
+    line-height: calc((var(--typo-tytul-slajdu-line-height)) * var(--ds-text-scale, 1));
+    letter-spacing: var(--typo-tytul-slajdu-letter-spacing);
   }
 @supports (font-size: min(1px, 2px)) {
   .ds-text.ds-text--body {
@@ -1199,6 +1527,13 @@
   .ds-text.ds-text--caption-xs {
     --ds-text-size-n: var(--typo-caption-xs-size-n);
     --ds-text-line-height-n: var(--typo-caption-xs-line-height-n);
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+  }
+
+  .ds-text.ds-text--cyfra-duza {
+    --ds-text-size-n: var(--typo-cyfra-duza-size-n);
+    --ds-text-line-height-n: var(--typo-cyfra-duza-line-height-n);
     font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
     line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
@@ -1336,6 +1671,20 @@
     line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
+  .ds-text.ds-text--lead-sekcji {
+    --ds-text-size-n: var(--typo-lead-sekcji-size-n);
+    --ds-text-line-height-n: var(--typo-lead-sekcji-line-height-n);
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+  }
+
+  .ds-text.ds-text--liczba-xl {
+    --ds-text-size-n: var(--typo-liczba-xl-size-n);
+    --ds-text-line-height-n: var(--typo-liczba-xl-line-height-n);
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+  }
+
   .ds-text.ds-text--mono-11 {
     --ds-text-size-n: var(--typo-mono-11-size-n);
     --ds-text-line-height-n: var(--typo-mono-11-line-height-n);
@@ -1392,6 +1741,13 @@
     line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
+  .ds-text.ds-text--nadtytul {
+    --ds-text-size-n: var(--typo-nadtytul-size-n);
+    --ds-text-line-height-n: var(--typo-nadtytul-line-height-n);
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+  }
+
   .ds-text.ds-text--nav {
     --ds-text-size-n: var(--typo-nav-size-n);
     --ds-text-line-height-n: var(--typo-nav-line-height-n);
@@ -1409,6 +1765,34 @@
   .ds-text.ds-text--stat {
     --ds-text-size-n: var(--typo-stat-size-n);
     --ds-text-line-height-n: var(--typo-stat-line-height-n);
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+  }
+
+  .ds-text.ds-text--strzalka {
+    --ds-text-size-n: var(--typo-strzalka-size-n);
+    --ds-text-line-height-n: var(--typo-strzalka-line-height-n);
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+  }
+
+  .ds-text.ds-text--tekst-slajdu {
+    --ds-text-size-n: var(--typo-tekst-slajdu-size-n);
+    --ds-text-line-height-n: var(--typo-tekst-slajdu-line-height-n);
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+  }
+
+  .ds-text.ds-text--tytul-sekcji-lg {
+    --ds-text-size-n: var(--typo-tytul-sekcji-lg-size-n);
+    --ds-text-line-height-n: var(--typo-tytul-sekcji-lg-line-height-n);
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+  }
+
+  .ds-text.ds-text--tytul-slajdu {
+    --ds-text-size-n: var(--typo-tytul-slajdu-size-n);
+    --ds-text-line-height-n: var(--typo-tytul-slajdu-line-height-n);
     font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
     line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
@@ -1529,6 +1913,21 @@
       (var(--line-height-12-n) - var(--line-height-12-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
       (var(--line-height-12-n) - var(--line-height-12-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
       (var(--line-height-12-n) - var(--line-height-12-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+  }
+
+  :where(:root:not([data-typography-scale])) .ds-text.ds-text--cyfra-duza {
+    font-size: calc((calc(
+      var(--font-size-40-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--font-size-56-n) - var(--font-size-40-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--font-size-96-n) - var(--font-size-56-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-96-n) - var(--font-size-96-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
+      var(--line-height-44-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--line-height-56-n) - var(--line-height-44-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--line-height-96-n) - var(--line-height-56-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-96-n) - var(--line-height-96-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
     )) * var(--ds-text-scale, 1));
   }
 
@@ -1817,6 +2216,36 @@
     )) * var(--ds-text-scale, 1));
   }
 
+  :where(:root:not([data-typography-scale])) .ds-text.ds-text--lead-sekcji {
+    font-size: calc((calc(
+      var(--font-size-16-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--font-size-16-n) - var(--font-size-16-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--font-size-16-n) - var(--font-size-16-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-16-n) - var(--font-size-16-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
+      var(--line-height-22-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--line-height-22-n) - var(--line-height-22-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--line-height-24-n) - var(--line-height-22-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-24-n) - var(--line-height-24-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+  }
+
+  :where(:root:not([data-typography-scale])) .ds-text.ds-text--liczba-xl {
+    font-size: calc((calc(
+      var(--font-size-64-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--font-size-72-n) - var(--font-size-64-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--font-size-104-n) - var(--font-size-72-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-128-n) - var(--font-size-104-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
+      var(--line-height-64-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--line-height-72-n) - var(--line-height-64-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--line-height-96-n) - var(--line-height-72-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-120-n) - var(--line-height-96-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+  }
+
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--mono-11 {
     font-size: calc((calc(
       var(--font-size-11-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
@@ -1937,6 +2366,21 @@
     )) * var(--ds-text-scale, 1));
   }
 
+  :where(:root:not([data-typography-scale])) .ds-text.ds-text--nadtytul {
+    font-size: calc((calc(
+      var(--font-size-10-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--font-size-10-n) - var(--font-size-10-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--font-size-10-n) - var(--font-size-10-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-10-n) - var(--font-size-10-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
+      var(--line-height-14-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--line-height-14-n) - var(--line-height-14-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--line-height-14-n) - var(--line-height-14-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-14-n) - var(--line-height-14-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+  }
+
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--nav {
     font-size: calc((calc(
       var(--font-size-15-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
@@ -1979,6 +2423,66 @@
       (var(--line-height-94-n) - var(--line-height-67-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
       (var(--line-height-114-n) - var(--line-height-94-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
       (var(--line-height-134-n) - var(--line-height-114-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+  }
+
+  :where(:root:not([data-typography-scale])) .ds-text.ds-text--strzalka {
+    font-size: calc((calc(
+      var(--font-size-20-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--font-size-20-n) - var(--font-size-20-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--font-size-20-n) - var(--font-size-20-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-20-n) - var(--font-size-20-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
+      var(--line-height-20-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--line-height-20-n) - var(--line-height-20-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--line-height-20-n) - var(--line-height-20-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-20-n) - var(--line-height-20-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+  }
+
+  :where(:root:not([data-typography-scale])) .ds-text.ds-text--tekst-slajdu {
+    font-size: calc((calc(
+      var(--font-size-14-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--font-size-14-n) - var(--font-size-14-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--font-size-18-n) - var(--font-size-14-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-18-n) - var(--font-size-18-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
+      var(--line-height-20-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--line-height-20-n) - var(--line-height-20-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--line-height-28-n) - var(--line-height-20-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-28-n) - var(--line-height-28-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+  }
+
+  :where(:root:not([data-typography-scale])) .ds-text.ds-text--tytul-sekcji-lg {
+    font-size: calc((calc(
+      var(--font-size-26-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--font-size-30-n) - var(--font-size-26-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--font-size-40-n) - var(--font-size-30-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-48-n) - var(--font-size-40-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
+      var(--line-height-30-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--line-height-34-n) - var(--line-height-30-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--line-height-48-n) - var(--line-height-34-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-56-n) - var(--line-height-48-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+  }
+
+  :where(:root:not([data-typography-scale])) .ds-text.ds-text--tytul-slajdu {
+    font-size: calc((calc(
+      var(--font-size-17-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--font-size-17-n) - var(--font-size-17-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--font-size-30-n) - var(--font-size-17-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--font-size-30-n) - var(--font-size-30-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
+      var(--line-height-22-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (var(--line-height-22-n) - var(--line-height-22-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (var(--line-height-38-n) - var(--line-height-22-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (var(--line-height-38-n) - var(--line-height-38-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
     )) * var(--ds-text-scale, 1));
   }
 }
