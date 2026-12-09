@@ -1119,11 +1119,11 @@
     "$figmaCollectionId": "VariableCollectionId:1639:10649"
   },
   {
-    "id": "transbit/metka-prasowa-value",
+    "id": "prototype/metka-prasowa-value",
     "name": "Value",
-    "group": "Transbit/Metka-prasowa",
+    "group": "Prototype/Metka-prasowa",
     "selectedTokenSets": {
-      "Transbit/Metka-prasowa/Value": "enabled"
+      "Prototype/Metka-prasowa/Value": "enabled"
     },
     "$figmaStyleReferences": {},
     "$figmaVariableReferences": {
@@ -1133,11 +1133,11 @@
     "$figmaCollectionId": "VariableCollectionId:1844:17363"
   },
   {
-    "id": "transbit/prototyp-stan-value",
+    "id": "prototype/stan-value",
     "name": "Value",
-    "group": "Transbit/Prototyp-stan",
+    "group": "Prototype/Stan",
     "selectedTokenSets": {
-      "Transbit/Prototyp-stan/Value": "enabled"
+      "Prototype/Stan/Value": "enabled"
     },
     "$figmaStyleReferences": {},
     "$figmaVariableReferences": {
@@ -1146,17 +1146,76 @@
       "menu-zastosowania": "f4f29f886901b0f5ae503180c2e9706c58689666",
       "menu-rozwiazania": "421f3fec0d939fd23495772c5137d473e232e8e2",
       "menu-produkcja": "1078f48dafe7052fa1e9430e00759dfd3ea1b78c",
-      "menu-firma": "87788b1cb70b3e325c9cd1189fe20484ef53f64e"
+      "menu-firma": "87788b1cb70b3e325c9cd1189fe20484ef53f64e",
+      "filtr-wydawca-otwarty": "f7eb6ecf3fa5490ca30824e0e329929cfddedc73",
+      "filtr-wydawca": "a59721bd49b1973d3a217fe75cdb496208c52f86",
+      "filtr-rok-otwarty": "ff2dfd93c822c665a7b2a7676715beae69cc73af",
+      "filtr-rok": "398c8e10e3607a4558b0831f6910f92ecd796d85",
+      "aktualnosci-filtr.kategoria": "8cec2805f59ef3f4ec3e1004f7108ade23eecf7e",
+      "aktualnosci-filtr.rok": "64feba73ab491617161dc3f81f022b84bf93bf21",
+      "aktualnosci-filtr.przycisk": "f35f7889f0b4d928b20c894581961ccf4bea6e54",
+      "aktualnosci-filtr.kat-wszystkie": "cb1a4b8cb9405e4a559e36e3efb366d4687dbd2a",
+      "aktualnosci-filtr.kat-produkty": "5a7f15fda478230f27c9221614b99d0d014dd203",
+      "aktualnosci-filtr.kat-programy": "da7f1c33710f28343dd24ff51d1e792f793e1a6d",
+      "aktualnosci-filtr.kat-wydarzenia": "01845c5feda1be5047234bae536dc6c7daa10fed",
+      "aktualnosci-filtr.kat-firma": "91f77d583fa934bc5f7d44cf3e6908fcb541a023",
+      "aktualnosci-filtr.rok-wszystkie": "f41b3db21ad13c6d2cc68a7f26e0145b254f8b2c",
+      "aktualnosci-filtr.rok-2026": "0f58cb89727c71089fe1fb3450242b8e02aaa396",
+      "aktualnosci-filtr.rok-2025": "8a467e60f3b9b01664cc780c53c40ff1e44e01a0",
+      "zarzad.osoba": "5d61615cff39dd8beb2b027213239979f8b882a3",
+      "kontakt.stan": "1d436a2bae4dcf3fc6f696c506ff74cd384d7dbc",
+      "kontakt.najechanie-kanalu-01": "a6ef937751c022fe032a28bb64ea5773a1d245f6",
+      "kontakt.najechanie-kanalu-02": "d41ccdc2ec7698dd0a7caf3093fa97f4a5be4ac8",
+      "kontakt.najechanie-kanalu-03": "2d11cd0d2430c1f33f2613d4aafe9bf1c96c6cbb",
+      "kontakt.najechanie-kanalu-04": "872d44011adc060d9de524eb8b60dbb6bff14914",
+      "kontakt.najechanie-kanalu-05": "56fcdb1fbb80f73f271eb00f06070074757a6f2b",
+      "zarzad.stan-01": "1fefece47f0aacf4a97a0d614ac759cc20e0d941",
+      "zarzad.stan-02": "5abd39fb02be4d6f1dd95825ed2b6970a4863dec",
+      "zarzad.stan-03": "c029df18aa24eadceefa064096ac760d043564e1",
+      "cookies.baner-widoczny": "de670185973ecf5c3c9e07b09adc5a46301735c0",
+      "cookies.analityczne": "08f1f700ae8269004b79405c40c2d8d8f02f344d",
+      "cookies.marketingowe": "a120c8c69938d92b848c0baa81fb3e61343e3bd7",
+      "cookies.analityczne-robocze": "fc3fe507ac5127959d25daeec39ab3bb9dbca87d",
+      "cookies.marketingowe-robocze": "4ef71d6405e0e4a047977241de4eb49bec1ed93a",
+      "cookies.szczegoly-01": "15547b0de3c85dc5dfbeccccf47030b417c3906b",
+      "cookies.szczegoly-02": "1f0a989cc5c3c64465e207ba82dfdfc9cab3fd7d",
+      "cookies.szczegoly-03": "5f4a4e4fd4e86470e79b68956bfd64dd33d9d344",
+      "cookies.etykieta-szczegolow-01": "8b9358063e43a220043564960ec865eed14c5520",
+      "cookies.etykieta-szczegolow-02": "55986ba35f15a916d3f3ce5e2e168d9cbeaf9f09",
+      "cookies.etykieta-szczegolow-03": "d8b1e0dab1cd3406935fa14285c8a3771f8f41e5",
+      "cookies.zakladka-ogolne": "59ccb5a067ea5da8817be5d32f0595ef975b2813",
+      "cookies.zakladka-konfiguracja": "54f6587f4302ddb2881841c2b17d8f09e43896ec",
+      "cookies.zakladka-ogolne-stan": "a22369e4b1f6e47b6a10d510f9c7a5f77ff5869e",
+      "cookies.zakladka-konfiguracja-stan": "b73ec1a51bb64ecb29bce23dba0661e8212cbad2",
+      "onas.historia-rok": "f638f6f5231a249864f66813e863a06231af03f2",
+      "polityka.spis-otwarty": "41546e618d36a714b12923f76d2986d90d78c7d6",
+      "dostepnosc.panel-otwarty": "cac90cc0640fdefca80d242b3696970abbe830a5",
+      "dostepnosc.linki": "ac4388c5eb206b44fc3ef56881e7d55add7db6c7",
+      "dostepnosc.naglowki": "0801ddb62e2a0ee2e50d8e1b308c8f58ea30caaa",
+      "dostepnosc.czytnik": "ca94ea85ced84a09e6ee49df99ffafb420c0e73c",
+      "dostepnosc.filtr-odwroc": "fff95eb124906a774ad06028d41a7bbbeb458a9d",
+      "dostepnosc.filtr-mono": "5185fc964992c31613b23261e22768867aa38f65",
+      "dostepnosc.filtr-ciemny-kontrast": "06cd6aa757e2d9cf952ee23df83e2df91f8a65cc",
+      "dostepnosc.filtr-jasny-kontrast": "79a0a82bed5114c790baa0efbf04b1738dca907d",
+      "dostepnosc.filtr-niska-saturacja": "c00390622877b727848e789d4e3f3dff4e35b5c6",
+      "dostepnosc.filtr-wysoka-saturacja": "a7989a1d4d96913ba9c8e950f80cd1df29ee0ac9",
+      "dostepnosc.skala": "a37737b93979ab5f3c025bef6c7e39498ad0556a",
+      "dostepnosc.font": "050776f9d807e46e9a1f0796a5b73366fecc1289",
+      "dostepnosc.skala-minus": "0efd1a8ed246282686bb5063cb1c5d2a3583bd7a",
+      "dostepnosc.skala-plus": "473fb9dea81ea79d01473494e98fe680be6044fa",
+      "dostepnosc.font-minus": "d814b83ef35e3bf017fff38d9c69d611bd1bb867",
+      "dostepnosc.font-plus": "8c1d5e43c824a3bb2e9d2685a2fd33682fc54010",
+      "dostepnosc.reset": "4380a48abc5593738389c839a2c2afaad515d574"
     },
     "$figmaModeId": "2652:0",
     "$figmaCollectionId": "VariableCollectionId:2652:14042"
   },
   {
-    "id": "prototyp/centrum-prasowe-filtry-value",
+    "id": "prototype/centrum-prasowe-filtry-value",
     "name": "Value",
-    "group": "Prototyp/Centrum-prasowe-filtry",
+    "group": "Prototype/Centrum-prasowe-filtry",
     "selectedTokenSets": {
-      "Prototyp/Centrum-prasowe-filtry/Value": "enabled"
+      "Prototype/Centrum-prasowe-filtry/Value": "enabled"
     },
     "$figmaStyleReferences": {},
     "$figmaVariableReferences": {
@@ -1176,11 +1235,11 @@
     "$figmaCollectionId": "VariableCollectionId:4561:24354"
   },
   {
-    "id": "prototyp/certyfikaty-podglad-mode 1",
-    "name": "Mode 1",
-    "group": "Prototyp/Certyfikaty-podglad",
+    "id": "prototype/certyfikaty-podglad-value",
+    "name": "Value",
+    "group": "Prototype/Certyfikaty-podglad",
     "selectedTokenSets": {
-      "Prototyp/Certyfikaty-podglad/Mode 1": "enabled"
+      "Prototype/Certyfikaty-podglad/Value": "enabled"
     },
     "$figmaStyleReferences": {},
     "$figmaVariableReferences": {

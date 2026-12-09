@@ -48,6 +48,10 @@
       "$value": "#6b6b6b",
       "$description": "Jasność 42%. #6B6B6B"
     },
+    "49": {
+      "$type": "color",
+      "$value": "#7c7c7c"
+    },
     "61": {
       "$extensions": {
         "com.figma.hiddenFromPublishing": false
@@ -80,6 +84,10 @@
       "$value": "#d7d7d7",
       "$description": "Jasność 84%. #D7D7D7"
     },
+    "88": {
+      "$type": "color",
+      "$value": "#e1e1e1"
+    },
     "92": {
       "$extensions": {
         "com.figma.hiddenFromPublishing": false
@@ -95,6 +103,10 @@
       "$type": "color",
       "$value": "#f4f4f4",
       "$description": "Jasność 96%. #F4F4F4"
+    },
+    "97": {
+      "$type": "color",
+      "$value": "#f7f7f7"
     },
     "100": {
       "$extensions": {
