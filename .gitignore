@@ -5,3 +5,4 @@ storybook-static
 .env*
 .dist
 .style-dictionary-tmp
+dist

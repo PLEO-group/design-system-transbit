@@ -317,6 +317,10 @@
       "$type": "number",
       "$value": 60
     },
+    "64": {
+      "$type": "number",
+      "$value": 64
+    },
     "65": {
       "$extensions": {
         "com.figma.hiddenFromPublishing": false
@@ -352,6 +356,10 @@
       "$type": "number",
       "$value": 80
     },
+    "84": {
+      "$type": "number",
+      "$value": 84
+    },
     "88": {
       "$extensions": {
         "com.figma.hiddenFromPublishing": false
@@ -359,12 +367,28 @@
       "$type": "number",
       "$value": 88
     },
+    "96": {
+      "$type": "number",
+      "$value": 96
+    },
     "103": {
       "$extensions": {
         "com.figma.hiddenFromPublishing": false
       },
       "$type": "number",
       "$value": 103
+    },
+    "104": {
+      "$type": "number",
+      "$value": 104
+    },
+    "128": {
+      "$type": "number",
+      "$value": 128
+    },
+    "295": {
+      "$type": "number",
+      "$value": 295
     }
   },
   "line-height": {
@@ -423,6 +447,10 @@
       },
       "$type": "number",
       "$value": 18
+    },
+    "19": {
+      "$type": "number",
+      "$value": 19
     },
     "20": {
       "$extensions": {
@@ -529,6 +557,10 @@
       "$type": "number",
       "$value": 37
     },
+    "38": {
+      "$type": "number",
+      "$value": 38
+    },
     "39": {
       "$extensions": {
         "com.figma.hiddenFromPublishing": false
@@ -610,6 +642,10 @@
       "$type": "number",
       "$value": 54
     },
+    "56": {
+      "$type": "number",
+      "$value": 56
+    },
     "57": {
       "$type": "number",
       "$value": 57
@@ -638,6 +674,10 @@
     "63": {
       "$type": "number",
       "$value": 63
+    },
+    "64": {
+      "$type": "number",
+      "$value": 64
     },
     "67": {
       "$extensions": {
@@ -681,12 +721,20 @@
       "$type": "number",
       "$value": 74
     },
+    "75": {
+      "$type": "number",
+      "$value": 75
+    },
     "84": {
       "$extensions": {
         "com.figma.hiddenFromPublishing": false
       },
       "$type": "number",
       "$value": 84
+    },
+    "87": {
+      "$type": "number",
+      "$value": 87
     },
     "94": {
       "$extensions": {
@@ -695,6 +743,10 @@
       "$type": "number",
       "$value": 94
     },
+    "96": {
+      "$type": "number",
+      "$value": 96
+    },
     "114": {
       "$extensions": {
         "com.figma.hiddenFromPublishing": false
@@ -702,12 +754,20 @@
       "$type": "number",
       "$value": 114
     },
+    "120": {
+      "$type": "number",
+      "$value": 120
+    },
     "134": {
       "$extensions": {
         "com.figma.hiddenFromPublishing": false
       },
       "$type": "number",
       "$value": 134
+    },
+    "236": {
+      "$type": "number",
+      "$value": 236
     }
   },
   "letter-spacing": {
@@ -731,6 +791,22 @@
       },
       "$type": "number",
       "$value": 2.6
+    },
+    "-3": {
+      "$type": "number",
+      "$value": -3
+    },
+    "-0_4": {
+      "$type": "number",
+      "$value": -0.4
+    },
+    "-4": {
+      "$type": "number",
+      "$value": -4
+    },
+    "1_3": {
+      "$type": "number",
+      "$value": 1.3
     }
   }
 }

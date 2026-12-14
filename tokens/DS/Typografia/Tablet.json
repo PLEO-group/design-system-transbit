@@ -2111,6 +2111,582 @@
         "$value": "{line-height.50}",
         "$description": "Interlinia tytułu wpisu i komunikatu (styl „h1 · interlinia 63”): 105% rozmiaru h1, desktop 63, laptop 57, tablet 50, telefon 41."
       }
+    },
+    "cyfra-duza": {
+      "family": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ]
+        },
+        "$type": "text",
+        "$value": "{font-family.geist-mono}",
+        "$description": "Duże cyfry porządkowe (cykl życia produktu, O nas): Geist Mono ExtraLight, odstęp -3 px."
+      },
+      "size": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        },
+        "$type": "number",
+        "$value": "{font-size.56}",
+        "$description": "Duże cyfry porządkowe (cykl życia produktu, O nas): Geist Mono ExtraLight, odstęp -3 px."
+      },
+      "line-height": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        },
+        "$type": "number",
+        "$value": "{line-height.56}",
+        "$description": "Duże cyfry porządkowe (cykl życia produktu, O nas): Geist Mono ExtraLight, odstęp -3 px."
+      },
+      "letter-spacing": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        },
+        "$type": "number",
+        "$value": "{letter-spacing.-3}",
+        "$description": "Duże cyfry porządkowe (cykl życia produktu, O nas): Geist Mono ExtraLight, odstęp -3 px."
+      },
+      "weight": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_WEIGHT"
+          ]
+        },
+        "$type": "fontWeights",
+        "$value": "{font-weight.200}",
+        "$description": "Duże cyfry porządkowe (cykl życia produktu, O nas): Geist Mono ExtraLight, odstęp -3 px."
+      }
+    },
+    "lead-sekcji": {
+      "family": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ]
+        },
+        "$type": "text",
+        "$value": "{font-family.geist}",
+        "$description": "Wprowadzenie pod tytułem sekcji."
+      },
+      "size": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        },
+        "$type": "number",
+        "$value": "{font-size.16}",
+        "$description": "Wprowadzenie pod tytułem sekcji."
+      },
+      "line-height": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        },
+        "$type": "number",
+        "$value": "{line-height.22}",
+        "$description": "Wprowadzenie pod tytułem sekcji."
+      },
+      "letter-spacing": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        },
+        "$type": "number",
+        "$value": "{letter-spacing.0}",
+        "$description": "Wprowadzenie pod tytułem sekcji."
+      },
+      "weight": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_WEIGHT"
+          ]
+        },
+        "$type": "fontWeights",
+        "$value": "{font-weight.300}",
+        "$description": "Wprowadzenie pod tytułem sekcji."
+      }
+    },
+    "liczba-xl": {
+      "family": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ]
+        },
+        "$type": "text",
+        "$value": "{font-family.geist-mono}",
+        "$description": "Bardzo duża liczba (rok w Historii)."
+      },
+      "size": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        },
+        "$type": "number",
+        "$value": "{font-size.72}",
+        "$description": "Bardzo duża liczba (rok w Historii)."
+      },
+      "line-height": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        },
+        "$type": "number",
+        "$value": "{line-height.72}",
+        "$description": "Bardzo duża liczba (rok w Historii)."
+      },
+      "letter-spacing": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        },
+        "$type": "number",
+        "$value": "{letter-spacing.-4}",
+        "$description": "Bardzo duża liczba (rok w Historii)."
+      },
+      "weight": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_WEIGHT"
+          ]
+        },
+        "$type": "fontWeights",
+        "$value": "{font-weight.200}",
+        "$description": "Bardzo duża liczba (rok w Historii)."
+      }
+    },
+    "tytul-slajdu": {
+      "family": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ]
+        },
+        "$type": "text",
+        "$value": "{font-family.geist-mono}",
+        "$description": "Tytuł zdarzenia na slajdzie."
+      },
+      "size": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        },
+        "$type": "number",
+        "$value": "{font-size.17}",
+        "$description": "Tytuł zdarzenia na slajdzie."
+      },
+      "line-height": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        },
+        "$type": "number",
+        "$value": "{line-height.22}",
+        "$description": "Tytuł zdarzenia na slajdzie."
+      },
+      "letter-spacing": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        },
+        "$type": "number",
+        "$value": "{letter-spacing.0}",
+        "$description": "Tytuł zdarzenia na slajdzie."
+      },
+      "weight": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_WEIGHT"
+          ]
+        },
+        "$type": "fontWeights",
+        "$value": "{font-weight.400}",
+        "$description": "Tytuł zdarzenia na slajdzie."
+      }
+    },
+    "tekst-slajdu": {
+      "family": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ]
+        },
+        "$type": "text",
+        "$value": "{font-family.geist}",
+        "$description": "Opis zdarzenia na slajdzie."
+      },
+      "size": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        },
+        "$type": "number",
+        "$value": "{font-size.14}",
+        "$description": "Opis zdarzenia na slajdzie."
+      },
+      "line-height": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        },
+        "$type": "number",
+        "$value": "{line-height.20}",
+        "$description": "Opis zdarzenia na slajdzie."
+      },
+      "letter-spacing": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        },
+        "$type": "number",
+        "$value": "{letter-spacing.0}",
+        "$description": "Opis zdarzenia na slajdzie."
+      },
+      "weight": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_WEIGHT"
+          ]
+        },
+        "$type": "fontWeights",
+        "$value": "{font-weight.300}",
+        "$description": "Opis zdarzenia na slajdzie."
+      }
+    },
+    "nadtytul": {
+      "family": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ]
+        },
+        "$type": "text",
+        "$value": "{font-family.geist-mono}",
+        "$description": "Nadtytuł w wersalikach, odstęp 1,3 px (13% przy 10 px)."
+      },
+      "size": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        },
+        "$type": "number",
+        "$value": "{font-size.10}",
+        "$description": "Nadtytuł w wersalikach, odstęp 1,3 px (13% przy 10 px)."
+      },
+      "line-height": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        },
+        "$type": "number",
+        "$value": "{line-height.14}",
+        "$description": "Nadtytuł w wersalikach, odstęp 1,3 px (13% przy 10 px)."
+      },
+      "letter-spacing": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        },
+        "$type": "number",
+        "$value": "{letter-spacing.1_3}",
+        "$description": "Nadtytuł w wersalikach, odstęp 1,3 px (13% przy 10 px)."
+      },
+      "weight": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_WEIGHT"
+          ]
+        },
+        "$type": "fontWeights",
+        "$value": "{font-weight.400}",
+        "$description": "Nadtytuł w wersalikach, odstęp 1,3 px (13% przy 10 px)."
+      }
+    },
+    "strzalka": {
+      "family": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ]
+        },
+        "$type": "text",
+        "$value": "{font-family.geist-mono}",
+        "$description": "Znak strzałki w przyciskach slajdów."
+      },
+      "size": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        },
+        "$type": "number",
+        "$value": "{font-size.20}",
+        "$description": "Znak strzałki w przyciskach slajdów."
+      },
+      "line-height": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        },
+        "$type": "number",
+        "$value": "{line-height.20}",
+        "$description": "Znak strzałki w przyciskach slajdów."
+      },
+      "letter-spacing": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        },
+        "$type": "number",
+        "$value": "{letter-spacing.0}",
+        "$description": "Znak strzałki w przyciskach slajdów."
+      },
+      "weight": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_WEIGHT"
+          ]
+        },
+        "$type": "fontWeights",
+        "$value": "{font-weight.300}",
+        "$description": "Znak strzałki w przyciskach slajdów."
+      }
+    },
+    "tytul-sekcji-lg": {
+      "family": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ]
+        },
+        "$type": "text",
+        "$value": "{font-family.geist-mono}",
+        "$description": "Duży tytuł sekcji (Historia: „39 lat jednej idei.”)."
+      },
+      "size": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        },
+        "$type": "number",
+        "$value": "{font-size.30}",
+        "$description": "Duży tytuł sekcji (Historia: „39 lat jednej idei.”)."
+      },
+      "line-height": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        },
+        "$type": "number",
+        "$value": "{line-height.34}",
+        "$description": "Duży tytuł sekcji (Historia: „39 lat jednej idei.”)."
+      },
+      "letter-spacing": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        },
+        "$type": "number",
+        "$value": "{letter-spacing.0}",
+        "$description": "Duży tytuł sekcji (Historia: „39 lat jednej idei.”)."
+      },
+      "weight": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_WEIGHT"
+          ]
+        },
+        "$type": "fontWeights",
+        "$value": "{font-weight.400}",
+        "$description": "Duży tytuł sekcji (Historia: „39 lat jednej idei.”)."
+      }
+    },
+    "tytul-podstrony": {
+      "size": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        },
+        "$type": "number",
+        "$value": 44
+      },
+      "line-height": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        },
+        "$type": "number",
+        "$value": 46
+      }
+    },
+    "lead-podstrony": {
+      "size": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        },
+        "$type": "number",
+        "$value": 16
+      },
+      "line-height": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        },
+        "$type": "number",
+        "$value": 23
+      }
+    },
+    "tytul-sekcji": {
+      "size": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        },
+        "$type": "number",
+        "$value": 28
+      },
+      "line-height": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        },
+        "$type": "number",
+        "$value": 35
+      }
+    },
+    "licznik": {
+      "size": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        },
+        "$type": "number",
+        "$value": 56
+      },
+      "line-height": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        },
+        "$type": "number",
+        "$value": 48
+      }
+    },
+    "kafel-nazwa": {
+      "size": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        },
+        "$type": "number",
+        "$value": 20
+      },
+      "line-height": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        },
+        "$type": "number",
+        "$value": 22
+      }
+    },
+    "scena-nazwa": {
+      "size": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        },
+        "$type": "number",
+        "$value": 22
+      },
+      "line-height": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        },
+        "$type": "number",
+        "$value": 26
+      }
+    },
+    "zaslepka-nazwa": {
+      "size": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        },
+        "$type": "number",
+        "$value": 22
+      },
+      "line-height": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        },
+        "$type": "number",
+        "$value": 22
+      }
+    },
+    "napis-tla": {
+      "size": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        },
+        "$type": "number",
+        "$value": 141
+      },
+      "line-height": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        },
+        "$type": "number",
+        "$value": 113
+      }
     }
   }
 }

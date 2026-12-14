@@ -222,81 +222,154 @@
       "$description": "O nas: rok widoczny w historii (01-13). Ustawiają go kafle banera; warianty Widoczny przepisują go po zakończeniu przejścia."
     }
   },
-  "Typografia": {
-    "h1 · interlinia 63": {
-      "$type": "typography",
-      "$value": {
-        "fontFamily": "{fontFamilies.geist-mono}",
-        "fontWeight": "{fontWeights.geist-mono-4}",
-        "lineHeight": "{typo.h1-luzny.line-height}",
-        "fontSize": "{fontSize.20}",
-        "letterSpacing": "{letterSpacing.1}",
-        "paragraphSpacing": "{paragraphSpacing.0}",
-        "paragraphIndent": "{paragraphIndent.0}",
-        "textCase": "{textCase.none}",
-        "textDecoration": "{textDecoration.none}"
-      },
-      "$description": "Tytuł wpisu aktualności i komunikatu (zwykle w kilku wierszach). Wymiary h1, interlinia 105%: 63 / 57 / 50 / 41."
+  "dostepnosc": {
+    "panel-otwarty": {
+      "$type": "boolean",
+      "$value": "false"
     },
-    "kontakt-wartosc": {
-      "$type": "typography",
-      "$value": {
-        "fontFamily": "{fontFamilies.geist-mono}",
-        "fontWeight": "{fontWeights.geist-mono-0}",
-        "lineHeight": "{lineHeights.1}",
-        "fontSize": "{fontSize.9}",
-        "letterSpacing": "{letterSpacing.1}",
-        "paragraphSpacing": "{paragraphSpacing.0}",
-        "paragraphIndent": "{paragraphIndent.0}",
-        "textCase": "{textCase.none}",
-        "textDecoration": "{textDecoration.none}"
+    "linki": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
       },
-      "$description": "Wartość kanału kontaktu: numer telefonu, e-mail, adres, GPS. Rola typo/kontakt-wartosc."
+      "$type": "text",
+      "$value": "Wyłączona"
     },
-    "kontakt-opis": {
-      "$type": "typography",
-      "$value": {
-        "fontFamily": "{fontFamilies.geist}",
-        "fontWeight": "{fontWeights.geist-mono-1}",
-        "lineHeight": "{lineHeights.4}",
-        "fontSize": "{fontSize.5}",
-        "letterSpacing": "{letterSpacing.1}",
-        "paragraphSpacing": "{paragraphSpacing.0}",
-        "paragraphIndent": "{paragraphIndent.0}",
-        "textCase": "{textCase.none}",
-        "textDecoration": "{textDecoration.none}"
+    "naglowki": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
       },
-      "$description": "Opis kanału i działu oraz dane rejestrowe w liście kanałów kontaktu. Rola typo/kontakt-opis."
+      "$type": "text",
+      "$value": "Wyłączona"
     },
-    "cytat": {
-      "$type": "typography",
-      "$value": {
-        "fontFamily": "{fontFamilies.geist-mono}",
-        "fontWeight": "{fontWeights.geist-mono-1}",
-        "lineHeight": "{lineHeights.2}",
-        "fontSize": "{fontSize.7}",
-        "letterSpacing": "{letterSpacing.1}",
-        "paragraphSpacing": "{paragraphSpacing.0}",
-        "paragraphIndent": "{paragraphIndent.0}",
-        "textCase": "{textCase.none}",
-        "textDecoration": "{textDecoration.none}"
+    "czytnik": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
       },
-      "$description": "Cytat członka zarządu w module Zarząd | Karuzela osób"
+      "$type": "text",
+      "$value": "Wyłączona"
     },
-    "body · interlinia 24": {
-      "$type": "typography",
-      "$value": {
-        "fontFamily": "{fontFamilies.geist}",
-        "fontWeight": "{fontWeights.geist-7}",
-        "lineHeight": "{lineHeights.3}",
-        "fontSize": "{fontSize.7}",
-        "letterSpacing": "{letterSpacing.1}",
-        "paragraphSpacing": "{paragraphSpacing.0}",
-        "paragraphIndent": "{paragraphIndent.0}",
-        "textCase": "{textCase.none}",
-        "textDecoration": "{textDecoration.none}"
+    "filtr-odwroc": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
       },
-      "$description": "Wstęp na podstronie Certyfikaty (body Light 16 z interlinią 24 z projektu desktopu)."
+      "$type": "text",
+      "$value": "Wyłączona"
+    },
+    "filtr-mono": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "Wyłączona"
+    },
+    "filtr-ciemny-kontrast": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "Wyłączona"
+    },
+    "filtr-jasny-kontrast": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "Wyłączona"
+    },
+    "filtr-niska-saturacja": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "Wyłączona"
+    },
+    "filtr-wysoka-saturacja": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "Wyłączona"
+    },
+    "skala": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "100%"
+    },
+    "font": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "100%"
+    },
+    "skala-minus": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "Domyślny"
+    },
+    "skala-plus": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "Domyślny"
+    },
+    "font-minus": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "Domyślny"
+    },
+    "font-plus": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "Domyślny"
+    },
+    "reset": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "TEXT_CONTENT"
+        ]
+      },
+      "$type": "text",
+      "$value": "Nieaktywny"
     }
   }
 }

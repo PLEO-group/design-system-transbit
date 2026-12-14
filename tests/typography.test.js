@@ -1,5 +1,6 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
+const path = require('node:path');
 const { execFileSync } = require('node:child_process');
 const { test } = require('node:test');
 
@@ -16,6 +17,20 @@ test('component sets omit composite typography and retain other tokens', () => {
   assert.doesNotMatch(css, /--typografia-/);
   assert.doesNotMatch(css, /\[object Object\]/);
   assert.match(css, /--primitive-white: #ffffff;/);
+});
+
+test('Facts typography does not override base typography in the bundle', () => {
+  const css = fs.readFileSync('dist/css/tokens.css', 'utf8');
+  assert.doesNotMatch(css, /Generated from tokens\/(?:Prototype|Prototyp|Transbit\/Prototyp-stan)\//);
+  assert.deepEqual([...css.matchAll(/^  --font-size-23: ([^;]+);/gm)].map((match) => match[1]), ['23px']);
+  for (const [name, base, facts] of [
+    ['font-size-16', '16px', '34'],
+    ['font-size-22', '22px', '80'],
+    ['letter-spacing-0', '0px', '0%'],
+  ]) {
+    assert.deepEqual([...css.matchAll(new RegExp(`^  --${name}: ([^;]+);`, 'gm'))].map((match) => match[1]), [base]);
+    assert.ok(css.includes(`--facts-${name}: ${facts};`));
+  }
 });
 
 test('every complete typography role uses exactly five existing variables', () => {
@@ -35,7 +50,10 @@ test('every complete typography role uses exactly five existing variables', () =
   const variables = fs.readFileSync('dist/css/tokens.css', 'utf8');
   for (const [, role, body] of rules) {
     assert.equal(body.trim(), Object.entries(properties)
-      .map(([property, token]) => `${property}: var(--typo-${role}-${token});`).join('\n    '));
+      .map(([property, token]) => {
+        const value = `var(--typo-${role}-${token})`;
+        return `${property}: ${['font-size', 'line-height'].includes(property) ? `calc((${value}) * var(--ds-text-scale, 1))` : value};`;
+      }).join('\n    '));
     for (const token of Object.values(properties)) {
       assert.ok(variables.includes(`--typo-${role}-${token}:`));
     }
@@ -49,8 +67,8 @@ test('token build is repeatable and preserves existing package entry points', ()
   assert.deepEqual(after, before);
   const name = require('../package.json').name;
   assert.equal(require.resolve(name), require.resolve(`${name}/css/tokens.css`));
-  assert.ok(require.resolve(`${name}/css/typography.css`).endsWith('/dist/css/typography.css'));
-  assert.ok(require.resolve(`${name}/css/ds.typografia.desktop.css`).endsWith('/dist/css/ds.typografia.desktop.css'));
+  assert.equal(require.resolve(`${name}/css/typography.css`), path.resolve('dist/css/typography.css'));
+  assert.equal(require.resolve(`${name}/css/ds.typografia.desktop.css`), path.resolve('dist/css/ds.typografia.desktop.css'));
 });
 
 
@@ -77,7 +95,7 @@ test('automatic dimensions are continuous and match DS values at design widths',
   const tokens = fs.readFileSync('dist/css/tokens.css', 'utf8');
   const numbers = Object.fromEntries([...tokens.matchAll(/(--(?:font-size|line-height)-[\w-]+-n): (\d+(?:\.\d+)?);/g)]
     .map(([, name, value]) => [name, Number(value)]));
-  const scales = ['mobile', 'tablet', 'desktop'].map((scale) =>
+  const scales = ['mobile', 'tablet', 'laptop', 'desktop'].map((scale) =>
     fs.readFileSync(`dist/css/ds.typografia.${scale}.css`, 'utf8'));
   const rules = [...css.matchAll(/:where\(:root:not\(\[data-typography-scale\]\)\) \.ds-text\.ds-text--([\w-]+) \{([^}]+)\}/g)];
   const roles = [...css.matchAll(/^  \.ds-text--([\w-]+) \{/gm)].map(([, role]) => role);
@@ -86,8 +104,9 @@ test('automatic dimensions are continuous and match DS values at design widths',
     assert.doesNotMatch(body, /var\(--rvw/);
     for (const [property, dimension] of [['font-size', 'size'], ['line-height', 'line-height']]) {
       const expression = body.match(new RegExp(`${property}: calc\\(([\\s\\S]*?)\\);`))[1];
-      const measure = (width) => {
+      const measure = (width, scale = 1) => {
         const arithmetic = expression
+          .replace(/var\(--ds-text-scale, 1\)/g, String(scale))
           .replace(/var\((--[\w-]+)\)/g, (_, name) => {
             assert.ok(name === '--ds-text-rpx' || Object.hasOwn(numbers, name), name);
             return name === '--ds-text-rpx' ? '1' : String(numbers[name]);
@@ -98,13 +117,19 @@ test('automatic dimensions are continuous and match DS values at design widths',
           clamp: (lower, value, upper) => Math.max(lower, Math.min(value, upper)),
         });
       };
-      for (const [index, width] of [402, 768, 1728].entries()) {
+      for (const [index, width] of [402, 768, 1280, 1728].entries()) {
         const alias = scales[index].match(new RegExp(`--typo-${role}-${dimension}-n: var\\(([^)]+)\\)`));
         assert.ok(alias, `${role} ${dimension}`);
         assert.equal(measure(width), numbers[alias[1]], `${role} ${property} at ${width}`);
       }
       assert.equal(measure(201), measure(402) / 2);
       assert.equal(measure(2560), measure(1728));
+      for (const width of [402, 600, 820, 1000, 1280, 1500, 1728]) {
+        for (const scale of [0.6, 1, 1.4]) {
+          assert.ok(Math.abs(measure(width, scale) - measure(width) * scale) < 1e-9,
+            `${role} ${property} scale ${scale} at ${width}`);
+        }
+      }
       for (const width of [402, 576, 768, 1024, 1280, 1728, 1920]) {
         assert.ok(Math.abs(measure(width + 1) - measure(width - 1)) < 0.6,
           `${role} ${property} jumps at ${width}`);

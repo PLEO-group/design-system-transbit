@@ -7,6 +7,11 @@ const TOKENS_DIR = path.join(ROOT, 'tokens');
 const TEMP_DIR = path.join(ROOT, '.style-dictionary-tmp');
 const OUTPUT_DIR = path.join(ROOT, 'dist', 'css');
 
+// Multiply the completed length, keeping caps and interpolation independent of text scale.
+function scaleText(value) {
+  return `calc((${value}) * var(--ds-text-scale, 1))`;
+}
+
 function walkJsonFiles(directory) {
   return fs.readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
     const fullPath = path.join(directory, entry.name);
@@ -57,10 +62,10 @@ function variableName(parts) {
   return `--${parts.map(kebab).filter(Boolean).join('-')}`;
 }
 
-function formatValue(token) {
+function formatValue(token, nameForPath) {
   const reference = token.original && token.original.reference;
   if (typeof reference === 'string') {
-    return `var(${variableName(reference.split('.'))})`;
+    return `var(${nameForPath(reference.split('.'))})`;
   }
 
   const value = token.value;
@@ -103,7 +108,11 @@ function sourceKey(relativeSource) {
 }
 
 function build() {
-  const sources = walkJsonFiles(TOKENS_DIR).sort();
+  // Interaction state belongs to Figma prototypes, not the public CSS bundle.
+  const sources = walkJsonFiles(TOKENS_DIR).filter((file) => {
+    const source = path.relative(TOKENS_DIR, file).replace(/\\/g, '/');
+    return !/^(?:Prototype|Prototyp|Transbit\/Prototyp-stan)\//.test(source);
+  }).sort();
   fs.rmSync(TEMP_DIR, { recursive: true, force: true });
   fs.rmSync(OUTPUT_DIR, { recursive: true, force: true });
   fs.mkdirSync(TEMP_DIR, { recursive: true });
@@ -130,7 +139,14 @@ function build() {
   StyleDictionary.registerFormat({
     name: 'transbit/css-variables',
     formatter: ({ dictionary, options }) => {
-      const names = new Set(dictionary.allProperties.map((token) => variableName(token.path)));
+      const isFacts = options.relativeSource === 'Transbit/Facts-interaction/Value.json';
+      function nameForPath(parts) {
+        return isFacts && ['fontSize', 'letterSpacing'].includes(parts[0])
+          ? variableName(['facts', ...parts])
+          : variableName(parts);
+      }
+
+      const names = new Set(dictionary.allProperties.map((token) => nameForPath(token.path)));
       dictionary.allProperties
         .filter((token) => token.path[0] === 'typo' && token.path.length === 3)
         .forEach((token) => {
@@ -144,15 +160,15 @@ function build() {
         // self-referential. Omitting it correctly inherits the base token.
         .filter((token) => {
           const reference = token.original && token.original.reference;
-          return !reference || variableName(token.path) !== variableName(reference.split('.'));
+          return !reference || nameForPath(token.path) !== nameForPath(reference.split('.'));
         })
         .flatMap((token) => {
-          const name = variableName(token.path);
-          const declarations = [`  ${name}: ${formatValue(token)};`];
+          const name = nameForPath(token.path);
+          const declarations = [`  ${name}: ${formatValue(token, nameForPath)};`];
           if (['font-size', 'line-height'].includes(token.path[0]) ||
               (token.path[0] === 'typo' && ['size', 'line-height'].includes(token.path.at(-1)))) {
             const reference = token.original && token.original.reference;
-            declarations.push(`  ${name}-n: ${reference ? `var(${variableName(reference.split('.'))}-n)` : token.value};`);
+            declarations.push(`  ${name}-n: ${reference ? `var(${nameForPath(reference.split('.'))}-n)` : token.value};`);
           }
           return declarations;
         });
@@ -184,7 +200,10 @@ function build() {
   fs.writeFileSync(path.join(OUTPUT_DIR, 'tokens.css'), `${bundle}\n`);
   const typography = [...typographyRoles].sort().map((role) => {
     const declarations = Object.entries(typographyProperties)
-      .map(([property, token]) => `    ${property}: var(--typo-${role}-${token});`);
+      .map(([property, token]) => {
+        const value = `var(--typo-${role}-${token})`;
+        return `    ${property}: ${['font-size', 'line-height'].includes(property) ? scaleText(value) : value};`;
+      });
     return `  .ds-text--${role} {\n${declarations.join('\n')}\n  }`;
   });
   const scales = [
@@ -192,15 +211,21 @@ function build() {
     { name: 'tablet', base: 768, breakpoint: '36rem' },
     { name: 'desktop', base: 1728, breakpoint: '64rem' },
   ];
+  const dimensionScales = [
+    ...scales.slice(0, 2),
+    { name: 'laptop', base: 1280 },
+    scales[2],
+  ];
   const scaleDimensions = {};
-  const responsiveTokens = scales.map(({ name, base, breakpoint }) => {
+  const responsiveTokens = dimensionScales.map(({ name, base, breakpoint }) => {
     const source = fs.readFileSync(path.join(OUTPUT_DIR, `ds.typografia.${name}.css`), 'utf8');
     const declarations = source.slice(source.indexOf('{') + 1, source.lastIndexOf('}')).trim();
     scaleDimensions[name] = Object.fromEntries(
       [...declarations.matchAll(/(--typo-[\w-]+-(?:size|line-height)-n): ([^;]+);/g)]
         .map(([, name, value]) => [name, value])
     );
-    // Automatic scales apply only to elements opting into responsive typography.
+    // Keep existing automatic role properties at their current breakpoints.
+    if (name === 'laptop') return '';
     const rule = `:root:not([data-typography-scale]) {\n  --ds-text-auto-rvw: calc(100vw / ${base});\n${declarations}\n}`;
     return breakpoint ? `@media (width >= ${breakpoint}) {\n${rule}\n}` : rule;
   });
@@ -208,27 +233,26 @@ function build() {
     `  .ds-text.ds-text--${role} {\n` +
     `    --ds-text-size-n: var(--typo-${role}-size-n);\n` +
     `    --ds-text-line-height-n: var(--typo-${role}-line-height-n);\n` +
-    `    font-size: min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)));\n` +
-    `    line-height: min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)));\n  }`);
-  const [mobileWidth, tabletWidth, desktopWidth] = scales.map(({ base }) => base);
+    `    font-size: ${scaleText('min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))')};\n` +
+    `    line-height: ${scaleText('min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))')};\n  }`);
   const fluid = [...typographyRoles].sort().map((role) => {
     const declarations = ['size', 'line-height'].map((dimension) => {
-      const values = scales.map(({ name }) => scaleDimensions[name][`--typo-${role}-${dimension}-n`]);
+      const values = dimensionScales.map(({ name }) => scaleDimensions[name][`--typo-${role}-${dimension}-n`]);
       if (values.some((value) => value === undefined)) {
         throw new Error(`Missing responsive ${dimension} token for ${role}`);
       }
-      const [mobile, tablet, desktop] = values;
       const property = dimension === 'size' ? 'font-size' : dimension;
-      return `    ${property}: calc(\n` +
-        `      ${mobile} * min(calc(100vw / ${mobileWidth}), var(--ds-text-rpx)) +\n` +
-        `      (${tablet} - ${mobile}) * clamp(0px, calc((100vw - ${mobileWidth} * var(--ds-text-rpx)) / ${tabletWidth - mobileWidth}), var(--ds-text-rpx)) +\n` +
-        `      (${desktop} - ${tablet}) * clamp(0px, calc((100vw - ${tabletWidth} * var(--ds-text-rpx)) / ${desktopWidth - tabletWidth}), var(--ds-text-rpx))\n` +
-        `    );`;
+      const terms = [`${values[0]} * min(calc(100vw / ${dimensionScales[0].base}), var(--ds-text-rpx))`];
+      dimensionScales.slice(1).forEach(({ base }, index) => {
+        const previous = dimensionScales[index].base;
+        terms.push(`(${values[index + 1]} - ${values[index]}) * clamp(0px, calc((100vw - ${previous} * var(--ds-text-rpx)) / ${base - previous}), var(--ds-text-rpx))`);
+      });
+      return `    ${property}: ${scaleText(`calc(\n      ${terms.join(' +\n      ')}\n    )`)};`;
     });
     return `  :where(:root:not([data-typography-scale])) .ds-text.ds-text--${role} {\n${declarations.join('\n')}\n  }`;
   });
   // Keep automatic token values off :root so existing static classes stay unchanged.
-  const automatic = responsiveTokens.join('\n').replaceAll(':root:not([data-typography-scale])', ':root:not([data-typography-scale]) .ds-text');
+  const automatic = responsiveTokens.filter(Boolean).join('\n').replaceAll(':root:not([data-typography-scale])', ':root:not([data-typography-scale]) .ds-text');
   const explicit = scales.map(({ name, base }) =>
     `:root[data-typography-scale="${name}"] {\n  --ds-text-auto-rvw: calc(100vw / ${base});\n}`).join('\n');
   fs.writeFileSync(path.join(OUTPUT_DIR, 'typography.css'),

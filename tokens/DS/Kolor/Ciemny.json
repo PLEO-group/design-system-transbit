@@ -367,6 +367,17 @@
       "$type": "color",
       "$value": "{szary.100}",
       "$description": "Panel Systemy w menu: numery 01-06. W ciemnym biały (DEC-57 K1)."
+    },
+    "wyciszony-ciemniejszy": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE_COLOR"
+        ]
+      },
+      "$type": "color",
+      "$value": "{szary.61}"
     }
   },
   "linia": {
@@ -474,6 +485,17 @@
       "$type": "color",
       "$value": "{szary.34}",
       "$description": "Pionowa linia osi sekcji w kolorze tła strony; w trybie jasnym zlewa się z tłem (moduł Aktualności). Opcja koloru osi w module."
+    },
+    "kafel": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "STROKE_COLOR"
+        ]
+      },
+      "$type": "color",
+      "$value": "{szary.34}"
     }
   },
   "akcent": {
@@ -869,6 +891,16 @@
       "$type": "color",
       "$value": "{szary.34}",
       "$description": "Punkty i połączenia na mapach."
+    },
+    "napis-tla": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "SHAPE_FILL",
+          "TEXT_FILL"
+        ]
+      },
+      "$type": "color",
+      "$value": "{szary.29}"
     }
   },
   "system": {
