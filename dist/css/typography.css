@@ -1283,6 +1283,11 @@
     letter-spacing: var(--typo-ikona-letter-spacing);
   }
 
+  .ds-text--kafel-nazwa {
+    font-size: calc((var(--typo-kafel-nazwa-size)) * var(--ds-text-scale, 1));
+    line-height: calc((var(--typo-kafel-nazwa-line-height)) * var(--ds-text-scale, 1));
+  }
+
   .ds-text--karta-opis {
     font-family: var(--typo-karta-opis-family);
     font-size: calc((var(--typo-karta-opis-size)) * var(--ds-text-scale, 1));
@@ -1331,6 +1336,11 @@
     letter-spacing: var(--typo-lead-lg-letter-spacing);
   }
 
+  .ds-text--lead-podstrony {
+    font-size: calc((var(--typo-lead-podstrony-size)) * var(--ds-text-scale, 1));
+    line-height: calc((var(--typo-lead-podstrony-line-height)) * var(--ds-text-scale, 1));
+  }
+
   .ds-text--lead-sekcji {
     font-family: var(--typo-lead-sekcji-family);
     font-size: calc((var(--typo-lead-sekcji-size)) * var(--ds-text-scale, 1));
@@ -1345,6 +1355,11 @@
     font-weight: var(--typo-liczba-xl-weight);
     line-height: calc((var(--typo-liczba-xl-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-liczba-xl-letter-spacing);
+  }
+
+  .ds-text--licznik {
+    font-size: calc((var(--typo-licznik-size)) * var(--ds-text-scale, 1));
+    line-height: calc((var(--typo-licznik-line-height)) * var(--ds-text-scale, 1));
   }
 
   .ds-text--mono-11 {
@@ -1419,6 +1434,11 @@
     letter-spacing: var(--typo-nadtytul-letter-spacing);
   }
 
+  .ds-text--napis-tla {
+    font-size: calc((var(--typo-napis-tla-size)) * var(--ds-text-scale, 1));
+    line-height: calc((var(--typo-napis-tla-line-height)) * var(--ds-text-scale, 1));
+  }
+
   .ds-text--nav {
     font-family: var(--typo-nav-family);
     font-size: calc((var(--typo-nav-size)) * var(--ds-text-scale, 1));
@@ -1433,6 +1453,11 @@
     font-weight: var(--typo-overline-weight);
     line-height: calc((var(--typo-overline-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-overline-letter-spacing);
+  }
+
+  .ds-text--scena-nazwa {
+    font-size: calc((var(--typo-scena-nazwa-size)) * var(--ds-text-scale, 1));
+    line-height: calc((var(--typo-scena-nazwa-line-height)) * var(--ds-text-scale, 1));
   }
 
   .ds-text--stat {
@@ -1459,6 +1484,16 @@
     letter-spacing: var(--typo-tekst-slajdu-letter-spacing);
   }
 
+  .ds-text--tytul-podstrony {
+    font-size: calc((var(--typo-tytul-podstrony-size)) * var(--ds-text-scale, 1));
+    line-height: calc((var(--typo-tytul-podstrony-line-height)) * var(--ds-text-scale, 1));
+  }
+
+  .ds-text--tytul-sekcji {
+    font-size: calc((var(--typo-tytul-sekcji-size)) * var(--ds-text-scale, 1));
+    line-height: calc((var(--typo-tytul-sekcji-line-height)) * var(--ds-text-scale, 1));
+  }
+
   .ds-text--tytul-sekcji-lg {
     font-family: var(--typo-tytul-sekcji-lg-family);
     font-size: calc((var(--typo-tytul-sekcji-lg-size)) * var(--ds-text-scale, 1));
@@ -1473,6 +1508,11 @@
     font-weight: var(--typo-tytul-slajdu-weight);
     line-height: calc((var(--typo-tytul-slajdu-line-height)) * var(--ds-text-scale, 1));
     letter-spacing: var(--typo-tytul-slajdu-letter-spacing);
+  }
+
+  .ds-text--zaslepka-nazwa {
+    font-size: calc((var(--typo-zaslepka-nazwa-size)) * var(--ds-text-scale, 1));
+    line-height: calc((var(--typo-zaslepka-nazwa-line-height)) * var(--ds-text-scale, 1));
   }
 @supports (font-size: min(1px, 2px)) {
   .ds-text.ds-text--body {
@@ -1629,6 +1669,13 @@
     line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
+  .ds-text.ds-text--kafel-nazwa {
+    --ds-text-size-n: var(--typo-kafel-nazwa-size-n);
+    --ds-text-line-height-n: var(--typo-kafel-nazwa-line-height-n);
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+  }
+
   .ds-text.ds-text--karta-opis {
     --ds-text-size-n: var(--typo-karta-opis-size-n);
     --ds-text-line-height-n: var(--typo-karta-opis-line-height-n);
@@ -1671,6 +1718,13 @@
     line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
+  .ds-text.ds-text--lead-podstrony {
+    --ds-text-size-n: var(--typo-lead-podstrony-size-n);
+    --ds-text-line-height-n: var(--typo-lead-podstrony-line-height-n);
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+  }
+
   .ds-text.ds-text--lead-sekcji {
     --ds-text-size-n: var(--typo-lead-sekcji-size-n);
     --ds-text-line-height-n: var(--typo-lead-sekcji-line-height-n);
@@ -1681,6 +1735,13 @@
   .ds-text.ds-text--liczba-xl {
     --ds-text-size-n: var(--typo-liczba-xl-size-n);
     --ds-text-line-height-n: var(--typo-liczba-xl-line-height-n);
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+  }
+
+  .ds-text.ds-text--licznik {
+    --ds-text-size-n: var(--typo-licznik-size-n);
+    --ds-text-line-height-n: var(--typo-licznik-line-height-n);
     font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
     line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
@@ -1748,6 +1809,13 @@
     line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
+  .ds-text.ds-text--napis-tla {
+    --ds-text-size-n: var(--typo-napis-tla-size-n);
+    --ds-text-line-height-n: var(--typo-napis-tla-line-height-n);
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+  }
+
   .ds-text.ds-text--nav {
     --ds-text-size-n: var(--typo-nav-size-n);
     --ds-text-line-height-n: var(--typo-nav-line-height-n);
@@ -1758,6 +1826,13 @@
   .ds-text.ds-text--overline {
     --ds-text-size-n: var(--typo-overline-size-n);
     --ds-text-line-height-n: var(--typo-overline-line-height-n);
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+  }
+
+  .ds-text.ds-text--scena-nazwa {
+    --ds-text-size-n: var(--typo-scena-nazwa-size-n);
+    --ds-text-line-height-n: var(--typo-scena-nazwa-line-height-n);
     font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
     line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
@@ -1783,6 +1858,20 @@
     line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
 
+  .ds-text.ds-text--tytul-podstrony {
+    --ds-text-size-n: var(--typo-tytul-podstrony-size-n);
+    --ds-text-line-height-n: var(--typo-tytul-podstrony-line-height-n);
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+  }
+
+  .ds-text.ds-text--tytul-sekcji {
+    --ds-text-size-n: var(--typo-tytul-sekcji-size-n);
+    --ds-text-line-height-n: var(--typo-tytul-sekcji-line-height-n);
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+  }
+
   .ds-text.ds-text--tytul-sekcji-lg {
     --ds-text-size-n: var(--typo-tytul-sekcji-lg-size-n);
     --ds-text-line-height-n: var(--typo-tytul-sekcji-lg-line-height-n);
@@ -1793,6 +1882,13 @@
   .ds-text.ds-text--tytul-slajdu {
     --ds-text-size-n: var(--typo-tytul-slajdu-size-n);
     --ds-text-line-height-n: var(--typo-tytul-slajdu-line-height-n);
+    font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+    line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
+  }
+
+  .ds-text.ds-text--zaslepka-nazwa {
+    --ds-text-size-n: var(--typo-zaslepka-nazwa-size-n);
+    --ds-text-line-height-n: var(--typo-zaslepka-nazwa-line-height-n);
     font-size: calc((min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
     line-height: calc((min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))) * var(--ds-text-scale, 1));
   }
@@ -2126,6 +2222,21 @@
     )) * var(--ds-text-scale, 1));
   }
 
+  :where(:root:not([data-typography-scale])) .ds-text.ds-text--kafel-nazwa {
+    font-size: calc((calc(
+      20 * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (20 - 20) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (20 - 20) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (26 - 20) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
+      22 * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (22 - 22) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (22 - 22) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (29 - 22) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+  }
+
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--karta-opis {
     font-size: calc((calc(
       var(--font-size-14-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
@@ -2216,6 +2327,21 @@
     )) * var(--ds-text-scale, 1));
   }
 
+  :where(:root:not([data-typography-scale])) .ds-text.ds-text--lead-podstrony {
+    font-size: calc((calc(
+      16 * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (16 - 16) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (16 - 16) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (18 - 16) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
+      23 * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (23 - 23) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (23 - 23) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (26 - 23) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+  }
+
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--lead-sekcji {
     font-size: calc((calc(
       var(--font-size-16-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
@@ -2243,6 +2369,21 @@
       (var(--line-height-72-n) - var(--line-height-64-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
       (var(--line-height-96-n) - var(--line-height-72-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
       (var(--line-height-120-n) - var(--line-height-96-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+  }
+
+  :where(:root:not([data-typography-scale])) .ds-text.ds-text--licznik {
+    font-size: calc((calc(
+      56 * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (56 - 56) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (67 - 56) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (88 - 67) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
+      48 * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (48 - 48) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (57 - 48) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (75 - 57) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
     )) * var(--ds-text-scale, 1));
   }
 
@@ -2381,6 +2522,21 @@
     )) * var(--ds-text-scale, 1));
   }
 
+  :where(:root:not([data-typography-scale])) .ds-text.ds-text--napis-tla {
+    font-size: calc((calc(
+      69 * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (141 - 69) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (220 - 141) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (295 - 220) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
+      55 * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (113 - 55) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (176 - 113) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (236 - 176) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+  }
+
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--nav {
     font-size: calc((calc(
       var(--font-size-15-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
@@ -2408,6 +2564,21 @@
       (var(--line-height-14-n) - var(--line-height-14-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
       (var(--line-height-14-n) - var(--line-height-14-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
       (var(--line-height-14-n) - var(--line-height-14-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+  }
+
+  :where(:root:not([data-typography-scale])) .ds-text.ds-text--scena-nazwa {
+    font-size: calc((calc(
+      22 * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (22 - 22) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (22 - 22) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (28 - 22) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
+      26 * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (26 - 26) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (26 - 26) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (34 - 26) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
     )) * var(--ds-text-scale, 1));
   }
 
@@ -2456,6 +2627,36 @@
     )) * var(--ds-text-scale, 1));
   }
 
+  :where(:root:not([data-typography-scale])) .ds-text.ds-text--tytul-podstrony {
+    font-size: calc((calc(
+      44 * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (44 - 44) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (63 - 44) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (84 - 63) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
+      46 * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (46 - 46) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (65 - 46) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (87 - 65) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+  }
+
+  :where(:root:not([data-typography-scale])) .ds-text.ds-text--tytul-sekcji {
+    font-size: calc((calc(
+      28 * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (28 - 28) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (30 - 28) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (40 - 30) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
+      35 * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (35 - 35) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (38 - 35) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (50 - 38) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+  }
+
   :where(:root:not([data-typography-scale])) .ds-text.ds-text--tytul-sekcji-lg {
     font-size: calc((calc(
       var(--font-size-26-n) * min(calc(100vw / 402), var(--ds-text-rpx)) +
@@ -2483,6 +2684,21 @@
       (var(--line-height-22-n) - var(--line-height-22-n)) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
       (var(--line-height-38-n) - var(--line-height-22-n)) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
       (var(--line-height-38-n) - var(--line-height-38-n)) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+  }
+
+  :where(:root:not([data-typography-scale])) .ds-text.ds-text--zaslepka-nazwa {
+    font-size: calc((calc(
+      22 * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (22 - 22) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (26 - 22) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (34 - 26) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
+    )) * var(--ds-text-scale, 1));
+    line-height: calc((calc(
+      22 * min(calc(100vw / 402), var(--ds-text-rpx)) +
+      (22 - 22) * clamp(0px, calc((100vw - 402 * var(--ds-text-rpx)) / 366), var(--ds-text-rpx)) +
+      (26 - 22) * clamp(0px, calc((100vw - 768 * var(--ds-text-rpx)) / 512), var(--ds-text-rpx)) +
+      (34 - 26) * clamp(0px, calc((100vw - 1280 * var(--ds-text-rpx)) / 448), var(--ds-text-rpx))
     )) * var(--ds-text-scale, 1));
   }
 }

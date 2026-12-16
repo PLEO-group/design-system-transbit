@@ -128,6 +128,8 @@ function build() {
   });
 
   const typographyRoles = new Set();
+  const completeTypographyRoles = new Set();
+  const typographyDimensions = ['font-size', 'line-height'];
   const typographyProperties = {
     'font-family': 'family',
     'font-size': 'size',
@@ -148,11 +150,13 @@ function build() {
 
       const names = new Set(dictionary.allProperties.map((token) => nameForPath(token.path)));
       dictionary.allProperties
-        .filter((token) => token.path[0] === 'typo' && token.path.length === 3)
+        .filter((token) => token.path[0] === 'typo' && token.path.length === 3 && token.path[2] === 'size')
         .forEach((token) => {
           const role = kebab(token.path[1]);
+          if (!names.has(`--typo-${role}-line-height`)) return;
+          typographyRoles.add(role);
           if (Object.values(typographyProperties).every((property) => names.has(`--typo-${role}-${property}`))) {
-            typographyRoles.add(role);
+            completeTypographyRoles.add(role);
           }
         });
       const declarations = dictionary.allProperties
@@ -198,11 +202,13 @@ function build() {
   const files = entries.map(({ relativeSource }) => `${sourceKey(relativeSource)}.css`);
   const bundle = files.map((file) => fs.readFileSync(path.join(OUTPUT_DIR, file), 'utf8').trim()).join('\n\n');
   fs.writeFileSync(path.join(OUTPUT_DIR, 'tokens.css'), `${bundle}\n`);
-  const typography = [...typographyRoles].sort().map((role) => {
+  const roles = [...typographyRoles].sort();
+  const typography = roles.map((role) => {
     const declarations = Object.entries(typographyProperties)
+      .filter(([property]) => completeTypographyRoles.has(role) || typographyDimensions.includes(property))
       .map(([property, token]) => {
         const value = `var(--typo-${role}-${token})`;
-        return `    ${property}: ${['font-size', 'line-height'].includes(property) ? scaleText(value) : value};`;
+        return `    ${property}: ${typographyDimensions.includes(property) ? scaleText(value) : value};`;
       });
     return `  .ds-text--${role} {\n${declarations.join('\n')}\n  }`;
   });
@@ -229,13 +235,13 @@ function build() {
     const rule = `:root:not([data-typography-scale]) {\n  --ds-text-auto-rvw: calc(100vw / ${base});\n${declarations}\n}`;
     return breakpoint ? `@media (width >= ${breakpoint}) {\n${rule}\n}` : rule;
   });
-  const responsive = [...typographyRoles].sort().map((role) =>
+  const responsive = roles.map((role) =>
     `  .ds-text.ds-text--${role} {\n` +
     `    --ds-text-size-n: var(--typo-${role}-size-n);\n` +
     `    --ds-text-line-height-n: var(--typo-${role}-line-height-n);\n` +
     `    font-size: ${scaleText('min(calc(var(--ds-text-size-n) * var(--ds-text-rvw)), calc(var(--ds-text-size-n) * var(--ds-text-rpx)))')};\n` +
     `    line-height: ${scaleText('min(calc(var(--ds-text-line-height-n) * var(--ds-text-rvw)), calc(var(--ds-text-line-height-n) * var(--ds-text-rpx)))')};\n  }`);
-  const fluid = [...typographyRoles].sort().map((role) => {
+  const fluid = roles.map((role) => {
     const declarations = ['size', 'line-height'].map((dimension) => {
       const values = dimensionScales.map(({ name }) => scaleDimensions[name][`--typo-${role}-${dimension}-n`]);
       if (values.some((value) => value === undefined)) {
