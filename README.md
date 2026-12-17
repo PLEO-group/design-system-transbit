@@ -50,10 +50,11 @@ import "@pleodigital/design-system-transbit/css/typography.css";
 </html>
 ```
 
-The build derives `.ds-text--<role>` classes from complete typography token
-roles. Each class sets only font family, size, weight, line height and letter
-spacing through existing CSS variables. Change `data-typography-scale` on
-`<html>` to `mobile`, `tablet`, `laptop` or `desktop` without changing classes.
+The build derives `.ds-text--<role>` classes from roles with size and line-height
+tokens. Complete roles also set font family, weight and letter spacing.
+Roles with only size and line-height tokens inherit those other properties.
+Change `data-typography-scale` on `<html>` to `mobile`, `tablet`, `laptop` or
+`desktop` without changing classes.
 Font files must be loaded by the application.
 
 Classes live in `@layer components`. With Tailwind CSS 4, load the Tailwind

@@ -33,30 +33,30 @@ test('Facts typography does not override base typography in the bundle', () => {
   }
 });
 
-test('every complete typography role uses exactly five existing variables', () => {
-  const roles = new Set();
+test('typography roles set both dimensions and full roles set all five properties', () => {
+  const roles = new Map();
+  const dimensions = ['font-size', 'line-height'];
   for (const file of fs.readdirSync('tokens/DS/Typografia')) {
     const tokens = JSON.parse(fs.readFileSync(`tokens/DS/Typografia/${file}`, 'utf8')).typo;
     for (const [role, tokensByProperty] of Object.entries(tokens)) {
-      if (Object.values(properties).every((property) => tokensByProperty[property]?.$value !== undefined)) {
-        roles.add(role);
-      }
+      if (!dimensions.every((property) => tokensByProperty[properties[property]]?.$value !== undefined)) continue;
+      const complete = Object.values(properties).every((token) => tokensByProperty[token]?.$value !== undefined);
+      if (complete || !roles.has(role)) roles.set(role, complete ? Object.keys(properties) : dimensions);
     }
   }
   const css = fs.readFileSync('dist/css/typography.css', 'utf8');
   assert.match(css, /@layer components \{/);
   const rules = [...css.matchAll(/^  \.ds-text--([\w-]+) \{([^}]+)\}/gm)];
-  assert.deepEqual(rules.map(([, role]) => role), [...roles].sort());
+  assert.deepEqual(rules.map(([, role]) => role), [...roles.keys()].sort());
   const variables = fs.readFileSync('dist/css/tokens.css', 'utf8');
   for (const [, role, body] of rules) {
-    assert.equal(body.trim(), Object.entries(properties)
-      .map(([property, token]) => {
-        const value = `var(--typo-${role}-${token})`;
-        return `${property}: ${['font-size', 'line-height'].includes(property) ? `calc((${value}) * var(--ds-text-scale, 1))` : value};`;
+    assert.equal(body.trim(), roles.get(role)
+      .map((property) => {
+        const name = `--typo-${role}-${properties[property]}`;
+        assert.ok(variables.includes(`${name}:`));
+        const value = `var(${name})`;
+        return `${property}: ${dimensions.includes(property) ? `calc((${value}) * var(--ds-text-scale, 1))` : value};`;
       }).join('\n    '));
-    for (const token of Object.values(properties)) {
-      assert.ok(variables.includes(`--typo-${role}-${token}:`));
-    }
   }
 });
 
@@ -118,9 +118,11 @@ test('automatic dimensions are continuous and match DS values at design widths',
         });
       };
       for (const [index, width] of [402, 768, 1280, 1728].entries()) {
-        const alias = scales[index].match(new RegExp(`--typo-${role}-${dimension}-n: var\\(([^)]+)\\)`));
-        assert.ok(alias, `${role} ${dimension}`);
-        assert.equal(measure(width), numbers[alias[1]], `${role} ${property} at ${width}`);
+        const declaration = scales[index].match(new RegExp(`--typo-${role}-${dimension}-n: ([^;]+);`));
+        assert.ok(declaration, `${role} ${dimension}`);
+        const alias = declaration[1].match(/^var\(([^)]+)\)$/);
+        const expected = alias ? numbers[alias[1]] : Number(declaration[1]);
+        assert.equal(measure(width), expected, `${role} ${property} at ${width}`);
       }
       assert.equal(measure(201), measure(402) / 2);
       assert.equal(measure(2560), measure(1728));
