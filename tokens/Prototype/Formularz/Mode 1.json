@@ -1,0 +1,46 @@
+{
+  "imie": {
+    "$type": "boolean",
+    "$value": "false"
+  },
+  "nazwisko": {
+    "$type": "boolean",
+    "$value": "false"
+  },
+  "email": {
+    "$type": "boolean",
+    "$value": "false"
+  },
+  "telefon": {
+    "$type": "boolean",
+    "$value": "false"
+  },
+  "miejscowosc": {
+    "$type": "boolean",
+    "$value": "false"
+  },
+  "cv": {
+    "$type": "boolean",
+    "$value": "false"
+  },
+  "obywatelstwo": {
+    "$type": "boolean",
+    "$value": "false"
+  },
+  "od-kiedy": {
+    "$type": "boolean",
+    "$value": "false"
+  },
+  "system": {
+    "$type": "boolean",
+    "$value": "false"
+  },
+  "oczekiwania": {
+    "$type": "boolean",
+    "$value": "false"
+  },
+  "zgoda-rekrutacja": {
+    "$type": "boolean",
+    "$value": "false"
+  }
+}

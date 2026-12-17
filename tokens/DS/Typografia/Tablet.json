@@ -2687,6 +2687,73 @@
         "$type": "number",
         "$value": 113
       }
+    },
+    "tytul-wpisu": {
+      "family": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--typo-tytul-wpisu-family)"
+          }
+        },
+        "$type": "text",
+        "$value": "{font-family.geist-mono}",
+        "$description": "Nagłówek wpisu w karcie aktualności (strona główna), SemiBold, do 3 wersów"
+      },
+      "size": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--typo-tytul-wpisu-size)"
+          }
+        },
+        "$type": "number",
+        "$value": "{font-size.30}",
+        "$description": "Nagłówek wpisu w karcie aktualności (strona główna), SemiBold, do 3 wersów"
+      },
+      "line-height": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--typo-tytul-wpisu-line-height)"
+          }
+        },
+        "$type": "number",
+        "$value": "{line-height.37}",
+        "$description": "Nagłówek wpisu w karcie aktualności (strona główna), SemiBold, do 3 wersów"
+      },
+      "weight": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_WEIGHT"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--typo-tytul-wpisu-weight)"
+          }
+        },
+        "$type": "fontWeights",
+        "$value": "{font-weight.600}",
+        "$description": "Nagłówek wpisu w karcie aktualności (strona główna), SemiBold, do 3 wersów"
+      },
+      "letter-spacing": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--typo-tytul-wpisu-letter-spacing)"
+          }
+        },
+        "$type": "number",
+        "$value": "{letter-spacing.0}",
+        "$description": "Nagłówek wpisu w karcie aktualności (strona główna), SemiBold, do 3 wersów"
+      }
     }
   }
 }
