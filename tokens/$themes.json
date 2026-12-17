@@ -1251,5 +1251,29 @@
     },
     "$figmaModeId": "5017:0",
     "$figmaCollectionId": "VariableCollectionId:5017:15243"
+  },
+  {
+    "id": "prototype/formularz-mode 1",
+    "name": "Mode 1",
+    "group": "Prototype/Formularz",
+    "selectedTokenSets": {
+      "Prototype/Formularz/Mode 1": "enabled"
+    },
+    "$figmaStyleReferences": {},
+    "$figmaVariableReferences": {
+      "imie": "1eb49a4d97ac323626feb4bccf75484dfb341c9f",
+      "nazwisko": "61a786264878ba07ef34b52533a9b41e5844c0b0",
+      "email": "06d45649fcb06151b1ff3a6e6415703005254e0a",
+      "telefon": "a2b547693b7ee1fa308d28056b05c6933cc02adc",
+      "miejscowosc": "740a30a054b7020b51bc81fd06ebb20bd585ab6e",
+      "cv": "698718fca7a3675d2bcf27d385b812442c02ffc1",
+      "obywatelstwo": "6a9d1f26363ed681866026585f74311bca2f8ebb",
+      "od-kiedy": "41d17f5a087f30ea68322d33856ccbef39a2964e",
+      "system": "6b4ed7ecbfc4c5c9f1e0d94a793b2015d3a6024d",
+      "oczekiwania": "e0b866fd8b5171b68bd14b86ccfbdcde9d526c8d",
+      "zgoda-rekrutacja": "176d6f7e1cc7d2cd750d4e3e0d60f364eae07be5"
+    },
+    "$figmaModeId": "9310:0",
+    "$figmaCollectionId": "VariableCollectionId:9310:132371"
   }
 ]
