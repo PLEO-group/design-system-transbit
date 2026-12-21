@@ -1,5 +1,15 @@
 {
   "odstep": {
+    "1": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ]
+      },
+      "$type": "number",
+      "$value": 1
+    },
     "2": {
       "$extensions": {
         "com.figma.scopes": [
@@ -154,6 +164,16 @@
       "$type": "number",
       "$value": 24
     },
+    "28": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ]
+      },
+      "$type": "number",
+      "$value": 28
+    },
     "32": {
       "$extensions": {
         "com.figma.scopes": [
@@ -167,6 +187,16 @@
       },
       "$type": "number",
       "$value": 32
+    },
+    "36": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ]
+      },
+      "$type": "number",
+      "$value": 36
     },
     "40": {
       "$extensions": {
@@ -182,6 +212,16 @@
       "$type": "number",
       "$value": 40
     },
+    "44": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ]
+      },
+      "$type": "number",
+      "$value": 44
+    },
     "48": {
       "$extensions": {
         "com.figma.scopes": [
@@ -196,6 +236,26 @@
       "$value": 48,
       "$description": "Odstęp 48 px (marginesy tabletu, dół sekcji na telefonie). Dodany 2026-11-16 przy module Kariera."
     },
+    "56": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ]
+      },
+      "$type": "number",
+      "$value": 56
+    },
+    "60": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ]
+      },
+      "$type": "number",
+      "$value": 60
+    },
     "64": {
       "$extensions": {
         "com.figma.scopes": [
@@ -209,6 +269,96 @@
       },
       "$type": "number",
       "$value": 64
+    },
+    "72": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ]
+      },
+      "$type": "number",
+      "$value": 72
+    },
+    "80": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ]
+      },
+      "$type": "number",
+      "$value": 80
+    },
+    "88": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ]
+      },
+      "$type": "number",
+      "$value": 88
+    },
+    "96": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ]
+      },
+      "$type": "number",
+      "$value": 96
+    },
+    "104": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ]
+      },
+      "$type": "number",
+      "$value": 104
+    },
+    "120": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ]
+      },
+      "$type": "number",
+      "$value": 120
+    },
+    "136": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ]
+      },
+      "$type": "number",
+      "$value": 136
+    },
+    "160": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ]
+      },
+      "$type": "number",
+      "$value": 160
+    },
+    "216": {
+      "$extensions": {
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT",
+          "GAP"
+        ]
+      },
+      "$type": "number",
+      "$value": 216
     }
   },
   "przycisk": {

@@ -1642,18 +1642,8 @@
         "$description": "Hasło strony głównej, nagłówek (np. „Łączność to ciągłość dowodzenia.”). Desktop 1:1 z widoku, Tablet i Mobile z makiet (DEC-33), Laptop wzorem DEC-17."
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ],
-          "com.figma.hiddenFromPublishing": false,
-          "com.figma.codeSyntax": {
-            "Web": "var(--typo-haslo-line-height)"
-          }
-        },
-        "$type": "number",
-        "$value": "{line-height.84}",
-        "$description": "Hasło strony głównej, nagłówek (np. „Łączność to ciągłość dowodzenia.”). Desktop 1:1 z widoku, Tablet i Mobile z makiet (DEC-33), Laptop wzorem DEC-17."
+        "$type": "lineHeights",
+        "$value": "{line-height.84}"
       },
       "weight": {
         "$extensions": {
@@ -1714,18 +1704,8 @@
         "$description": "Hasło strony głównej, opis pod nagłówkiem. Desktop 1:1 z widoku (cienki, odstęp liter 13% = 2,6 px), Tablet i Mobile z makiet (zwykły, bez odstępu), Laptop wzorem DEC-17 (DEC-33)."
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ],
-          "com.figma.hiddenFromPublishing": false,
-          "com.figma.codeSyntax": {
-            "Web": "var(--typo-haslo-opis-line-height)"
-          }
-        },
-        "$type": "number",
-        "$value": "{line-height.28}",
-        "$description": "Hasło strony głównej, opis pod nagłówkiem. Desktop 1:1 z widoku (cienki, odstęp liter 13% = 2,6 px), Tablet i Mobile z makiet (zwykły, bez odstępu), Laptop wzorem DEC-17 (DEC-33). DEC-34 B (2026-10-20): Desktop i Laptop 28 zamiast 74 i 73, odstęp pod nagłówkiem 8 px (odstep/8)."
+        "$type": "lineHeights",
+        "$value": "{line-height.28}"
       },
       "weight": {
         "$extensions": {
@@ -1758,26 +1738,14 @@
     },
     "lead-luzny": {
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ]
-        },
-        "$type": "number",
-        "$value": "{line-height.28}",
-        "$description": "Interlinia luźnego leadu (styl „lead · interlinia 28”): 28 desktop i laptop, 26 tablet, 24 telefon."
+        "$type": "lineHeights",
+        "$value": "{line-height.28}"
       }
     },
     "display-luzny": {
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ]
-        },
-        "$type": "number",
-        "$value": "{line-height.84}",
-        "$description": "Interlinia tytułu strony (styl „display · interlinia 84”): desktop 84, mniejsze ekrany proporcjonalnie do rozmiaru display."
+        "$type": "lineHeights",
+        "$value": "{line-height.84}"
       }
     },
     "karta-tytul": {
@@ -1808,17 +1776,8 @@
         "$description": "Karta systemu, nazwa systemu. Desktop 55/54 i Laptop 45/44 z kart desktop i laptop, Tablet i Mobile 26/32 z makiet (DEC-101, 2a)."
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ],
-          "com.figma.codeSyntax": {
-            "Web": "var(--typo-karta-tytul-line-height)"
-          }
-        },
-        "$type": "number",
-        "$value": "{line-height.54}",
-        "$description": "Karta systemu, nazwa systemu. Desktop 55/54 i Laptop 45/44 z kart desktop i laptop, Tablet i Mobile 26/32 z makiet (DEC-101, 2a)."
+        "$type": "lineHeights",
+        "$value": "{line-height.54}"
       },
       "weight": {
         "$extensions": {
@@ -1875,17 +1834,8 @@
         "$description": "Karta systemu, opis systemu. Desktop i Laptop cienki 14/18, Tablet i Mobile zwykły 14/20, wartości z kart i makiet (DEC-101, 3c)."
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ],
-          "com.figma.codeSyntax": {
-            "Web": "var(--typo-karta-opis-line-height)"
-          }
-        },
-        "$type": "number",
-        "$value": "{line-height.18}",
-        "$description": "Karta systemu, opis systemu. Desktop i Laptop cienki 14/18, Tablet i Mobile zwykły 14/20, wartości z kart i makiet (DEC-101, 3c)."
+        "$type": "lineHeights",
+        "$value": "{line-height.18}"
       },
       "weight": {
         "$extensions": {
@@ -1942,17 +1892,8 @@
         "$description": "Wartość kanału kontaktu (numer, e-mail, adres, GPS) w liście kanałów; desktop 18/36, laptop 18/32, tablet 16/28, telefon 15/24."
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ],
-          "com.figma.codeSyntax": {
-            "Web": "var(--typo-kontakt-wartosc-line-height)"
-          }
-        },
-        "$type": "number",
-        "$value": "{line-height.36}",
-        "$description": "Wartość kanału kontaktu (numer, e-mail, adres, GPS) w liście kanałów; desktop 18/36, laptop 18/32, tablet 16/28, telefon 15/24."
+        "$type": "lineHeights",
+        "$value": "{line-height.36}"
       },
       "weight": {
         "$extensions": {
@@ -2009,17 +1950,8 @@
         "$description": "Opis kanału i działu oraz dane rejestrowe w liście kanałów kontaktu; desktop 14/20, laptop 14/20, tablet 13/18, telefon 13/18."
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ],
-          "com.figma.codeSyntax": {
-            "Web": "var(--typo-kontakt-opis-line-height)"
-          }
-        },
-        "$type": "number",
-        "$value": "{line-height.20}",
-        "$description": "Opis kanału i działu oraz dane rejestrowe w liście kanałów kontaktu; desktop 14/20, laptop 14/20, tablet 13/18, telefon 13/18."
+        "$type": "lineHeights",
+        "$value": "{line-height.20}"
       },
       "weight": {
         "$extensions": {
@@ -2090,26 +2022,14 @@
         "$description": "Cytat członka zarządu w module Zarząd | Karuzela osób"
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ]
-        },
-        "$type": "number",
-        "$value": "{line-height.26}",
-        "$description": "Cytat członka zarządu w module Zarząd | Karuzela osób"
+        "$type": "lineHeights",
+        "$value": "{line-height.26}"
       }
     },
     "h1-luzny": {
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ]
-        },
-        "$type": "number",
-        "$value": "{line-height.63}",
-        "$description": "Interlinia tytułu wpisu i komunikatu (styl „h1 · interlinia 63”): 105% rozmiaru h1, desktop 63, laptop 57, tablet 50, telefon 41."
+        "$type": "lineHeights",
+        "$value": "{line-height.63}"
       }
     },
     "cyfra-duza": {
@@ -2134,14 +2054,8 @@
         "$description": "Duże cyfry porządkowe (cykl życia produktu, O nas): Geist Mono ExtraLight, odstęp -3 px."
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ]
-        },
-        "$type": "number",
-        "$value": "{line-height.96}",
-        "$description": "Duże cyfry porządkowe (cykl życia produktu, O nas): Geist Mono ExtraLight, odstęp -3 px."
+        "$type": "lineHeights",
+        "$value": "{line-height.96}"
       },
       "letter-spacing": {
         "$extensions": {
@@ -2186,14 +2100,8 @@
         "$description": "Wprowadzenie pod tytułem sekcji."
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ]
-        },
-        "$type": "number",
-        "$value": "{line-height.24}",
-        "$description": "Wprowadzenie pod tytułem sekcji."
+        "$type": "lineHeights",
+        "$value": "{line-height.24}"
       },
       "letter-spacing": {
         "$extensions": {
@@ -2238,14 +2146,8 @@
         "$description": "Bardzo duża liczba (rok w Historii)."
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ]
-        },
-        "$type": "number",
-        "$value": "{line-height.120}",
-        "$description": "Bardzo duża liczba (rok w Historii)."
+        "$type": "lineHeights",
+        "$value": "{line-height.120}"
       },
       "letter-spacing": {
         "$extensions": {
@@ -2290,14 +2192,8 @@
         "$description": "Tytuł zdarzenia na slajdzie."
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ]
-        },
-        "$type": "number",
-        "$value": "{line-height.38}",
-        "$description": "Tytuł zdarzenia na slajdzie."
+        "$type": "lineHeights",
+        "$value": "{line-height.38}"
       },
       "letter-spacing": {
         "$extensions": {
@@ -2342,14 +2238,8 @@
         "$description": "Opis zdarzenia na slajdzie."
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ]
-        },
-        "$type": "number",
-        "$value": "{line-height.28}",
-        "$description": "Opis zdarzenia na slajdzie."
+        "$type": "lineHeights",
+        "$value": "{line-height.28}"
       },
       "letter-spacing": {
         "$extensions": {
@@ -2394,14 +2284,8 @@
         "$description": "Nadtytuł w wersalikach, odstęp 1,3 px (13% przy 10 px)."
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ]
-        },
-        "$type": "number",
-        "$value": "{line-height.14}",
-        "$description": "Nadtytuł w wersalikach, odstęp 1,3 px (13% przy 10 px)."
+        "$type": "lineHeights",
+        "$value": "{line-height.14}"
       },
       "letter-spacing": {
         "$extensions": {
@@ -2446,14 +2330,8 @@
         "$description": "Znak strzałki w przyciskach slajdów."
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ]
-        },
-        "$type": "number",
-        "$value": "{line-height.20}",
-        "$description": "Znak strzałki w przyciskach slajdów."
+        "$type": "lineHeights",
+        "$value": "{line-height.20}"
       },
       "letter-spacing": {
         "$extensions": {
@@ -2498,14 +2376,8 @@
         "$description": "Duży tytuł sekcji (Historia: „39 lat jednej idei.”)."
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ]
-        },
-        "$type": "number",
-        "$value": "{line-height.56}",
-        "$description": "Duży tytuł sekcji (Historia: „39 lat jednej idei.”)."
+        "$type": "lineHeights",
+        "$value": "{line-height.56}"
       },
       "letter-spacing": {
         "$extensions": {
@@ -2539,13 +2411,8 @@
         "$value": 84
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ]
-        },
-        "$type": "number",
-        "$value": 87
+        "$type": "lineHeights",
+        "$value": "87"
       }
     },
     "lead-podstrony": {
@@ -2559,13 +2426,8 @@
         "$value": 18
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ]
-        },
-        "$type": "number",
-        "$value": 26
+        "$type": "lineHeights",
+        "$value": "26"
       }
     },
     "tytul-sekcji": {
@@ -2579,13 +2441,8 @@
         "$value": 40
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ]
-        },
-        "$type": "number",
-        "$value": 50
+        "$type": "lineHeights",
+        "$value": "50"
       }
     },
     "licznik": {
@@ -2599,13 +2456,8 @@
         "$value": 88
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ]
-        },
-        "$type": "number",
-        "$value": 75
+        "$type": "lineHeights",
+        "$value": "75"
       }
     },
     "kafel-nazwa": {
@@ -2619,13 +2471,8 @@
         "$value": 26
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ]
-        },
-        "$type": "number",
-        "$value": 29
+        "$type": "lineHeights",
+        "$value": "29"
       }
     },
     "scena-nazwa": {
@@ -2639,13 +2486,8 @@
         "$value": 28
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ]
-        },
-        "$type": "number",
-        "$value": 34
+        "$type": "lineHeights",
+        "$value": "34"
       }
     },
     "zaslepka-nazwa": {
@@ -2659,13 +2501,8 @@
         "$value": 34
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ]
-        },
-        "$type": "number",
-        "$value": 34
+        "$type": "lineHeights",
+        "$value": "34"
       }
     },
     "napis-tla": {
@@ -2679,13 +2516,8 @@
         "$value": 295
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ]
-        },
-        "$type": "number",
-        "$value": 236
+        "$type": "lineHeights",
+        "$value": "236"
       }
     },
     "tytul-wpisu": {
@@ -2716,17 +2548,8 @@
         "$description": "Nagłówek wpisu w karcie aktualności (strona główna), SemiBold, do 3 wersów"
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ],
-          "com.figma.codeSyntax": {
-            "Web": "var(--typo-tytul-wpisu-line-height)"
-          }
-        },
-        "$type": "number",
-        "$value": "{line-height.49}",
-        "$description": "Nagłówek wpisu w karcie aktualności (strona główna), SemiBold, do 3 wersów"
+        "$type": "lineHeights",
+        "$value": "{line-height.49}"
       },
       "weight": {
         "$extensions": {
@@ -2754,6 +2577,715 @@
         "$value": "{letter-spacing.0}",
         "$description": "Nagłówek wpisu w karcie aktualności (strona główna), SemiBold, do 3 wersów"
       }
+    },
+    "produkt-nazwa": {
+      "size": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        },
+        "$type": "number",
+        "$value": 104
+      },
+      "line-height": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        },
+        "$type": "number",
+        "$value": 87
+      },
+      "letter-spacing": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        },
+        "$type": "number",
+        "$value": -1.04
+      }
+    },
+    "produkt-wyroznik": {
+      "size": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        },
+        "$type": "number",
+        "$value": 56
+      },
+      "line-height": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        },
+        "$type": "number",
+        "$value": 64
+      },
+      "letter-spacing": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        },
+        "$type": "number",
+        "$value": -1.24
+      }
+    },
+    "produkt-licznik": {
+      "size": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        },
+        "$type": "number",
+        "$value": 128
+      },
+      "line-height": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        },
+        "$type": "number",
+        "$value": 110
+      },
+      "letter-spacing": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        },
+        "$type": "number",
+        "$value": -6.39
+      }
+    },
+    "produkt-lead-mocny": {
+      "size": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        },
+        "$type": "number",
+        "$value": 20
+      },
+      "line-height": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        },
+        "$type": "number",
+        "$value": 26
+      }
+    }
+  },
+  "fontSize": {
+    "24": {
+      "$type": "fontSizes",
+      "$value": 60
+    },
+    "25": {
+      "$type": "fontSizes",
+      "$value": 76
+    },
+    "26": {
+      "$type": "fontSizes",
+      "$value": 80
+    },
+    "27": {
+      "$type": "fontSizes",
+      "$value": 84
+    },
+    "28": {
+      "$type": "fontSizes",
+      "$value": 88
+    },
+    "29": {
+      "$type": "fontSizes",
+      "$value": 96
+    },
+    "30": {
+      "$type": "fontSizes",
+      "$value": 103
+    },
+    "31": {
+      "$type": "fontSizes",
+      "$value": 104
+    },
+    "32": {
+      "$type": "fontSizes",
+      "$value": 128
+    },
+    "33": {
+      "$type": "fontSizes",
+      "$value": 295
+    }
+  },
+  "letterSpacing": {
+    "6": {
+      "$type": "letterSpacing",
+      "$value": "-1%"
+    },
+    "7": {
+      "$type": "letterSpacing",
+      "$value": "10%"
+    },
+    "8": {
+      "$type": "letterSpacing",
+      "$value": "2%"
+    },
+    "9": {
+      "$type": "letterSpacing",
+      "$value": -3
+    },
+    "10": {
+      "$type": "letterSpacing",
+      "$value": "8%"
+    },
+    "11": {
+      "$type": "letterSpacing",
+      "$value": -0.4
+    },
+    "12": {
+      "$type": "letterSpacing",
+      "$value": -4
+    },
+    "13": {
+      "$type": "letterSpacing",
+      "$value": 1.3
+    },
+    "14": {
+      "$type": "letterSpacing",
+      "$value": -1.04
+    },
+    "15": {
+      "$type": "letterSpacing",
+      "$value": -1.24
+    },
+    "16": {
+      "$type": "letterSpacing",
+      "$value": -6.39
+    }
+  },
+  "Typografia": {
+    "mono-2xs · interlinia 16 · odstęp 6%": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-1}",
+        "lineHeight": "{lineHeights.5}",
+        "fontSize": "{fontSize.0}",
+        "letterSpacing": "{letterSpacing.4}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "tytul-podstrony": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-1}",
+        "lineHeight": "{typo.tytul-podstrony.line-height}",
+        "fontSize": "{fontSize.27}",
+        "letterSpacing": "{letterSpacing.6}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "lead-podstrony": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist}",
+        "fontWeight": "{fontWeights.geist-7}",
+        "lineHeight": "{lineHeights.2}",
+        "fontSize": "{fontSize.9}",
+        "letterSpacing": "{letterSpacing.1}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "tytul-sekcji": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-1}",
+        "lineHeight": "{typo.tytul-sekcji.line-height}",
+        "fontSize": "{fontSize.19}",
+        "letterSpacing": "{letterSpacing.1}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "licznik": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-10}",
+        "lineHeight": "{typo.licznik.line-height}",
+        "fontSize": "{fontSize.28}",
+        "letterSpacing": "{letterSpacing.0}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "mono-xs wersaliki · odstęp 13% · interlinia 14": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-1}",
+        "lineHeight": "{line-height.14}",
+        "fontSize": "{fontSize.1}",
+        "letterSpacing": "{letterSpacing.2}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.uppercase}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "mono-2xs wersaliki · odstęp 10% · interlinia 14": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-1}",
+        "lineHeight": "{line-height.14}",
+        "fontSize": "{fontSize.0}",
+        "letterSpacing": "{letterSpacing.7}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.uppercase}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "kafel-nazwa": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-1}",
+        "lineHeight": "{typo.kafel-nazwa.line-height}",
+        "fontSize": "{fontSize.14}",
+        "letterSpacing": "{letterSpacing.0}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "body-xs light · interlinia 16": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist}",
+        "fontWeight": "{fontWeights.geist-7}",
+        "lineHeight": "{lineHeights.5}",
+        "fontSize": "{fontSize.4}",
+        "letterSpacing": "{letterSpacing.0}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "body-xs light · interlinia 19": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist}",
+        "fontWeight": "{fontWeights.geist-7}",
+        "lineHeight": "{line-height.19}",
+        "fontSize": "{fontSize.4}",
+        "letterSpacing": "{letterSpacing.0}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "zaslepka-nazwa": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-10}",
+        "lineHeight": "{lineHeights.13}",
+        "fontSize": "{fontSize.18}",
+        "letterSpacing": "{letterSpacing.8}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "napis-tla": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist}",
+        "fontWeight": "{fontWeights.geist-2}",
+        "lineHeight": "{typo.napis-tla.line-height}",
+        "fontSize": "{fontSize.33}",
+        "letterSpacing": "{letterSpacing.8}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "scena-nazwa": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-1}",
+        "lineHeight": "{lineHeights.13}",
+        "fontSize": "{fontSize.15}",
+        "letterSpacing": "{letterSpacing.0}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "mono 18 light · interlinia 18": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-10}",
+        "lineHeight": "{line-height.18}",
+        "fontSize": "{fontSize.9}",
+        "letterSpacing": "{letterSpacing.0}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "lead-lg · interlinia 32": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist}",
+        "fontWeight": "{fontWeights.geist-7}",
+        "lineHeight": "{line-height.32}",
+        "fontSize": "{fontSize.10}",
+        "letterSpacing": "{letterSpacing.1}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      },
+      "$description": "Opis w module Cykl życia (O nas), 20/32."
+    },
+    "mono-sm wersaliki · odstęp 13%": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-1}",
+        "lineHeight": "{lineHeights.5}",
+        "fontSize": "{fontSize.3}",
+        "letterSpacing": "{letterSpacing.2}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.uppercase}",
+        "textDecoration": "{textDecoration.none}"
+      },
+      "$description": "Licznik faz w module Cykl życia (O nas), wersaliki."
+    },
+    "cyfra-duza": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-9}",
+        "lineHeight": "{typo.cyfra-duza.line-height}",
+        "fontSize": "{fontSize.29}",
+        "letterSpacing": "{letterSpacing.9}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      },
+      "$description": "Duże cyfry porządkowe (cykl życia produktu, O nas). Rola typo/cyfra-duza: desktop i laptop 96/96, tablet 56/56, telefon 40/44, odstęp -3 px, Geist Mono ExtraLight."
+    },
+    "mono-xs · interlinia 14 · odstęp 8%": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-1}",
+        "lineHeight": "{line-height.14}",
+        "fontSize": "{fontSize.1}",
+        "letterSpacing": "{letterSpacing.10}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "mono-xs · interlinia 14": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-1}",
+        "lineHeight": "{line-height.14}",
+        "fontSize": "{fontSize.1}",
+        "letterSpacing": "{letterSpacing.0}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "mono-sm wersaliki · odstęp 6%": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-1}",
+        "lineHeight": "{lineHeights.5}",
+        "fontSize": "{fontSize.3}",
+        "letterSpacing": "{letterSpacing.4}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.uppercase}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "mono-sm · odstęp 6%": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-1}",
+        "lineHeight": "{lineHeights.5}",
+        "fontSize": "{fontSize.3}",
+        "letterSpacing": "{letterSpacing.4}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "mono-2xs · interlinia 16": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-1}",
+        "lineHeight": "{lineHeights.5}",
+        "fontSize": "{fontSize.0}",
+        "letterSpacing": "{letterSpacing.0}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "body-15 light · interlinia 22": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist}",
+        "fontWeight": "{fontWeights.geist-7}",
+        "lineHeight": "{lineHeights.15}",
+        "fontSize": "{fontSize.6}",
+        "letterSpacing": "{letterSpacing.0}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "tytul-sekcji-lg": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-1}",
+        "lineHeight": "{typo.tytul-sekcji-lg.line-height}",
+        "fontSize": "{fontSize.20}",
+        "letterSpacing": "{letterSpacing.11}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "lead-sekcji": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist}",
+        "fontWeight": "{fontWeights.geist-7}",
+        "lineHeight": "{lineHeights.3}",
+        "fontSize": "{fontSize.7}",
+        "letterSpacing": "{letterSpacing.1}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "liczba-xl": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-9}",
+        "lineHeight": "{typo.liczba-xl.line-height}",
+        "fontSize": "{fontSize.32}",
+        "letterSpacing": "{letterSpacing.12}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "tytul-slajdu": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-1}",
+        "lineHeight": "{typo.tytul-slajdu.line-height}",
+        "fontSize": "{fontSize.17}",
+        "letterSpacing": "{letterSpacing.1}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "tekst-slajdu": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist}",
+        "fontWeight": "{fontWeights.geist-7}",
+        "lineHeight": "{lineHeights.8}",
+        "fontSize": "{fontSize.9}",
+        "letterSpacing": "{letterSpacing.1}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "nadtytul": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-1}",
+        "lineHeight": "{line-height.14}",
+        "fontSize": "{fontSize.1}",
+        "letterSpacing": "{letterSpacing.13}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.uppercase}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "strzalka": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-10}",
+        "lineHeight": "{lineHeights.4}",
+        "fontSize": "{fontSize.10}",
+        "letterSpacing": "{letterSpacing.1}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "mono-24 · interlinia 31": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-1}",
+        "lineHeight": "{line-height.31}",
+        "fontSize": "{fontSize.12}",
+        "letterSpacing": "{letterSpacing.0}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      }
+    },
+    "tytul-wpisu": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-4}",
+        "lineHeight": "{lineHeights.11}",
+        "fontSize": "{fontSize.19}",
+        "letterSpacing": "{letterSpacing.1}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      },
+      "$description": "Nagłówek wpisu w karcie aktualności: rola tytul-wpisu (Desktop 40/49, Laptop 38/46, Tablet 30/37, Mobile 26/32), SemiBold"
+    },
+    "produkt-nazwa": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-1}",
+        "lineHeight": "{typo.tytul-podstrony.line-height}",
+        "fontSize": "{fontSize.31}",
+        "letterSpacing": "{letterSpacing.14}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      },
+      "$description": "Podstrona produktu. Rozmiary z zaakceptowanego prototypu (17.12.2026)."
+    },
+    "produkt-wyroznik": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist}",
+        "fontWeight": "{fontWeights.geist-7}",
+        "lineHeight": "{typo.produkt-wyroznik.line-height}",
+        "fontSize": "{fontSize.23}",
+        "letterSpacing": "{letterSpacing.15}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      },
+      "$description": "Podstrona produktu. Rozmiary z zaakceptowanego prototypu (17.12.2026)."
+    },
+    "produkt-licznik": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-0}",
+        "lineHeight": "{typo.produkt-licznik.line-height}",
+        "fontSize": "{fontSize.32}",
+        "letterSpacing": "{letterSpacing.16}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      },
+      "$description": "Podstrona produktu. Rozmiary z zaakceptowanego prototypu (17.12.2026)."
+    },
+    "produkt-lead mocny": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{fontFamilies.geist-mono}",
+        "fontWeight": "{fontWeights.geist-mono-11}",
+        "lineHeight": "{lineHeights.2}",
+        "fontSize": "{fontSize.10}",
+        "letterSpacing": "{letterSpacing.1}",
+        "paragraphSpacing": "{paragraphSpacing.0}",
+        "paragraphIndent": "{paragraphIndent.0}",
+        "textCase": "{textCase.none}",
+        "textDecoration": "{textDecoration.none}"
+      },
+      "$description": "Podstrona produktu. Rozmiary z zaakceptowanego prototypu (17.12.2026)."
     }
   }
 }
