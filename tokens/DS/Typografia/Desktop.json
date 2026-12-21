@@ -2589,13 +2589,8 @@
         "$value": 104
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ]
-        },
-        "$type": "number",
-        "$value": 87
+        "$type": "lineHeights",
+        "$value": "87"
       },
       "letter-spacing": {
         "$extensions": {
@@ -2618,13 +2613,8 @@
         "$value": 56
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ]
-        },
-        "$type": "number",
-        "$value": 64
+        "$type": "lineHeights",
+        "$value": "64"
       },
       "letter-spacing": {
         "$extensions": {
@@ -2647,13 +2637,8 @@
         "$value": 128
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ]
-        },
-        "$type": "number",
-        "$value": 110
+        "$type": "lineHeights",
+        "$value": "110"
       },
       "letter-spacing": {
         "$extensions": {
@@ -2676,13 +2661,8 @@
         "$value": 20
       },
       "line-height": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "LINE_HEIGHT"
-          ]
-        },
-        "$type": "number",
-        "$value": 26
+        "$type": "lineHeights",
+        "$value": "26"
       }
     }
   },
