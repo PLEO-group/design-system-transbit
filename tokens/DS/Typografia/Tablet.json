@@ -2754,6 +2754,113 @@
         "$value": "{letter-spacing.0}",
         "$description": "Nagłówek wpisu w karcie aktualności (strona główna), SemiBold, do 3 wersów"
       }
+    },
+    "produkt-nazwa": {
+      "size": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        },
+        "$type": "number",
+        "$value": 72
+      },
+      "line-height": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        },
+        "$type": "number",
+        "$value": 60
+      },
+      "letter-spacing": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        },
+        "$type": "number",
+        "$value": -0.72
+      }
+    },
+    "produkt-wyroznik": {
+      "size": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        },
+        "$type": "number",
+        "$value": 36
+      },
+      "line-height": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        },
+        "$type": "number",
+        "$value": 42
+      },
+      "letter-spacing": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        },
+        "$type": "number",
+        "$value": -0.79
+      }
+    },
+    "produkt-licznik": {
+      "size": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        },
+        "$type": "number",
+        "$value": 72
+      },
+      "line-height": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        },
+        "$type": "number",
+        "$value": 62
+      },
+      "letter-spacing": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LETTER_SPACING"
+          ]
+        },
+        "$type": "number",
+        "$value": -3.6
+      }
+    },
+    "produkt-lead-mocny": {
+      "size": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        },
+        "$type": "number",
+        "$value": 17
+      },
+      "line-height": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "LINE_HEIGHT"
+          ]
+        },
+        "$type": "number",
+        "$value": 22
+      }
     }
   }
 }
